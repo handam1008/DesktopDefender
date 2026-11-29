@@ -21,4 +21,4 @@ MonoBehaviour:
     once: 0
     reviveEnemy: {fileID: 11400000, guid: 4083a834f69fb8445977392e9ff5a3c6, type: 2}
     isSpawn: 0
-  getGold: 0
+  getGold: 2400

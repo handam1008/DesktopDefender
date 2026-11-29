@@ -151,7 +151,6 @@ GameObject:
   - component: {fileID: 1833503870675197774}
   - component: {fileID: 5948858227413136714}
   - component: {fileID: 129347492062725578}
-  - component: {fileID: -6840871520638147793}
   m_Layer: 5
   m_Name: Character Slot
   m_TagString: Untagged
@@ -298,28 +297,6 @@ MonoBehaviour:
   nameText: {fileID: 8459003113280499080}
   storageText: {fileID: 4242653720948175273}
   image: {fileID: 5425932501665680319}
---- !u!95 &-6840871520638147793
-Animator:
-  serializedVersion: 7
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 483187809084359002}
-  m_Enabled: 1
-  m_Avatar: {fileID: 0}
-  m_Controller: {fileID: 0}
-  m_CullingMode: 0
-  m_UpdateMode: 0
-  m_ApplyRootMotion: 0
-  m_LinearVelocityBlending: 0
-  m_StabilizeFeet: 0
-  m_AnimatePhysics: 0
-  m_WarningMessage: 
-  m_HasTransformHierarchy: 1
-  m_AllowConstantClipSamplingOptimization: 1
-  m_KeepAnimatorStateOnDisable: 0
-  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &1056390834324008745
 GameObject:
   m_ObjectHideFlags: 0
@@ -331,6 +308,7 @@ GameObject:
   - component: {fileID: 4741307578117901193}
   - component: {fileID: 7680022903638029183}
   - component: {fileID: 5425932501665680319}
+  - component: {fileID: 3954823954274366093}
   m_Layer: 5
   m_Name: Icon
   m_TagString: Untagged
@@ -395,6 +373,28 @@ MonoBehaviour:
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
   m_PixelsPerUnitMultiplier: 1
+--- !u!95 &3954823954274366093
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1056390834324008745}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 0}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &4605611795019551441
 GameObject:
   m_ObjectHideFlags: 0
@@ -412,7 +412,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &1736552731790446494
 RectTransform:
   m_ObjectHideFlags: 0

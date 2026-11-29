@@ -4,7 +4,7 @@ internal class SpeedSupport : ISupportAction
 {
     public void ApplyCorrection(CharacterDataSO charcter, int amount)
     {
-       // charcter.moveSpeed += amount;
+        charcter.moveSpeed += amount;
     }
 
     public string SupportDiscription(int amount)

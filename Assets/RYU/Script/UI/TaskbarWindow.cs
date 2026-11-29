@@ -14,6 +14,7 @@ namespace RYU.Script.UI
             _minimized = false;
             if (taskButton != null)
                 taskButton.SetActive(true);
+            BringToFront();
         }
 
         private void OnDisable()
@@ -31,6 +32,11 @@ namespace RYU.Script.UI
         public void Show()
         {
             gameObject.SetActive(true);
+            BringToFront();
+        }
+
+        private void BringToFront()
+        {
             if (taskbar == null || transform.parent != taskbar.parent)
                 return;
 

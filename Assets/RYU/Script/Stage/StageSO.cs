@@ -14,7 +14,6 @@ namespace RYU.Script.Stage
         public float countInterval = 0.5f;
         public float percent;
         public bool once;
-        public EnemySO reviveEnemy;
         public bool isSpawn;
     }
     
