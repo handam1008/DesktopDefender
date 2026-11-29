@@ -109,6 +109,20 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1192324041698fd48bdb12b4e0abb036, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ZimUnit
+  <UnitSo>k__BackingField: {fileID: 11400000, guid: a5301e0605b8c2543ad7799078386666, type: 2}
+  <Attack>k__BackingField: {fileID: 11400000, guid: bdaf2e13f4976dd4a96860716a26ab9a, type: 2}
+  target: {fileID: 0}
+  lastAttackTime: 0
+  unit: {fileID: 0}
+  _pen:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  _dectRange: 5
+  _whatIsUnit:
+    serializedVersion: 2
+    m_Bits: 64
 --- !u!114 &3579309546530270599
 MonoBehaviour:
   m_ObjectHideFlags: 0

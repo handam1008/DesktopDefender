@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a04a298b0dda448c84284a06bd2318cc, type: 3}
+  m_Name: Zim
+  m_EditorClassIdentifier: Assembly-CSharp::KSM._00.Scripts.EnemySO
+  Name: Zim
+  sprite: {fileID: 0}
+  prefab: {fileID: 565456948563004533, guid: 16e491a17e836a641b60033cf114a4ac, type: 3}
+  animatorController: {fileID: 0}
+  moveSpeed: 5
+  maxHp: 200
+  whatIsDetect:
+    serializedVersion: 2
+    m_Bits: 64
+  unitType: 0
+  knockbackList: []
+  attackRange: 5
+  attackCoolTime: 0.5
+  attackDmg: 10
+  vaccinegauge: 1
+  charaterType: 0
