@@ -9,7 +9,7 @@ public class TuxAttackSO : AbstractAttackSO
     {
        
         var w = Instantiate(wave, unit.transform.position, Quaternion.identity);
-        w.transform.position = new Vector3(unit.transform.position.x + 0.8f, unit.transform.position.y, unit.transform.position.z);
+        w.transform.position = new Vector3(unit.transform.position.x - 0.8f, unit.transform.position.y, unit.transform.position.z);
         w.Init(unit.UnitSo.attackDmg);
         w.GetReadyToFire += _ => w.AfterShoot();
     }

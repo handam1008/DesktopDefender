@@ -50,6 +50,7 @@ public class HealthSystem : MonoBehaviour ,IDamageAble
         if (CanTakedamage?.Invoke(dmg) == false) return;
 
         Health -= TypeDamageManager.instance.TypeChecking(_unit,unit,dmg);
+        Debug.Log($"{unit.name} 맞음");
 
         if (Dead)
         {

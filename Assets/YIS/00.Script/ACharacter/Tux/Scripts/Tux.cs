@@ -5,32 +5,14 @@ using System.Collections;
 public class Tux : AbstractUnit
 {
     [SerializeField] private GameObject barria;
-    bool nowbarrialing = true; 
+    bool nowbarrialing = false; 
     [SerializeField] private StageSO stage;
     [SerializeField] private TestGameEndTrigger trigger;
-    private int _count = 0;
-    private bool _canCreate = true;
-    private readonly IEnumerator _enumerator;
+    
 
-    protected override void Awake()
+    private void OnEnable()
     {
-        base.Awake();
-        HpCompo.OnDeath += TowerDead;
-    }
-
-    private void TowerDead()
-    {
-        trigger.End(stage.getGold);
-    }
-
-    public void Start()
-    {
-        base.Update();
-        foreach (var data in stage.stageDates)
-        {
-            data.isSpawn = false;
-        }
-        HpCompo.OnDamaged += HandleDamage;
+        barria.SetActive(true);
         HpCompo.CanTakedamage += BarrialOff;
     }
 
@@ -47,35 +29,7 @@ public class Tux : AbstractUnit
     }
 
 
-    protected override void Update()
-    {
-        if (!_canCreate) return;
-        for (int i = 0; i < stage.stageDates.Count; i++)
-        {
-            if (_count >= stage.stageDates.Count)
-                _count = 0;
-
-            StageData data = stage.stageDates[_count++];
-
-            if (!Mathf.Approximately(data.percent, 100f))
-                continue;
-
-            StartCoroutine(CreateEnemy(data.enemy.prefab, data.nextWaitTime));
-            break;
-        }
-
-    }
-
-
-    private IEnumerator CreateEnemy(GameObject gg, float waitTime)
-    {
-        _canCreate = false;
-        Instantiate(gg, transform.position, Quaternion.identity);
-        Debug.Log(gg.name + "소환!");
-        _count++;
-        yield return new WaitForSeconds(waitTime);
-        _canCreate = true;
-    }
+    
 
     private void OnDisable()
     {
@@ -84,12 +38,16 @@ public class Tux : AbstractUnit
 
     public bool BarrialOff(int dmg)
     {
-        if(dmg >= 300)
+        if(nowbarrialing) return nowbarrialing;
+        
+        if (dmg >= 300)
         {
             nowbarrialing = true;
+            barria.SetActive(nowbarrialing);
             Debug.Log("가드브레이크");
         }
-        return nowbarrialing;
+        else Debug.Log("텐카이");
+            return nowbarrialing;
     }
     private void OnDestroy()
     {

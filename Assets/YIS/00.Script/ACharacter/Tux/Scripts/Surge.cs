@@ -4,18 +4,11 @@ using UnityEngine;
 
 public class Surge : MonoBehaviour
 {
-    [SerializeField] private float speed = 20;
     public event Action<Surge> GetReadyToFire;
 
     private int _attackDamage;
     private int _random;
-    private Rigidbody2D _rigidbody2D;
-
-
-    private void Awake()
-    {
-        _rigidbody2D = GetComponent<Rigidbody2D>();
-    }
+    
 
 
 
@@ -38,6 +31,7 @@ public class Surge : MonoBehaviour
         if (other.TryGetComponent(out AbstractUnit healthSystem))
         {
             healthSystem.HpCompo.Damage(_random, healthSystem);
+            Debug.Log($"{healthSystem.name}이 {_random}만큼의 데미지 입음");
             Destroy(gameObject);
         }
     }

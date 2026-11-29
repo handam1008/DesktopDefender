@@ -110,9 +110,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BlanderUnit
   <UnitSo>k__BackingField: {fileID: 11400000, guid: 318493d9d3884fb4c9fa8be96f15d6e2, type: 2}
-  <Attack>k__BackingField: {fileID: 0}
+  <Attack>k__BackingField: {fileID: 11400000, guid: d65e0885ce145c34387dd66f9fa345be, type: 2}
   target: {fileID: 0}
   lastAttackTime: 0
+  unit: {fileID: 0}
 --- !u!114 &-4012281934437731131
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -126,7 +127,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HealthSystem
   <Health>k__BackingField: 0
-  _maxHealth: 0
 --- !u!114 &7614467974538882968
 MonoBehaviour:
   m_ObjectHideFlags: 0
