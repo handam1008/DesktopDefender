@@ -2,7 +2,6 @@ using DevLib.ServiceLocator;
 using DG.Tweening;
 using RYU.Script.Service.GoldService;
 using RYU.Script.UI;
-using System.Collections;
 using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
@@ -22,10 +21,11 @@ public class TestGameEndTrigger : MonoBehaviour
 
     public void End(int gold)
     {
-      vicotryText.SetText($"Wow you've won!! {gold}Gold GIVEN!!!!!!");
-      StartCoroutine(Wait());
+      IGoldService goldService = ServiceLocator.Get<IGoldService>();
+      goldService.AddGold(gold);
+      vicotryText.SetText($"+{gold} \uACE8\uB4DC\n\uBCF4\uC720 \uACE8\uB4DC {goldService.Gold}");
+      _victoryPanel.SetActive(true);
       fadePanel.DOFade(1, 1);
-      ServiceLocator.Get<IGoldService>().AddGold(gold);
     }
 
     public void Lose()
@@ -48,14 +48,12 @@ public class TestGameEndTrigger : MonoBehaviour
 
     
 
-    IEnumerator Wait()
+    public void ConfirmVictory()
     {
-        _victoryPanel.SetActive(true);
-        yield return new WaitForSeconds(2f);
+        if (!_victoryPanel.activeSelf) return;
         foreach(Transform child in stageParent.transform) child.gameObject.SetActive(false);
         _victoryPanel.SetActive(false);
         foreach (var unit in FindObjectsByType<AbstractUnit>(FindObjectsSortMode.None)) Destroy(unit.gameObject);
-        yield return new WaitForSeconds(1f);
         StageUnlock();
 
     }

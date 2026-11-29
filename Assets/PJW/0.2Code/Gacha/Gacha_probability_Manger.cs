@@ -51,11 +51,11 @@ public class Gacha_probability_Manger : MonoBehaviour
                 if(CharacterData.currentCharacter.Length <= 2)
                 {
                     CharacterDataSO = fristCharacter;
-                    CharacterData.charcterDatas.Append(CharacterDataSO);
+                    CharacterData.currentCharacter = CharacterData.currentCharacter.Append(CharacterDataSO).Distinct().ToArray();
                     return fristCharacter;
                 }
                 CharacterDataSO = CharacterData.charcterDatas[pair.Key];
-                CharacterData.charcterDatas.Append(CharacterDataSO);
+                CharacterData.currentCharacter = CharacterData.currentCharacter.Append(CharacterDataSO).Distinct().ToArray();
                 return CharacterData.charcterDatas[pair.Key];
             }
             n -= pair.Value;

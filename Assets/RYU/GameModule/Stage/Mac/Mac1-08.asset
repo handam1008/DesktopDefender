@@ -45,4 +45,4 @@ MonoBehaviour:
     once: 1
     reviveEnemy: {fileID: 0}
     isSpawn: 0
-  getGold: 0
+  getGold: 2600
