@@ -41,11 +41,11 @@ GameObject:
   m_Component:
   - component: {fileID: 2089106900707852958}
   - component: {fileID: 1138264853519283877}
-  - component: {fileID: 2289825441771977086}
   - component: {fileID: -3132951075317610752}
   - component: {fileID: 7669640399091207455}
   - component: {fileID: -3613406290108235134}
   - component: {fileID: 6800833416681078380}
+  - component: {fileID: -6157099272011256245}
   m_Layer: 0
   m_Name: Emcas
   m_TagString: Untagged
@@ -129,22 +129,6 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
---- !u!114 &2289825441771977086
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2006873342967784626}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: c80f2689d8ab4c3790005f84a1e6ea9a, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::BugEnemy
-  <UnitSo>k__BackingField: {fileID: 11400000, guid: 684bb8ad84179674f9876d84edb499a2, type: 2}
-  <Attack>k__BackingField: {fileID: 11400000, guid: 86873ba98f66c3644b8ccbdbe942287b, type: 2}
-  target: {fileID: 0}
-  lastAttackTime: 0
 --- !u!114 &-3132951075317610752
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -171,7 +155,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HealthSystem
   <Health>k__BackingField: 0
-  _maxHealth: 0
 --- !u!50 &-3613406290108235134
 Rigidbody2D:
   serializedVersion: 5
@@ -245,3 +228,20 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1, y: 1}
   m_EdgeRadius: 0
+--- !u!114 &-6157099272011256245
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2006873342967784626}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6190d497d19ec4745a89aa97118a9916, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Emcas
+  <UnitSo>k__BackingField: {fileID: 11400000, guid: 684bb8ad84179674f9876d84edb499a2, type: 2}
+  <Attack>k__BackingField: {fileID: 11400000, guid: 86873ba98f66c3644b8ccbdbe942287b, type: 2}
+  target: {fileID: 0}
+  lastAttackTime: 0
+  unit: {fileID: 0}

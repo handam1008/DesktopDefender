@@ -11,6 +11,9 @@ GameObject:
   - component: {fileID: 334718991596847316}
   - component: {fileID: 6371224379661074095}
   - component: {fileID: -2256031282221522617}
+  - component: {fileID: -7896091791612322845}
+  - component: {fileID: 1173759379626247914}
+  - component: {fileID: 1394841102357237557}
   m_Layer: 0
   m_Name: Ferris
   m_TagString: Untagged
@@ -105,3 +108,61 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 12efac33c878623428bad5a1e83b522d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FerrisUnit
+  <UnitSo>k__BackingField: {fileID: 0}
+  <Attack>k__BackingField: {fileID: 0}
+  target: {fileID: 0}
+  lastAttackTime: 0
+  unit: {fileID: 0}
+--- !u!114 &-7896091791612322845
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5848238432253594616}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 801efa538d604a68aeaf61a687f16526, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HealthSystem
+  <Health>k__BackingField: 0
+--- !u!50 &1173759379626247914
+Rigidbody2D:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5848238432253594616}
+  m_BodyType: 0
+  m_Simulated: 1
+  m_UseFullKinematicContacts: 0
+  m_UseAutoMass: 0
+  m_Mass: 1
+  m_LinearDamping: 0
+  m_AngularDamping: 0.05
+  m_GravityScale: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_Interpolate: 0
+  m_SleepingMode: 1
+  m_CollisionDetection: 0
+  m_Constraints: 0
+--- !u!114 &1394841102357237557
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5848238432253594616}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4b105695aea9407d8419f253d2816b3f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MoveSystem
+  SpeedMultiplier: 1
