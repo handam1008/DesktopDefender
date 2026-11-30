@@ -55,11 +55,13 @@ public class TutorialView : MonoBehaviour
                 break;
 
             case ArrowTarget.Production:
-                arrow = productionTarget;
+                arrow.gameObject.SetActive(true);
+                arrow.position = productionTarget.position;
                 break;
 
             case ArrowTarget.Resource:
-                arrow = resourceTarget;
+                arrow.gameObject.SetActive(true);
+                arrow.position = resourceTarget.position;
                 break;
         }
     }
