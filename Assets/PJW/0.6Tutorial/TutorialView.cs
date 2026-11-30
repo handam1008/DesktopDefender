@@ -2,7 +2,6 @@ using MoreMountains.Feedbacks;
 using System;
 using System.Threading.Tasks;
 using TMPro;
-using UnityEditor.Tilemaps;
 using UnityEngine;
 using UnityEngine.UI;
 using static UnityEngine.GraphicsBuffer;
@@ -131,13 +130,6 @@ public class TutorialView : MonoBehaviour
         }
     }
 
-    public async Task PlayOpenAsync()
-    //비동기 메서드를 사용해서 메서드에서  Task를 조작할수있게 한다.
-    {
-        await openFeedback.PlayFeedbacksTask();
-        //awiat+PlayerFeedbackTask()를 사용해서 피드백 이펙트가 끝났을때 대기한다.
-    }
-
     public void Show(TutorialData data)
     {
         SetContent(data);
@@ -160,7 +152,7 @@ public class TutorialView : MonoBehaviour
         SetNotice(true);
         //안내판 활성화
 
-        PlayOpenAsync();
+        openFeedback.PlayFeedbacks();
         //mmf_player확대 연출
     }
 

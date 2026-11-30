@@ -3,7 +3,7 @@ using System.Threading.Tasks;
 using Unity.VisualScripting;
 using UnityEngine;
 
-public class TutorialRunner : MonoBehaviour
+public class TutorialRunner
 {
     private readonly TutorialView view;
     //한번 정해진 TutorialRunner객체를 바꾸지 못하게함

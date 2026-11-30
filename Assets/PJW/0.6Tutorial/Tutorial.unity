@@ -1703,7 +1703,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5558191901237034513, guid: 36fce5ffb5fddd04fbf95aca7cbb1779, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7783875665618458181, guid: 36fce5ffb5fddd04fbf95aca7cbb1779, type: 3}
       propertyPath: m_LocalPosition.x
@@ -1973,7 +1973,7 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 1904081890}
         m_TargetAssemblyTypeName: TutorialManger, Assembly-CSharp
-        m_MethodName: PlayGachaTutorial
+        m_MethodName: PlayBasicTutorial
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
