@@ -30,13 +30,13 @@ namespace RYU.Script.UI
             foreach (var data in charcters.currentCharacter)
             {
                 GameObject slot = Instantiate(characterSlot, transform);
-                slot.GetComponent<CharacterSlot>().SetCharcterSlot(data, canSpawn: true);
+                slot.GetComponent<CharacterSlot>().SetCharcterSlot(data, canSpawn: GetComponentInParent<Character>() == null);
             }
         }
 
         public void AddCharcter(CharacterDataSO character)
         {
-            charcters.charcterDatas.Append(character);
+            charcters.charcterDatas = charcters.charcterDatas.Append(character).ToArray();
         }
         
         public void RemoveAllCharcters()

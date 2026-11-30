@@ -13,6 +13,7 @@ public class Bettleing : GameState
         Debug.Log("Bettling");
         base.Enter();
         GameLoopManager.Instance.KillingField.SetActive(false);
+        GameLoopManager.Instance.Support.SetApplied(true);
         IPanelService panel = ServiceLocator.Get<IPanelService>();
 
         if (!panel.WindowPanel.activeSelf)
@@ -29,5 +30,6 @@ public class Bettleing : GameState
     public override void Exit()
     {
         base.Exit();
+        GameLoopManager.Instance.Support.SetApplied(false);
     }
 }

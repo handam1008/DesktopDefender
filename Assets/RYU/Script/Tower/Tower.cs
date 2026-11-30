@@ -96,8 +96,6 @@ namespace RYU.Script.Tower
                 if (i > 0) yield return new WaitForSeconds(data.countInterval);
                 GameObject enemy = Instantiate(data.enemy.prefab, transform.position, Quaternion.identity);
                 Debug.Log(enemy.name + "소환!");
-                if (data.reviveEnemy != null)
-                    enemy.GetComponent<HealthSystem>().OnReceive += () => Instantiate(data.reviveEnemy.prefab, transform.position, Quaternion.identity);
             }
         }
 

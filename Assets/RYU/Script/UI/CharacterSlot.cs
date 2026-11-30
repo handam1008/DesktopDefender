@@ -1,5 +1,6 @@
-﻿using DevLib.ServiceLocator;
+using DevLib.ServiceLocator;
 using RYU.Script.Charcter;
+using RYU.Script.Service.PanelService;
 using RYU.Script.Service.SpawnService;
 using TMPro;
 using UnityEngine;
@@ -8,7 +9,8 @@ using UnityEngine.UI;
 
 namespace RYU.Script.UI
 {
-    public class CharacterSlot : MonoBehaviour, IPointerEnterHandler, IPointerExitHandler, IPointerDownHandler
+    public class CharacterSlot : MonoBehaviour, IPointerEnterHandler, IPointerExitHandler, IPointerDownHandler,
+        IPointerClickHandler, IBeginDragHandler, IDragHandler, IEndDragHandler
     {
         [SerializeField] private TextMeshProUGUI nameText;
         [SerializeField] private TextMeshProUGUI storageText;
@@ -17,6 +19,8 @@ namespace RYU.Script.UI
         private Button _createBtn;
         private bool _canSpawn;
         private Character _folder;
+        private ISpawnService _spawn;
+        private RectTransform _ghost;
 
 
         private void Awake()
@@ -26,8 +30,14 @@ namespace RYU.Script.UI
 
         private void Start()
         {
-            if (_canSpawn && _createBtn != null)
-                _createBtn.onClick.AddListener(() => ServiceLocator.Get<ISpawnService>().TrySpawn(_data));
+            if (_canSpawn)
+                _spawn = ServiceLocator.Get<ISpawnService>();
+        }
+
+        private void Update()
+        {
+            if (_canSpawn && _createBtn != null && _spawn != null)
+                _createBtn.interactable = GameLoopManager.Instance.IsBattling && _spawn.GetRemainingCooldown(_data) <= 0f;
         }
 
 
@@ -59,7 +69,44 @@ namespace RYU.Script.UI
 
         public void OnPointerExit(PointerEventData eventData) => EndHover();
         public void OnPointerDown(PointerEventData eventData) => EndHover();
-        private void OnDisable() => EndHover();
+        private void OnDisable()
+        {
+            EndHover();
+            if (_ghost != null) Destroy(_ghost.gameObject);
+        }
+
+        public void OnPointerClick(PointerEventData eventData)
+        {
+            if (_folder != null && !eventData.dragging)
+                _folder.GetComponentInChildren<PowerUpPanel>(true).Select(_data);
+        }
+
+        public void OnBeginDrag(PointerEventData eventData)
+        {
+            if (!_canSpawn || _spawn == null || !GameLoopManager.Instance.IsBattling || _spawn.GetRemainingCooldown(_data) > 0f) return;
+            _ghost = (RectTransform)Instantiate(image, GetComponentInParent<Canvas>().rootCanvas.transform).transform;
+            _ghost.GetComponent<Image>().raycastTarget = false;
+            _ghost.GetComponent<Image>().color = new Color(1f, 1f, 1f, 0.7f);
+            OnDrag(eventData);
+        }
+
+        public void OnDrag(PointerEventData eventData)
+        {
+            if (_ghost != null && RectTransformUtility.ScreenPointToWorldPointInRectangle(
+                    (RectTransform)_ghost.parent, eventData.position, eventData.pressEventCamera, out Vector3 point))
+                _ghost.position = point;
+        }
+
+        public void OnEndDrag(PointerEventData eventData)
+        {
+            if (_ghost == null) return;
+            Destroy(_ghost.gameObject);
+            _ghost = null;
+            if (!_canSpawn || !GameLoopManager.Instance.IsBattling) return;
+            RectTransform window = (RectTransform)ServiceLocator.Get<IPanelService>().WindowPanel.transform;
+            if (!RectTransformUtility.RectangleContainsScreenPoint(window, eventData.position, eventData.pressEventCamera))
+                _spawn.TrySpawn(_data);
+        }
 
         private void EndHover()
         {

@@ -10,7 +10,6 @@ namespace RYU.Script.Gacha
     {
         [SerializeField] private TextMeshProUGUI _balanceText;
         [SerializeField] private int _drawOncePrice = 3000;
-        [SerializeField] private string _gachaSceneName = "GachaScene";
 
         private IGoldService _gold;
 
@@ -37,7 +36,7 @@ namespace RYU.Script.Gacha
         {
             if (_gold == null || !_gold.RemoveGold(_drawOncePrice)) return;
 
-            SceneManager.LoadScene(_gachaSceneName);
+            SceneManager.LoadScene("GachaScene");
         }
     }
 }

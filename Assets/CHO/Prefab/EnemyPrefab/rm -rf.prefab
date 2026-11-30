@@ -9,7 +9,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 7650719254699615522}
-  - component: {fileID: 2362143296787608661}
+  - component: {fileID: -952072211532553787}
   - component: {fileID: 4448724196642593846}
   - component: {fileID: 4944797291905518826}
   - component: {fileID: 7198956234907255915}
@@ -37,7 +37,7 @@ Transform:
   - {fileID: 2810250640382613141}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &2362143296787608661
+--- !u!114 &-952072211532553787
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -46,10 +46,10 @@ MonoBehaviour:
   m_GameObject: {fileID: 899064369439599929}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: c80f2689d8ab4c3790005f84a1e6ea9a, type: 3}
+  m_Script: {fileID: 11500000, guid: 9dc798550dd508b4a9bb941b45992a48, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::BugEnemy
-  <UnitSo>k__BackingField: {fileID: 11400000, guid: a307a09e13f8d244993bf53256b5ea61, type: 2}
+  m_EditorClassIdentifier: Assembly-CSharp::rmrfUnit
+  <UnitSo>k__BackingField: {fileID: 11400000, guid: e0d81966eb9e40d4c91c3292ae1f78b7, type: 2}
   <Attack>k__BackingField: {fileID: 11400000, guid: 2fe1c125b0d544846a1fffcbe96334d5, type: 2}
   target: {fileID: 0}
   lastAttackTime: 0
@@ -65,6 +65,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4b105695aea9407d8419f253d2816b3f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MoveSystem
+  SpeedMultiplier: 1
 --- !u!61 &4944797291905518826
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -151,7 +152,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HealthSystem
   <Health>k__BackingField: 0
-  _maxHealth: 0
 --- !u!1 &2857786706028373276
 GameObject:
   m_ObjectHideFlags: 0

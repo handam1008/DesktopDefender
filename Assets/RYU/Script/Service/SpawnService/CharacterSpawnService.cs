@@ -11,6 +11,13 @@ namespace RYU.Script.Service.SpawnService
     {
         [SerializeField] private Transform baseSpawnPoint;
         private Dictionary<CharacterDataSO, float> _nextSpawnTime = new();
+        public event System.Action<CharacterDataSO, float> Spawned;
+
+        public float GetRemainingCooldown(CharacterDataSO data)
+        {
+            return _nextSpawnTime.TryGetValue(data, out float next)
+                ? Mathf.Max(0f, next - Time.time) : 0f;
+        }
 
         private void Awake()
         {
@@ -32,6 +39,7 @@ namespace RYU.Script.Service.SpawnService
             };
             character.GetComponent<HealthSystem>().OnDeath += () => storage.MinusStorage(used);
             _nextSpawnTime[data] = Time.time + data.spawnCoolTime;
+            Spawned?.Invoke(data, _nextSpawnTime[data]);
             return true;
         }
 
