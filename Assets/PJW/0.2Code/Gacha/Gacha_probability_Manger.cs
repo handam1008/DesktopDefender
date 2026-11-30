@@ -48,7 +48,7 @@ public class Gacha_probability_Manger : MonoBehaviour
         {
             if(n<pair.Value)
             {
-                if(CharacterData.currentCharacter.Length <= 2)
+                if(!CharacterData.currentCharacter.Contains(fristCharacter))
                 {
                     CharacterDataSO = fristCharacter;
                     CharacterData.currentCharacter = CharacterData.currentCharacter.Append(CharacterDataSO).Distinct().ToArray();

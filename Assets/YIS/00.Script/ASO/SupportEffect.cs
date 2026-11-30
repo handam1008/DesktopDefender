@@ -52,7 +52,7 @@ public class SupportEffect : ScriptableObject
     {
         for(int i = 0; i < effects.Count; ++i)
         {
-            CharacterDataSO[] intersetion = effects[i].characters.Intersect(currentDeck.currentCharacter).ToArray();
+            CharacterDataSO[] intersetion = effects[i].characters.Intersect(currentDeck.InDeckDatas).ToArray();
             
             if (intersetion.Length != effects[i].characters.Length || effects[i].characters.Length == 0)
             {

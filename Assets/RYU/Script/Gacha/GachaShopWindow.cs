@@ -1,4 +1,6 @@
+using System.Linq;
 using DevLib.ServiceLocator;
+using RYU.Script.Charcter;
 using RYU.Script.Service.GoldService;
 using TMPro;
 using UnityEngine;
@@ -12,6 +14,8 @@ namespace RYU.Script.Gacha
         [SerializeField] private int _drawOncePrice = 3000;
 
         private IGoldService _gold;
+
+        
 
         private void Start()
         {
@@ -34,7 +38,8 @@ namespace RYU.Script.Gacha
 
         public void DrawOnce()
         {
-            if (_gold == null || !_gold.RemoveGold(_drawOncePrice)) return;
+            if (_gold == null) return;
+            if (!_gold.RemoveGold(_drawOncePrice)) return;
 
             SceneManager.LoadScene("GachaScene");
         }

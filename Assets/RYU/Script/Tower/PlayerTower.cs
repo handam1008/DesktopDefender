@@ -6,8 +6,11 @@ namespace RYU.Script.Tower
 {
     public class PlayerTower : AbstractUnit
     {
+        [SerializeField] private float overflowGrace = 5f;
+
         private IStorageService _storage;
         private bool _defeated;
+        private float _overflowTime;
 
         protected override void Awake()
         {
@@ -24,9 +27,12 @@ namespace RYU.Script.Tower
         protected override void Update()
         {
             if (_defeated || !GameLoopManager.Instance.IsBattling) return;
+            
             _storage ??= ServiceLocator.Get<IStorageService>();
+            
             float used = 1f - HpCompo.GetPercentage() / 100f + (float)_storage.CurrentStorage / _storage.MaxStorage;
-            if (used >= 1f) TowerDead();
+            _overflowTime = used >= 1f ? _overflowTime + Time.deltaTime : 0f;
+            if (_overflowTime >= overflowGrace) TowerDead();
         }
 
         private void OnDisable()
@@ -34,6 +40,7 @@ namespace RYU.Script.Tower
             HpCompo.Init(UnitSo.maxHp, UnitSo);
             StateMachine.ChangeState(State.Chase);
             _defeated = false;
+            _overflowTime = 0f;
             _storage?.MinusStorage(_storage.CurrentStorage);
         }
     }

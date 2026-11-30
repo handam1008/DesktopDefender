@@ -18,7 +18,7 @@ namespace RYU.Script.UI
         public void SetUI()
         {
             RemoveUI();
-            foreach (var charcter in charcters.currentCharacter)
+            foreach (var charcter in charcters.InDeckDatas)
             {
                var obj = Instantiate(icon, transform);
                 obj.GetComponent<Image>().sprite = charcter.sprite;
