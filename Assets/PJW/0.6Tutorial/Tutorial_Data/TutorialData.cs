@@ -48,9 +48,6 @@ public class TutorialData
 
     [Header("UI 설정")]
 
-    [SerializeField] private bool showDarkPanel;
-    public bool ShowDarkPanel => showDarkPanel;//검은색 배경 패널 표시 여부
-
     [SerializeField] private ArrowTarget arrowTarget;
     public ArrowTarget ArrowTarget => arrowTarget;//호살표 표시할 대상
 
