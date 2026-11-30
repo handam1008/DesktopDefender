@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3e0a6d76156307f4fa651258459015bd, type: 3}
+  m_Name: BasicTutorial_SOData
+  m_EditorClassIdentifier: Assembly-CSharp::TutorialStepData
+  steps:
+  - title: "\uACF5\uACA9 \uB300\uC0C1"
+    description: "\uC0C1\uB300\uBC29\uC758 \uAE30\uC9C0\uB97C \uACF5\uACA9\uD558\uC138\uC694!"
+    showDarkPanel: 0
+    arrowTarget: 0
+    completionType: 0
+    seconds: 3
+    clickTarget: 0
+  - title: "\uCE90\uB9AD\uD130 \uC0DD\uC0B0"
+    description: "\uC0DD\uC0B0 \uBC84\uD2BC\uC744 \uB20C\uB7EC \uCE90\uB9AD\uD130\uB97C
+      \uC0DD\uC0B0\uD560 \uC218 \uC788\uC2B5\uB2C8\uB2E4."
+    showDarkPanel: 1
+    arrowTarget: 1
+    completionType: 1
+    seconds: 3
+    clickTarget: 0
+  - title: "\uC0DD\uC131 \uC7AC\uD654"
+    description: "\uC7AC\uD654\uB97C \uC18C\uBAA8\uD558\uC5EC \uCE90\uB9AD\uD130\uB97C
+      \uC0DD\uC0B0\uD560 \uC218 \uC788\uC2B5\uB2C8\uB2E4."
+    showDarkPanel: 1
+    arrowTarget: 2
+    completionType: 1
+    seconds: 3
+    clickTarget: 0
