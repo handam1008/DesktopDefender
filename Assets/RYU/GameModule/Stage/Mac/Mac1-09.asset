@@ -14,12 +14,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RYU.Script.Stage.StageSO
   stageDates:
   - enemy: {fileID: 11400000, guid: 35de008e49c686e4eb8db2fdbba0c473, type: 2}
-    nextWaitTime: 20
+    nextWaitTime: 12
     count: 1
     countInterval: 1
     percent: 100
     once: 1
-    reviveEnemy: {fileID: 0}
     isSpawn: 0
   - enemy: {fileID: 11400000, guid: 35de008e49c686e4eb8db2fdbba0c473, type: 2}
     nextWaitTime: 0
@@ -27,14 +26,14 @@ MonoBehaviour:
     countInterval: 1
     percent: 100
     once: 1
-    reviveEnemy: {fileID: 0}
     isSpawn: 0
   - enemy: {fileID: 11400000, guid: 4083a834f69fb8445977392e9ff5a3c6, type: 2}
-    nextWaitTime: 8
-    count: 2
+    nextWaitTime: 12
+    count: 1
     countInterval: 1
     percent: 100
     once: 0
-    reviveEnemy: {fileID: 0}
     isSpawn: 0
   getGold: 2800
+  towerHp: 1400
+  maxStorage: 2160

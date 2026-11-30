@@ -27,7 +27,7 @@ namespace RYU.Script.UI
         public void SetCurrentCharacter()
         {
             RemoveAllCharcters();
-            foreach (var data in charcters.currentCharacter)
+            foreach (var data in charcters.InDeckDatas)
             {
                 GameObject slot = Instantiate(characterSlot, transform);
                 slot.GetComponent<CharacterSlot>().SetCharcterSlot(data, canSpawn: GetComponentInParent<Character>() == null);

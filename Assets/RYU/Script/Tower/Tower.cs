@@ -1,4 +1,6 @@
-﻿using RYU.Script.Stage;
+﻿using DevLib.ServiceLocator;
+using RYU.Script.Service.StorageService;
+using RYU.Script.Stage;
 using UnityEngine;
 using System.Collections;
 
@@ -19,7 +21,8 @@ namespace RYU.Script.Tower
 
         private void OnEnable()
         {
-            HpCompo.Init(UnitSo.maxHp, UnitSo);
+            HpCompo.Init(stage.towerHp, UnitSo);
+            ServiceLocator.Get<IStorageService>()?.SetMaxStorage(stage.maxStorage);
             _canCreate = true;
             _count = 0;
             foreach (var data in stage.stageDates)
@@ -101,7 +104,7 @@ namespace RYU.Script.Tower
 
         private void OnDisable()
         {
-            HpCompo.Init(UnitSo.maxHp, UnitSo);
+            HpCompo.Init(stage.towerHp, UnitSo);
         }
 
     }

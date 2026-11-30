@@ -3,9 +3,6 @@ using UnityEngine.InputSystem;
 
 namespace RYU.Script.CameraControl
 {
-    //전장 카메라를 좌우로만 움직인다. A/D·방향키로 이동, 마우스 휠 한 칸마다 _wheelStep만큼 이동
-    //화면이 전장 양 끝(_leftEdge, _rightEdge) 밖을 비추지 않게 막는다
-    [RequireComponent(typeof(Camera))]
     public class BattleCameraPan : MonoBehaviour
     {
         [SerializeField] private float _leftEdge = -12.4444f;
