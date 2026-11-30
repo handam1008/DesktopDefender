@@ -32,7 +32,6 @@ public class Surge : MonoBehaviour
         {
             healthSystem.HpCompo.Damage(_random, healthSystem);
             Debug.Log($"{healthSystem.name}이 {_random}만큼의 데미지 입음");
-            Destroy(gameObject);
         }
     }
 

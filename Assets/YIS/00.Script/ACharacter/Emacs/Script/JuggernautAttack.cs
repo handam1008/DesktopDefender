@@ -4,7 +4,8 @@ using UnityEngine;
 public class JuggernautAttack : AbstractAttackSO
 {
     public Vector2 boxSize;
-    private int killCounter;
+
+    
 
     public override void Attacking(AbstractUnit unit)
     {
@@ -17,7 +18,6 @@ public class JuggernautAttack : AbstractAttackSO
                 {
                     healthSystem.Damage(unit.UnitSo.attackDmg, unit);
                     CountKillUnits(healthSystem, unit);
-                    Debug.Log(unit.UnitSo.attackDmg);
                 }
             }
         }
@@ -27,12 +27,18 @@ public class JuggernautAttack : AbstractAttackSO
     private void CountKillUnits(HealthSystem healthSystem, AbstractUnit unit)
     {
         if (!healthSystem.Dead) return;
-        ++killCounter;
 
-        if (killCounter == 10)
+        Emcas emcas = unit as Emcas;
+
+        ++emcas.killcount;
+        Debug.Log($"{emcas.killcount} 카운트 ㄱㄱ");
+
+        if (emcas.killcount >= 10)
         {
+            Debug.Log("각성!!!!!!");
+
             unit.UnitSo.attackCoolTime = 0;
-            unit.UnitSo.attackDmg = 30;
+            unit.UnitSo.attackDmg *= 30;
             unit.UnitSo.moveSpeed *= 4;
         }
 
