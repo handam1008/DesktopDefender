@@ -51,7 +51,7 @@ namespace KSM._00.Scripts.Enemy
             {
                 if (t.TryGetComponent(out AbstractUnit health))
                 {
-                    health.HpCompo.Damage(dmg, health);
+                    health.HpCompo.Damage(dmg, this);
                 }
             }
         }
