@@ -20611,7 +20611,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &818751963
 Transform:
   m_ObjectHideFlags: 0
@@ -34799,6 +34799,7 @@ GameObject:
   - component: {fileID: 1483730628}
   - component: {fileID: 1483730630}
   - component: {fileID: 1483730629}
+  - component: {fileID: 1483730631}
   m_Layer: 5
   m_Name: User Name
   m_TagString: Untagged
@@ -34925,6 +34926,18 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1483730627}
   m_CullTransparentMesh: 1
+--- !u!114 &1483730631
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1483730627}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2b4ce7144d3b49d7a53d33cba88af3a3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RYU.Script.UI.SetPlayerName
 --- !u!1 &1484143856
 GameObject:
   m_ObjectHideFlags: 0
@@ -38425,10 +38438,6 @@ PrefabInstance:
       value: EnemyTower
       objectReference: {fileID: 0}
     - target: {fileID: 3395026748888635226, guid: e8153524529d72e44a62bc5a397f1351, type: 3}
-      propertyPath: stage
-      value: 
-      objectReference: {fileID: 11400000, guid: 30a94e8175ba29445b2660403be71902, type: 2}
-    - target: {fileID: 3395026748888635226, guid: e8153524529d72e44a62bc5a397f1351, type: 3}
       propertyPath: trigger
       value: 
       objectReference: {fileID: 2003154580}
@@ -38471,10 +38480,6 @@ PrefabInstance:
     - target: {fileID: 6431800814316994654, guid: e8153524529d72e44a62bc5a397f1351, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8830423793110359873, guid: e8153524529d72e44a62bc5a397f1351, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: -1.67
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
