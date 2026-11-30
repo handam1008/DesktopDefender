@@ -45,6 +45,7 @@ public class TutorialManger : MonoBehaviour
     }
 
     public async void PlayBasicTutorial()
+    //기본 튜토리얼 실행하는 메서드
     {
         try
         {
@@ -57,6 +58,7 @@ public class TutorialManger : MonoBehaviour
     }
 
     public async void PlayGachaTutorial()
+    //뽑기 튜토리얼 실행하는 메서드
     {
         try
         {
