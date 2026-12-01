@@ -19,7 +19,7 @@ MonoBehaviour:
     countInterval: 1
     percent: 100
     once: 1
-    isSpawn: 0
+    isSpawn: 1
   - enemy: {fileID: 11400000, guid: c2d1cb39d4fe2a049b15f93926857240, type: 2}
     nextWaitTime: 15
     count: 1
@@ -43,4 +43,4 @@ MonoBehaviour:
     isSpawn: 0
   getGold: 2000
   towerHp: 1200
-  maxStorage: 1440
+  maxStorage: 1020
