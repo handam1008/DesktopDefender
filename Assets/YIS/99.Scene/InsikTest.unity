@@ -183,6 +183,10 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7928011657901030068, guid: 16d6cba24411d0f449b60128d9b2f9c9, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: -863704727, guid: d6f510ea08917d743ba38562886bb810, type: 3}
     - target: {fileID: 9181211078100575540, guid: 16d6cba24411d0f449b60128d9b2f9c9, type: 3}
       propertyPath: m_LocalPosition.x
       value: 3.21967
