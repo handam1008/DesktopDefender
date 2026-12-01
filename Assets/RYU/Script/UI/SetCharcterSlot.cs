@@ -30,8 +30,10 @@ namespace RYU.Script.UI
         {
             RemoveAllCharcters();
             bool inFolder = GetComponentInParent<Character>() != null;
-            //캐릭터 창은 보유 목록, 전투 슬롯은 덱
-            foreach (var data in inFolder ? charcters.currentCharacter : charcters.InDeckDatas)
+            //캐릭터 창은 타워 + 보유 목록, 전투 슬롯은 덱
+            var datas = inFolder ? charcters.currentCharacter : charcters.InDeckDatas;
+            if (inFolder && charcters.tower != null) datas = datas.Prepend(charcters.tower).ToArray();
+            foreach (var data in datas)
             {
                 GameObject slot = Instantiate(characterSlot, transform);
                 slot.GetComponent<CharacterSlot>().SetCharcterSlot(data, canSpawn: !inFolder);

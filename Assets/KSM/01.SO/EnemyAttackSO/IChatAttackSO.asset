@@ -12,4 +12,4 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 273c63517707408aa811a2bc3ea09f53, type: 3}
   m_Name: IChatAttackSO
   m_EditorClassIdentifier: Assembly-CSharp::KSM._00.Scripts.EnemyAttackSO.MacWriteAttack
-  attackRange: {x: 0.63, y: 1}
+  attackRange: {x: 1.2, y: 1}
