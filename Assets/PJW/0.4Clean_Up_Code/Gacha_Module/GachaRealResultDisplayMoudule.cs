@@ -13,6 +13,8 @@ public class GachaRealResultDisplayMoudule : MonoBehaviour,IGachaEnterModule,IGa
 
     [SerializeField] private TextMeshProUGUI textUI;
 
+    [SerializeField] private GameObject text;
+
     public void Init()
     {
         resultUi.SetActive(true);
@@ -20,7 +22,10 @@ public class GachaRealResultDisplayMoudule : MonoBehaviour,IGachaEnterModule,IGa
 
     public void Enter()
     {
-
+        if(Gacha_probability_Manger.instance.IsFrist)
+        {
+            text.SetActive(true);
+        }
     }
 
     public void Mark(CharacterDataSO characterDataSO)
@@ -35,5 +40,6 @@ public class GachaRealResultDisplayMoudule : MonoBehaviour,IGachaEnterModule,IGa
     public void Exit()
     {
         resultUi.SetActive(false);
+        text.SetActive(false);
     }
 }
