@@ -13,9 +13,9 @@ MonoBehaviour:
   m_Name: Blue
   m_EditorClassIdentifier: Assembly-CSharp::KSM._00.Scripts.EnemySO
   Name: Blue
-  sprite: {fileID: 0}
-  prefab: {fileID: 0}
-  animatorController: {fileID: 9100000, guid: c148cb1bd2d9252428d7ce08afe05371, type: 2}
+  sprite: {fileID: 21300000, guid: 92161f867b352ad438a5d72bf47a0f63, type: 3}
+  prefab: {fileID: 1824461234960634528, guid: 53ca8c94f34bca841bdcf1e8dbc2eeef, type: 3}
+  animatorController: {fileID: 9100000, guid: a45a514993e20d0499b9a8be0027811b, type: 2}
   moveSpeed: 2.5
   maxHp: 130
   whatIsDetect:

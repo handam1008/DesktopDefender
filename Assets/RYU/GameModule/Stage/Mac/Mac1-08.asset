@@ -43,4 +43,4 @@ MonoBehaviour:
     isSpawn: 0
   getGold: 2600
   towerHp: 1200
-  maxStorage: 2160
+  maxStorage: 1530
