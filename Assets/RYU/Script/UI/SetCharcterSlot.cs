@@ -24,13 +24,17 @@ namespace RYU.Script.UI
             }
         }
         
+        public CharacterDataSoList Characters => charcters;
+
         public void SetCurrentCharacter()
         {
             RemoveAllCharcters();
-            foreach (var data in charcters.currentCharacter)
+            bool inFolder = GetComponentInParent<Character>() != null;
+            //캐릭터 창은 보유 목록, 전투 슬롯은 덱
+            foreach (var data in inFolder ? charcters.currentCharacter : charcters.InDeckDatas)
             {
                 GameObject slot = Instantiate(characterSlot, transform);
-                slot.GetComponent<CharacterSlot>().SetCharcterSlot(data, canSpawn: GetComponentInParent<Character>() == null);
+                slot.GetComponent<CharacterSlot>().SetCharcterSlot(data, canSpawn: !inFolder);
             }
         }
 

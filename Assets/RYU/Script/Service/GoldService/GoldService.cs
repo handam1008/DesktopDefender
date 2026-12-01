@@ -9,9 +9,18 @@ namespace RYU.Script.Service.GoldService
         [field:SerializeField] public int Gold { get; private set; }
         public event Action OnChanged;
 
+        private const string GoldKey = "Gold";
+
         private void Awake()
         {
             ServiceLocator.Register<IGoldService>(this);
+            Gold = PlayerPrefs.GetInt(GoldKey, Gold); 
+        }
+
+        private void Save()
+        {
+            PlayerPrefs.SetInt(GoldKey, Gold);
+            PlayerPrefs.Save();
         }
 
         private void OnDestroy()
@@ -22,6 +31,7 @@ namespace RYU.Script.Service.GoldService
         public void AddGold(int gold)
         {
             Gold += gold;
+            Save();
             OnChanged?.Invoke();
         }
 
@@ -30,6 +40,7 @@ namespace RYU.Script.Service.GoldService
             if (Gold >= gold)
             {
                 Gold -= gold;
+                Save();
                 OnChanged?.Invoke();
                 return true;
             }

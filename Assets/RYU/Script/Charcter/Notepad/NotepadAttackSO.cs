@@ -47,7 +47,7 @@ namespace RYU.Script.Charcter.Notepad
 
            var ps = PoolManager.Instance.Pop(notepadEndParticles.name);
            if (ps == null) return;
-           ps.GetGameObject().transform.position = unit.transform.position;
+           ps.GetGameObject().transform.position = unit.target.position;
            ps.GetGameObject().GetComponent<ParticleSystem>().Play();
            await UniTask.Delay(1000);
            PoolManager.Instance.Push(ps);

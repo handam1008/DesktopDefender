@@ -22,6 +22,8 @@ namespace RYU.Script.Stage
     {
         public List<StageData> stageDates;
         public int getGold;
+        public int towerHp = 1000;
+        public int maxStorage = 1440;
 
      
     }

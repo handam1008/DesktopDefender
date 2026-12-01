@@ -100,7 +100,7 @@ public abstract class AbstractUnit : MonoBehaviour
         {
             _note = notePrefab;
             _note.transform.position = transform.position;
-            _note.transform.localScale = new Vector2(notePrefab.transform.localScale.x/2, notePrefab.transform.localScale.y/2);
+           // _note.transform.localScale = new Vector2(notePrefab.transform.localScale.x/2, notePrefab.transform.localScale.y/2);
         }
             
 

@@ -13,14 +13,17 @@ MonoBehaviour:
   m_Name: CharacterList
   m_EditorClassIdentifier: Assembly-CSharp::RYU.Script.CharacterDataSoList
   charcterDatas:
-  - {fileID: 11400000, guid: 4880228560edeeb479d5f687b0a452b8, type: 2}
   - {fileID: 11400000, guid: ee4d4012daef1d9499d0892c66f0cd76, type: 2}
+  - {fileID: 11400000, guid: 05eff76fb4c0ee0449607b37bfef54ca, type: 2}
   - {fileID: 11400000, guid: 2762e0bbe4a0e884ab3738359838a72a, type: 2}
-  - {fileID: 11400000, guid: 4880228560edeeb479d5f687b0a452b8, type: 2}
-  - {fileID: 11400000, guid: 5d045db5e87b3154ba01825547d07c88, type: 2}
-  - {fileID: 11400000, guid: 05eff76fb4c0ee0449607b37bfef54ca, type: 2}
   - {fileID: 11400000, guid: 82219a876c582644cbd269b4930eed0a, type: 2}
+  - {fileID: 11400000, guid: 5d045db5e87b3154ba01825547d07c88, type: 2}
+  - {fileID: 11400000, guid: 4880228560edeeb479d5f687b0a452b8, type: 2}
   - {fileID: 11400000, guid: b7e27a0a1feb8694a952fa0e0d74fef1, type: 2}
+  - {fileID: 11400000, guid: 574fda8e87a6db441b68cb631c89ecc0, type: 2}
   currentCharacter:
-  - {fileID: 11400000, guid: ee4d4012daef1d9499d0892c66f0cd76, type: 2}
   - {fileID: 11400000, guid: 05eff76fb4c0ee0449607b37bfef54ca, type: 2}
+  - {fileID: 11400000, guid: ee4d4012daef1d9499d0892c66f0cd76, type: 2}
+  InDeckDatas:
+  - {fileID: 11400000, guid: 05eff76fb4c0ee0449607b37bfef54ca, type: 2}
+  - {fileID: 11400000, guid: ee4d4012daef1d9499d0892c66f0cd76, type: 2}

@@ -16,7 +16,7 @@ MonoBehaviour:
   sprite: {fileID: 21300000, guid: 2dcbb61639a0d834cb2e64cdade3bff4, type: 3}
   prefab: {fileID: 8990643378376136301, guid: bb55b842489f8504ab76f67952a1ea11, type: 3}
   animatorController: {fileID: 9100000, guid: 08a83f0999d8e114b80a40c504889755, type: 2}
-  moveSpeed: 2
+  moveSpeed: 2.2
   maxHp: 250
   whatIsDetect:
     serializedVersion: 2
@@ -32,5 +32,5 @@ MonoBehaviour:
   level: 1
   spawnStorage: 100
   attackStorage: 2
-  <Weight>k__BackingField: 12
-  spawnCoolTime: 5
+  <Weight>k__BackingField: 17.5
+  spawnCoolTime: 8

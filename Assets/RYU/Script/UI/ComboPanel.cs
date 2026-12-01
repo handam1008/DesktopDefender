@@ -15,7 +15,7 @@ namespace RYU.Script.UI
 
             foreach (Effect combo in support.effects)
             {
-                bool active = combo.characters.All(support.currentDeck.currentCharacter.Contains);
+                bool active = combo.characters.All(support.currentDeck.InDeckDatas.Contains);
                 Instantiate(rowTemplate, rowTemplate.transform.parent).Set(combo, active);
             }
         }

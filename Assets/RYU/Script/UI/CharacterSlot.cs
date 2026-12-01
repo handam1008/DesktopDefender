@@ -77,8 +77,8 @@ namespace RYU.Script.UI
 
         public void OnPointerClick(PointerEventData eventData)
         {
-            if (_folder != null && !eventData.dragging)
-                _folder.GetComponentInChildren<PowerUpPanel>(true).Select(_data);
+            if (_folder != null && !eventData.dragging && eventData.button == PointerEventData.InputButton.Right)
+                _folder.ShowContextMenu(_data, GetComponentInParent<SetCharcterSlot>().Characters, eventData);
         }
 
         public void OnBeginDrag(PointerEventData eventData)

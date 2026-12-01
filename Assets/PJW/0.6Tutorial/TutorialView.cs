@@ -4,15 +4,12 @@ using System.Threading.Tasks;
 using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
-using static UnityEngine.GraphicsBuffer;
 
 public class TutorialView : MonoBehaviour
 {
     [SerializeField] private TMP_Text titleText;//제목 텍스트 변수
 
     [SerializeField] private TMP_Text descriptionText;//내용 텍스트 변수   description = "묘사하다,표현하다,서술하다"
-
-    [SerializeField] private GameObject darkPannel;//검은색 패널 오브젝트
 
     [SerializeField] private RectTransform arrow;//이동시킬 화살표 UI
 
@@ -34,13 +31,6 @@ public class TutorialView : MonoBehaviour
         titleText.text = data.Title;
 
         descriptionText.text = data.Description;
-    }
-
-
-    public void SetDarkPannel(bool isActive)
-    //isActive DarkPanel활성 여부 설정
-    {
-        darkPannel.SetActive(isActive);
     }
 
     public void SetArrow(ArrowTarget target)
@@ -135,9 +125,6 @@ public class TutorialView : MonoBehaviour
         SetContent(data);
         //현제 단계의 데이터 전달한다.
 
-        SetDarkPannel(data.ShowDarkPanel);
-        //제목 및 내뇽 변경
-
         SetArrow(data.ArrowTarget);
         //검은색 패널 설정
 
@@ -161,9 +148,6 @@ public class TutorialView : MonoBehaviour
     {
         SetNotice(false);
         //안내판 비활성화
-
-        SetDarkPannel(false);
-        //검은색 패널 비활설화
 
         SetArrow(ArrowTarget.None);
         //화살표 위치 없음으로 설정

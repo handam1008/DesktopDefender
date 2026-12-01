@@ -18,7 +18,19 @@ namespace RYU.Script.UI
         [SerializeField] private RectTransform connectFill;
         [SerializeField] private float connectTime = 1f;
 
+        private const string ClearKey = "StageCleared";
         private NetworkStageItem _current;
+
+        private void Awake()
+        {
+            //저장된 진행도 복원 (앞 스테이지부터 순서대로 깬 수)
+            int cleared = PlayerPrefs.GetInt(ClearKey, 0);
+            for (int i = 0; i < cleared && i < items.Length; i++)
+            {
+                items[i].SetCleared();
+                if (i + 1 < items.Length) items[i + 1].Unlock();
+            }
+        }
 
         private void OnEnable()
         {
@@ -65,6 +77,8 @@ namespace RYU.Script.UI
                 int next = System.Array.IndexOf(items, _current) + 1;
                 if (next < items.Length)
                     items[next].Unlock();
+                PlayerPrefs.SetInt(ClearKey, Mathf.Max(PlayerPrefs.GetInt(ClearKey, 0), next));
+                PlayerPrefs.Save();
                 _current = null;
             }
 
