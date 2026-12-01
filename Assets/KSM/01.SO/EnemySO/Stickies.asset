@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Stickies
   m_EditorClassIdentifier: Assembly-CSharp::KSM._00.Scripts.EnemySO
   Name: "\uC2A4\uD2F0\uCEE4"
-  sprite: {fileID: 21300000, guid: 8b7f22decacceeaea4ceabe6b150e5ac, type: 3}
+  sprite: {fileID: 21300000, guid: b51fe1ca7c4c0397d721ffd87770cc4d, type: 3}
   prefab: {fileID: 6043266772044319355, guid: c6ca7ea72b321594baa0e90bfe508a00, type: 3}
   animatorController: {fileID: 9100000, guid: 9eb57660b816596d5a8194f3887b41ad, type: 2}
   moveSpeed: 2

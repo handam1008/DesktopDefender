@@ -25,6 +25,10 @@ public class TutorialView : MonoBehaviour
 
     [SerializeField] private MMF_Player openFeedback;//안내판이 확대 연출을 담당하는 변수이다.
 
+    [SerializeField] private Animator animator;
+
+    private int parameters = Animator.StringToHash("Talking");
+
     public void SetContent(TutorialData data)
     {
         //TutorialData데이터를 받아서 제목과 내용 설정하기
@@ -141,6 +145,8 @@ public class TutorialView : MonoBehaviour
 
         openFeedback.PlayFeedbacks();
         //mmf_player확대 연출
+
+        animator.SetBool(parameters, true);
     }
 
     
@@ -157,6 +163,8 @@ public class TutorialView : MonoBehaviour
 
         gachaButton.gameObject.SetActive(false);
         //가챠버튼 끄기
+
+        animator.SetBool(parameters, false);
     }
     //이렇게 HIde,Show를 묶는 이유는 Runner에 다양한 형태에 Hide,Show를 호출할빠에 이렇게 묶어서 호출하는 것이 더 효율적이라고 생각해서 이다.
 }

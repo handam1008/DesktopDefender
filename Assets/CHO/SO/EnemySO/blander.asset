@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: blander
   m_EditorClassIdentifier: Assembly-CSharp::KSM._00.Scripts.EnemySO
   Name: blander
-  sprite: {fileID: 0}
+  sprite: {fileID: 21300000, guid: 672ed9a04b10430491e47e771df0aaf8, type: 3}
   prefab: {fileID: 0}
   animatorController: {fileID: 0}
   moveSpeed: 2.5
@@ -28,4 +28,4 @@ MonoBehaviour:
   attackCoolTime: 3
   attackDmg: 20
   vaccinegauge: 20
-  type: 0
+  charaterType: 0

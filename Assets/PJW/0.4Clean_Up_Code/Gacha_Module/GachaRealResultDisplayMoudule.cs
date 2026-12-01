@@ -4,6 +4,7 @@ using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
 using UnityEngine.SceneManagement;
+using System.Threading.Tasks;
 
 public class GachaRealResultDisplayMoudule : MonoBehaviour,IGachaEnterModule,IGachaMarkModule,IGachaExitModule
 {
@@ -13,14 +14,22 @@ public class GachaRealResultDisplayMoudule : MonoBehaviour,IGachaEnterModule,IGa
 
     [SerializeField] private TextMeshProUGUI textUI;
 
-    public void Init()
+    [SerializeField] private GameObject text;
+
+    public async void Init()
     {
         resultUi.SetActive(true);
+
+        await Task.Delay(4*100*6);
+
+        if(Gacha_probability_Manger.instance.IsFrist)
+        {
+            text.SetActive(true);
+        }
     }
 
     public void Enter()
     {
-
     }
 
     public void Mark(CharacterDataSO characterDataSO)
@@ -35,5 +44,6 @@ public class GachaRealResultDisplayMoudule : MonoBehaviour,IGachaEnterModule,IGa
     public void Exit()
     {
         resultUi.SetActive(false);
+        text.SetActive(false);
     }
 }

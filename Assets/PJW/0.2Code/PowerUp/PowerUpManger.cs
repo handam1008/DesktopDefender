@@ -7,6 +7,13 @@ public class PowerUpManger : MonoBehaviour
 
     public int CharacterNumber { get; private set; }
 
+    public static PowerUpManger instance;
+
+    private void Awake()
+    {
+        instance = this;
+    }
+
     public void LevelPowerUp()
     {
         CharacterDataSO charater = CharacterDataSoList.charcterDatas[CharacterNumber];

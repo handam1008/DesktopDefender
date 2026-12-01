@@ -301,7 +301,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 0
-        y: 1120
+        y: 1368
         width: 208
         height: 140
       alignment: 0
@@ -323,7 +323,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 208
-        y: 1120
+        y: 1368
         width: 208
         height: 140
       alignment: 0
@@ -345,7 +345,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 416
-        y: 1120
+        y: 1368
         width: 208
         height: 140
       alignment: 0
@@ -367,7 +367,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 624
-        y: 1120
+        y: 1368
         width: 208
         height: 140
       alignment: 0
@@ -389,7 +389,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 832
-        y: 1120
+        y: 1368
         width: 208
         height: 140
       alignment: 0
@@ -411,7 +411,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 1040
-        y: 1120
+        y: 1368
         width: 208
         height: 140
       alignment: 0
@@ -432,8 +432,8 @@ TextureImporter:
       name: Chess_Titan_006
       rect:
         serializedVersion: 2
-        x: 1248
-        y: 1120
+        x: 0
+        y: 1216
         width: 208
         height: 140
       alignment: 0
@@ -454,8 +454,8 @@ TextureImporter:
       name: Chess_Titan_007
       rect:
         serializedVersion: 2
-        x: 0
-        y: 980
+        x: 208
+        y: 1216
         width: 208
         height: 140
       alignment: 0
@@ -476,8 +476,8 @@ TextureImporter:
       name: Chess_Titan_008
       rect:
         serializedVersion: 2
-        x: 208
-        y: 980
+        x: 416
+        y: 1216
         width: 208
         height: 140
       alignment: 0
@@ -498,8 +498,8 @@ TextureImporter:
       name: Chess_Titan_009
       rect:
         serializedVersion: 2
-        x: 416
-        y: 980
+        x: 624
+        y: 1216
         width: 208
         height: 140
       alignment: 0
@@ -520,8 +520,8 @@ TextureImporter:
       name: Chess_Titan_010
       rect:
         serializedVersion: 2
-        x: 624
-        y: 980
+        x: 832
+        y: 1216
         width: 208
         height: 140
       alignment: 0
@@ -542,8 +542,8 @@ TextureImporter:
       name: Chess_Titan_011
       rect:
         serializedVersion: 2
-        x: 832
-        y: 980
+        x: 1040
+        y: 1216
         width: 208
         height: 140
       alignment: 0
@@ -564,8 +564,8 @@ TextureImporter:
       name: Chess_Titan_012
       rect:
         serializedVersion: 2
-        x: 1040
-        y: 980
+        x: 0
+        y: 1064
         width: 208
         height: 140
       alignment: 0
@@ -586,8 +586,8 @@ TextureImporter:
       name: Chess_Titan_013
       rect:
         serializedVersion: 2
-        x: 1248
-        y: 980
+        x: 208
+        y: 1064
         width: 208
         height: 140
       alignment: 0
@@ -608,8 +608,8 @@ TextureImporter:
       name: Chess_Titan_014
       rect:
         serializedVersion: 2
-        x: 0
-        y: 840
+        x: 416
+        y: 1064
         width: 208
         height: 140
       alignment: 0
@@ -630,8 +630,8 @@ TextureImporter:
       name: Chess_Titan_015
       rect:
         serializedVersion: 2
-        x: 208
-        y: 840
+        x: 624
+        y: 1064
         width: 208
         height: 140
       alignment: 0
@@ -652,8 +652,8 @@ TextureImporter:
       name: Chess_Titan_016
       rect:
         serializedVersion: 2
-        x: 416
-        y: 840
+        x: 832
+        y: 1064
         width: 208
         height: 140
       alignment: 0
@@ -674,8 +674,8 @@ TextureImporter:
       name: Chess_Titan_017
       rect:
         serializedVersion: 2
-        x: 624
-        y: 840
+        x: 1040
+        y: 1064
         width: 208
         height: 140
       alignment: 0
@@ -696,8 +696,8 @@ TextureImporter:
       name: Chess_Titan_018
       rect:
         serializedVersion: 2
-        x: 832
-        y: 840
+        x: 0
+        y: 912
         width: 208
         height: 140
       alignment: 0
@@ -718,8 +718,8 @@ TextureImporter:
       name: Chess_Titan_019
       rect:
         serializedVersion: 2
-        x: 1040
-        y: 840
+        x: 208
+        y: 912
         width: 208
         height: 140
       alignment: 0
@@ -740,8 +740,8 @@ TextureImporter:
       name: Chess_Titan_020
       rect:
         serializedVersion: 2
-        x: 1248
-        y: 840
+        x: 416
+        y: 912
         width: 208
         height: 140
       alignment: 0
@@ -762,8 +762,8 @@ TextureImporter:
       name: Chess_Titan_021
       rect:
         serializedVersion: 2
-        x: 0
-        y: 700
+        x: 624
+        y: 912
         width: 208
         height: 140
       alignment: 0
@@ -784,8 +784,8 @@ TextureImporter:
       name: Chess_Titan_022
       rect:
         serializedVersion: 2
-        x: 208
-        y: 700
+        x: 832
+        y: 912
         width: 208
         height: 140
       alignment: 0
@@ -806,8 +806,8 @@ TextureImporter:
       name: Chess_Titan_023
       rect:
         serializedVersion: 2
-        x: 416
-        y: 700
+        x: 1040
+        y: 912
         width: 208
         height: 140
       alignment: 0
@@ -828,10 +828,10 @@ TextureImporter:
       name: Chess_Titan_024
       rect:
         serializedVersion: 2
-        x: 624
-        y: 700
+        x: 0
+        y: 760
         width: 208
-        height: 140
+        height: 152
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -850,8 +850,8 @@ TextureImporter:
       name: Chess_Titan_025
       rect:
         serializedVersion: 2
-        x: 832
-        y: 700
+        x: 208
+        y: 760
         width: 208
         height: 140
       alignment: 0
@@ -872,8 +872,8 @@ TextureImporter:
       name: Chess_Titan_026
       rect:
         serializedVersion: 2
-        x: 1040
-        y: 700
+        x: 416
+        y: 760
         width: 208
         height: 140
       alignment: 0
@@ -894,8 +894,8 @@ TextureImporter:
       name: Chess_Titan_027
       rect:
         serializedVersion: 2
-        x: 1248
-        y: 700
+        x: 624
+        y: 760
         width: 208
         height: 140
       alignment: 0
@@ -916,8 +916,8 @@ TextureImporter:
       name: Chess_Titan_028
       rect:
         serializedVersion: 2
-        x: 0
-        y: 560
+        x: 832
+        y: 760
         width: 208
         height: 140
       alignment: 0
@@ -938,8 +938,8 @@ TextureImporter:
       name: Chess_Titan_029
       rect:
         serializedVersion: 2
-        x: 208
-        y: 560
+        x: 1040
+        y: 760
         width: 208
         height: 140
       alignment: 0
@@ -960,8 +960,8 @@ TextureImporter:
       name: Chess_Titan_030
       rect:
         serializedVersion: 2
-        x: 416
-        y: 560
+        x: 0
+        y: 608
         width: 208
         height: 140
       alignment: 0
@@ -982,8 +982,8 @@ TextureImporter:
       name: Chess_Titan_031
       rect:
         serializedVersion: 2
-        x: 624
-        y: 560
+        x: 208
+        y: 608
         width: 208
         height: 140
       alignment: 0
@@ -1004,8 +1004,8 @@ TextureImporter:
       name: Chess_Titan_032
       rect:
         serializedVersion: 2
-        x: 832
-        y: 560
+        x: 416
+        y: 608
         width: 208
         height: 140
       alignment: 0
@@ -1026,8 +1026,8 @@ TextureImporter:
       name: Chess_Titan_033
       rect:
         serializedVersion: 2
-        x: 1040
-        y: 560
+        x: 624
+        y: 608
         width: 208
         height: 140
       alignment: 0
@@ -1048,8 +1048,8 @@ TextureImporter:
       name: Chess_Titan_034
       rect:
         serializedVersion: 2
-        x: 1248
-        y: 560
+        x: 832
+        y: 608
         width: 208
         height: 140
       alignment: 0
@@ -1070,8 +1070,8 @@ TextureImporter:
       name: Chess_Titan_035
       rect:
         serializedVersion: 2
-        x: 0
-        y: 420
+        x: 1040
+        y: 608
         width: 208
         height: 140
       alignment: 0
@@ -1092,8 +1092,8 @@ TextureImporter:
       name: Chess_Titan_036
       rect:
         serializedVersion: 2
-        x: 208
-        y: 420
+        x: 0
+        y: 456
         width: 208
         height: 140
       alignment: 0
@@ -1114,8 +1114,8 @@ TextureImporter:
       name: Chess_Titan_037
       rect:
         serializedVersion: 2
-        x: 416
-        y: 420
+        x: 208
+        y: 456
         width: 208
         height: 140
       alignment: 0
@@ -1136,8 +1136,8 @@ TextureImporter:
       name: Chess_Titan_038
       rect:
         serializedVersion: 2
-        x: 624
-        y: 420
+        x: 416
+        y: 456
         width: 208
         height: 140
       alignment: 0
@@ -1158,8 +1158,8 @@ TextureImporter:
       name: Chess_Titan_039
       rect:
         serializedVersion: 2
-        x: 832
-        y: 420
+        x: 624
+        y: 456
         width: 208
         height: 140
       alignment: 0
@@ -1180,8 +1180,8 @@ TextureImporter:
       name: Chess_Titan_040
       rect:
         serializedVersion: 2
-        x: 1040
-        y: 420
+        x: 832
+        y: 456
         width: 208
         height: 140
       alignment: 0
@@ -1202,8 +1202,8 @@ TextureImporter:
       name: Chess_Titan_041
       rect:
         serializedVersion: 2
-        x: 1248
-        y: 420
+        x: 1040
+        y: 456
         width: 208
         height: 140
       alignment: 0
@@ -1225,7 +1225,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 0
-        y: 280
+        y: 304
         width: 208
         height: 140
       alignment: 0
@@ -1247,7 +1247,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 208
-        y: 280
+        y: 304
         width: 208
         height: 140
       alignment: 0
@@ -1269,7 +1269,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 416
-        y: 280
+        y: 304
         width: 208
         height: 140
       alignment: 0
@@ -1291,7 +1291,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 624
-        y: 280
+        y: 304
         width: 208
         height: 140
       alignment: 0
@@ -1313,7 +1313,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 832
-        y: 280
+        y: 304
         width: 208
         height: 140
       alignment: 0
@@ -1335,7 +1335,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 1040
-        y: 280
+        y: 304
         width: 208
         height: 140
       alignment: 0
@@ -1356,8 +1356,8 @@ TextureImporter:
       name: Chess_Titan_048
       rect:
         serializedVersion: 2
-        x: 1248
-        y: 280
+        x: 0
+        y: 152
         width: 208
         height: 140
       alignment: 0
@@ -1378,8 +1378,8 @@ TextureImporter:
       name: Chess_Titan_049
       rect:
         serializedVersion: 2
-        x: 0
-        y: 140
+        x: 208
+        y: 152
         width: 208
         height: 140
       alignment: 0
@@ -1400,8 +1400,8 @@ TextureImporter:
       name: Chess_Titan_050
       rect:
         serializedVersion: 2
-        x: 208
-        y: 140
+        x: 416
+        y: 152
         width: 208
         height: 140
       alignment: 0
@@ -1422,8 +1422,8 @@ TextureImporter:
       name: Chess_Titan_051
       rect:
         serializedVersion: 2
-        x: 416
-        y: 140
+        x: 624
+        y: 152
         width: 208
         height: 140
       alignment: 0
@@ -1444,8 +1444,8 @@ TextureImporter:
       name: Chess_Titan_052
       rect:
         serializedVersion: 2
-        x: 624
-        y: 140
+        x: 832
+        y: 152
         width: 208
         height: 140
       alignment: 0
@@ -1466,8 +1466,8 @@ TextureImporter:
       name: Chess_Titan_053
       rect:
         serializedVersion: 2
-        x: 832
-        y: 140
+        x: 1040
+        y: 152
         width: 208
         height: 140
       alignment: 0
@@ -1488,8 +1488,8 @@ TextureImporter:
       name: Chess_Titan_054
       rect:
         serializedVersion: 2
-        x: 1040
-        y: 140
+        x: 0
+        y: 0
         width: 208
         height: 140
       alignment: 0
@@ -1510,8 +1510,8 @@ TextureImporter:
       name: Chess_Titan_055
       rect:
         serializedVersion: 2
-        x: 1248
-        y: 140
+        x: 208
+        y: 0
         width: 208
         height: 140
       alignment: 0
@@ -1532,7 +1532,7 @@ TextureImporter:
       name: Chess_Titan_056
       rect:
         serializedVersion: 2
-        x: 0
+        x: 416
         y: 0
         width: 208
         height: 140
@@ -1554,7 +1554,7 @@ TextureImporter:
       name: Chess_Titan_057
       rect:
         serializedVersion: 2
-        x: 208
+        x: 624
         y: 0
         width: 208
         height: 140

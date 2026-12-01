@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 367aeb8fe4a133248a7108985cc881b1, type: 3}
+  m_Name: BlueMarqueeAttack
+  m_EditorClassIdentifier: Assembly-CSharp::BlueMarqueeAttackSO
+  font: {fileID: 0}
+  bracketColor: {r: 0.25, g: 0.45, b: 1, a: 1}
+  fragmentColors:
+  - {r: 0.25, g: 0.45, b: 1, a: 1}
+  - {r: 1, g: 1, b: 1, a: 1}
+  sortingOrderOffset: 10
+  bracketFontSize: 8
+  bracketPadding: 0.15
+  bracketStartDistance: 1.2
+  wrapTime: 0.25
+  squeezeTime: 0.12
+  squeezeRate: 0.75
+  popTime: 0.2
+  popScale: 1.6
+  showKeyword: 1
+  keyword: <marquee>
+  keywordFontSize: 4
+  keywordRise: 0.6
+  fragmentFx: {fileID: 6411649160760771854, guid: 23c2c7eb179cf4145a3e098cc201725d, type: 3}
+  fragmentChars: <>/marquee
+  fragmentCount: 10
+  fragmentFontSize: {x: 3, y: 5}
+  fragmentDistance: {x: 0.6, y: 1.4}
+  fragmentLifeTime: 0.45
+  knockbackDistance: 1
+  knockbackTime: 0.2
