@@ -13,11 +13,11 @@ MonoBehaviour:
   m_Name: Raw Therapee
   m_EditorClassIdentifier: Assembly-CSharp::KSM._00.Scripts.EnemySO
   Name: Raw Therapee
-  sprite: {fileID: 21300000, guid: 767a660a43fa433db97ab336084d37f1, type: 3}
+  sprite: {fileID: 0}
   prefab: {fileID: 7851764989880950630, guid: fb771b5b50e82214cbeb6aab172407c8, type: 3}
-  animatorController: {fileID: 0}
+  animatorController: {fileID: 9100000, guid: e870afe7c89437443acb6a560836da2b, type: 2}
   moveSpeed: 3
-  maxHp: 120
+  maxHp: 200
   whatIsDetect:
     serializedVersion: 2
     m_Bits: 64
@@ -26,6 +26,6 @@ MonoBehaviour:
   - 0.8
   attackRange: 1.44
   attackCoolTime: 2.47
-  attackDmg: 20
+  attackDmg: 40
   vaccinegauge: 20
   charaterType: 0

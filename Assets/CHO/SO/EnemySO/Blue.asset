@@ -13,9 +13,9 @@ MonoBehaviour:
   m_Name: Blue
   m_EditorClassIdentifier: Assembly-CSharp::KSM._00.Scripts.EnemySO
   Name: Blue
-  sprite: {fileID: 21300000, guid: 0b8b867b80f74ba9b9ad35c6dca67c8b, type: 3}
-  prefab: {fileID: 1824461234960634528, guid: 53ca8c94f34bca841bdcf1e8dbc2eeef, type: 3}
-  animatorController: {fileID: 0}
+  sprite: {fileID: 0}
+  prefab: {fileID: 0}
+  animatorController: {fileID: 9100000, guid: c148cb1bd2d9252428d7ce08afe05371, type: 2}
   moveSpeed: 2.5
   maxHp: 130
   whatIsDetect:
@@ -25,7 +25,7 @@ MonoBehaviour:
   knockbackList:
   - 0.8
   attackRange: 5.5
-  attackCoolTime: 3.2
+  attackCoolTime: 2.1
   attackDmg: 40
   vaccinegauge: 12
   charaterType: 0

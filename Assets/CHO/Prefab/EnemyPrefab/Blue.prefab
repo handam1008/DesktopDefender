@@ -50,7 +50,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BugEnemy
   <UnitSo>k__BackingField: {fileID: 11400000, guid: d556ff146fb7082478e544121004d4bd, type: 2}
-  <Attack>k__BackingField: {fileID: 11400000, guid: 30d504defeae29d43b2aaee004e492b4, type: 2}
+  <Attack>k__BackingField: {fileID: 11400000, guid: 18170ff1583141afa681c0b048d69355, type: 2}
   target: {fileID: 0}
   lastAttackTime: 0
 --- !u!114 &280832669168702687
