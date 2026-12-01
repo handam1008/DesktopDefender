@@ -13,8 +13,8 @@ MonoBehaviour:
   m_Name: Ferris
   m_EditorClassIdentifier: Assembly-CSharp::KSM._00.Scripts.EnemySO
   Name: Ferris
-  sprite: {fileID: 0}
-  prefab: {fileID: 0}
+  sprite: {fileID: 21300000, guid: f1672ee891234585ba75a6a823d2cc5d, type: 3}
+  prefab: {fileID: 7473200588191562161, guid: afb0896b7e9939446aedfa19001510f3, type: 3}
   animatorController: {fileID: 0}
   moveSpeed: 5
   maxHp: 120
@@ -28,4 +28,4 @@ MonoBehaviour:
   attackCoolTime: 0.35
   attackDmg: 13
   vaccinegauge: 12
-  type: 0
+  charaterType: 0

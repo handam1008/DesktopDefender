@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Gimp
   m_EditorClassIdentifier: Assembly-CSharp::KSM._00.Scripts.EnemySO
   Name: Gimp
-  sprite: {fileID: 4669195412993955854, guid: 664b475c98a0d974aa6fc6cd9569cb9e, type: 3}
+  sprite: {fileID: 21300000, guid: 23767b127a9625449854c57657c759ad, type: 3}
   prefab: {fileID: 7259218679722850842, guid: 3e023c8f8e3e4b242be9e006d886ba33, type: 3}
   animatorController: {fileID: 9100000, guid: 5c2fcfdcc7e12fa488f2c2c614dbb0b5, type: 2}
   moveSpeed: 3
@@ -28,4 +28,4 @@ MonoBehaviour:
   attackCoolTime: 3
   attackDmg: 30
   vaccinegauge: 10
-  type: 0
+  charaterType: 0

@@ -21,16 +21,18 @@ namespace RYU.Script.Tower
         private void LateUpdate()
         {
             int max = health._maxHealth;
-            float remain = health.Health;
+            float value = health.Health;
 
+            //아군 타워는 저장공간 사용량: 바이러스 피해 + 유닛 KB가 0에서 최대치로 차오른다
             if (_isPlayer)
             {
+                value = max - health.Health;
                 _storage ??= ServiceLocator.Get<IStorageService>();
                 if (_storage != null && _storage.MaxStorage > 0)
-                    remain -= max * (float)_storage.CurrentStorage / _storage.MaxStorage;
+                    value += max * (float)_storage.CurrentStorage / _storage.MaxStorage;
             }
 
-            text.SetText("{0}/{1}", Mathf.Max(0, Mathf.FloorToInt(remain)), max);
+            text.SetText("{0}/{1}", Mathf.Clamp(Mathf.FloorToInt(value), 0, max), max);
         }
     }
 }

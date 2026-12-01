@@ -83,7 +83,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 21300000, guid: 3fc01d2fd7e779f418d5c4238e9b4fac, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 767a660a43fa433db97ab336084d37f1, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -193,6 +193,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4b105695aea9407d8419f253d2816b3f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MoveSystem
+  SpeedMultiplier: 1
 --- !u!61 &6012359847116612823
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -237,7 +238,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 1, y: 1}
+  m_Size: {x: 1.0249999, y: 1.0450001}
   m_EdgeRadius: 0
 --- !u!50 &9036693623535841543
 Rigidbody2D:
@@ -279,4 +280,3 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HealthSystem
   <Health>k__BackingField: 0
-  _maxHealth: 0

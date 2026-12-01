@@ -229,7 +229,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0.050866127, y: 0.67969906}
+  m_Offset: {x: 0, y: 0}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0, y: 0}
@@ -239,7 +239,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 1.4337007, y: 1.3849099}
+  m_Size: {x: 1.4609375, y: 1.6015625}
   m_EdgeRadius: 0
 --- !u!50 &2296123503213925902
 Rigidbody2D:
@@ -301,6 +301,10 @@ PrefabInstance:
       propertyPath: ShapeModule.m_Sprite
       value: 
       objectReference: {fileID: 21300000, guid: cbc4d6e16f657a140af51117cc0af158, type: 3}
+    - target: {fileID: 7519050665447161293, guid: d53f4fa2439470440ab9b8ed52628084, type: 3}
+      propertyPath: ShapeModule.radiusThickness
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 8494825859360085059, guid: d53f4fa2439470440ab9b8ed52628084, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0

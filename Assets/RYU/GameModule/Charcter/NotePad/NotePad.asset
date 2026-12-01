@@ -31,6 +31,6 @@ MonoBehaviour:
   <WhatIsStrong>k__BackingField: []
   level: 1
   spawnStorage: 80
-  attackStorage: 8
+  attackStorage: 1
   <Weight>k__BackingField: 17.5
   spawnCoolTime: 6
