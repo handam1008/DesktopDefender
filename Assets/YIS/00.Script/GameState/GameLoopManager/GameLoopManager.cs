@@ -5,9 +5,11 @@ public class GameLoopManager : GameLoop
     public static GameLoopManager Instance { get; private set; }
 
     GameStateMachine _machine = new GameStateMachine();
+    public bool IsBattling => _machine.CurState is Bettleing;
     [field:SerializeField] public GameObject BlueScreen { get; private set; }
     [field:SerializeField] public TestGameEndTrigger EndTrigger { get; private set; }
     [field:SerializeField] public GameObject KillingField { get; private set; }
+    [field:SerializeField] public SupportEffect Support { get; private set; }
 
 
     private void Awake()
@@ -32,6 +34,11 @@ public class GameLoopManager : GameLoop
     public void ChangeState(CurrentGameType type)
     {
         _machine.ChangeState(type);
+    }
+
+    private void OnDestroy()
+    {
+        if (Instance == this && Support != null) Support.SetApplied(false);
     }
 
     private void Update()

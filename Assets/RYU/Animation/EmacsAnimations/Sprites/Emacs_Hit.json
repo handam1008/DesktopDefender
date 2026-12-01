@@ -1,0 +1,47 @@
+{ "frames": [
+   {
+    "filename": "Emacs_Animations #Hit 0.aseprite",
+    "frame": { "x": 0, "y": 0, "w": 160, "h": 112 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 160, "h": 112 },
+    "sourceSize": { "w": 160, "h": 112 },
+    "duration": 60
+   },
+   {
+    "filename": "Emacs_Animations #Hit 1.aseprite",
+    "frame": { "x": 160, "y": 0, "w": 160, "h": 112 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 160, "h": 112 },
+    "sourceSize": { "w": 160, "h": 112 },
+    "duration": 100
+   },
+   {
+    "filename": "Emacs_Animations #Hit 2.aseprite",
+    "frame": { "x": 320, "y": 0, "w": 160, "h": 112 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 160, "h": 112 },
+    "sourceSize": { "w": 160, "h": 112 },
+    "duration": 90
+   },
+   {
+    "filename": "Emacs_Animations #Hit 3.aseprite",
+    "frame": { "x": 480, "y": 0, "w": 160, "h": 112 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 160, "h": 112 },
+    "sourceSize": { "w": 160, "h": 112 },
+    "duration": 130
+   }
+ ],
+ "meta": {
+  "app": "https://www.aseprite.org/",
+  "version": "1.3.18.6-x64",
+  "image": "Emacs_Hit.png",
+  "format": "RGBA8888",
+  "size": { "w": 640, "h": 112 },
+  "scale": "1"
+ }
+}

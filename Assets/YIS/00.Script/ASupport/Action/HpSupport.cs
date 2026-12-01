@@ -5,7 +5,7 @@ public class HpSupport : ISupportAction
 {
     public void ApplyCorrection(CharacterDataSO charcter, int amount)
     {
-        //charcter.maxHp += amount;        
+        charcter.maxHp += amount;
     }
 
     public string SupportDiscription(int amount)

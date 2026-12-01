@@ -31,7 +31,13 @@ namespace RYU.Script.Service.StorageService
 
         public void MinusStorage(int kb)
         {
-            CurrentStorage = Mathf.Max(0, CurrentStorage - kb);  
+            CurrentStorage = Mathf.Max(0, CurrentStorage - kb);
+            OnChanged?.Invoke();
+        }
+
+        public void SetMaxStorage(int kb)
+        {
+            maxStorage = kb;
             OnChanged?.Invoke();
         }
     }

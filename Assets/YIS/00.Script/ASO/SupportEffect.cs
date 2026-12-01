@@ -39,24 +39,33 @@ public class SupportEffect : ScriptableObject
         {SupportType.Speed, new SpeedSupport()}
     };
 
-    public void TrySupport()
+    [NonSerialized] private bool _applied;
+
+    public void SetApplied(bool applied)
+    {
+        if (_applied == applied) return;
+        _applied = applied;
+        TrySupport(applied ? 1 : -1);
+    }
+
+    public void TrySupport(int sign = 1)
     {
         for(int i = 0; i < effects.Count; ++i)
         {
-            CharacterDataSO[] intersetion = effects[i].characters.Intersect(currentDeck.currentCharacter).ToArray();
+            CharacterDataSO[] intersetion = effects[i].characters.Intersect(currentDeck.InDeckDatas).ToArray();
             
             if (intersetion.Length != effects[i].characters.Length || effects[i].characters.Length == 0)
             {
                 Debug.LogWarning("콤보 유닛이 없거나 부족함");
                 continue;
             }
-            GetSupport(i, intersetion);
+            GetSupport(i, intersetion, sign);
         }
          
     }
 
     
-    public void GetSupport(int index, CharacterDataSO[] charcterList)
+    public void GetSupport(int index, CharacterDataSO[] charcterList, int sign = 1)
     {
         
         Effect combo = effects[index];
@@ -70,7 +79,7 @@ public class SupportEffect : ScriptableObject
 
         foreach(CharacterDataSO charcter in charcterList)
         {
-            doSuppoet.ApplyCorrection(charcter, combo.correctionVal);
+            doSuppoet.ApplyCorrection(charcter, combo.correctionVal * sign);
             combo.supportDiscription = doSuppoet.SupportDiscription(combo.correctionVal);
         }
             Debug.Log(combo.supportDiscription);

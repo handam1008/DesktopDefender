@@ -14,7 +14,6 @@ namespace RYU.Script.Stage
         public float countInterval = 0.5f;
         public float percent;
         public bool once;
-        public EnemySO reviveEnemy;
         public bool isSpawn;
     }
     
@@ -23,6 +22,8 @@ namespace RYU.Script.Stage
     {
         public List<StageData> stageDates;
         public int getGold;
+        public int towerHp = 1000;
+        public int maxStorage = 1440;
 
      
     }

@@ -1,4 +1,6 @@
-﻿using RYU.Script.Stage;
+﻿using DevLib.ServiceLocator;
+using RYU.Script.Service.StorageService;
+using RYU.Script.Stage;
 using UnityEngine;
 using System.Collections;
 
@@ -19,7 +21,8 @@ namespace RYU.Script.Tower
 
         private void OnEnable()
         {
-            HpCompo.Init(UnitSo.maxHp, UnitSo);
+            HpCompo.Init(stage.towerHp, UnitSo);
+            ServiceLocator.Get<IStorageService>()?.SetMaxStorage(stage.maxStorage);
             _canCreate = true;
             _count = 0;
             foreach (var data in stage.stageDates)
@@ -96,14 +99,12 @@ namespace RYU.Script.Tower
                 if (i > 0) yield return new WaitForSeconds(data.countInterval);
                 GameObject enemy = Instantiate(data.enemy.prefab, transform.position, Quaternion.identity);
                 Debug.Log(enemy.name + "소환!");
-                if (data.reviveEnemy != null)
-                    enemy.GetComponent<HealthSystem>().OnReceive += () => Instantiate(data.reviveEnemy.prefab, transform.position, Quaternion.identity);
             }
         }
 
         private void OnDisable()
         {
-            HpCompo.Init(UnitSo.maxHp, UnitSo);
+            HpCompo.Init(stage.towerHp, UnitSo);
         }
 
     }

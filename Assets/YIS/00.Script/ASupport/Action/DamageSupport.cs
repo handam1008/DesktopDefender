@@ -4,7 +4,7 @@ internal class DamageSupport : ISupportAction
 {
     public void ApplyCorrection(CharacterDataSO charcter, int amount)
     {
-      //  charcter.attackDmg += amount;
+        charcter.attackDmg += amount;
     }
 
     public string SupportDiscription(int amount)

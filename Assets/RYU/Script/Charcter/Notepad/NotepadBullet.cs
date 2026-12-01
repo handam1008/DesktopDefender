@@ -43,7 +43,7 @@ namespace RYU.Script.Charcter.Notepad
         {
             if (!gameObject.activeSelf) return;
             if (other.CompareTag("Character")) return;
-            if (other.TryGetComponent(out AbstractUnit healthSystem) && !healthSystem.HpCompo.Dead)
+            if (other.TryGetComponent(out AbstractUnit healthSystem) && !healthSystem.HpCompo.Dead)  // 유닛을 넘겨야함
             {
                 healthSystem.HpCompo.Damage(_attackDamage,healthSystem);
                 PoolManager.Instance.Push(this);

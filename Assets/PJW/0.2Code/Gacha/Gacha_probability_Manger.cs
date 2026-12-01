@@ -9,6 +9,8 @@ public class Gacha_probability_Manger : MonoBehaviour
 
     [SerializeField] private CharacterDataSO fristCharacter;
 
+    [SerializeField] private Material material;
+
     private Dictionary<int, float> weighsDic = new();
 
     private float sumWeigh;
@@ -48,14 +50,33 @@ public class Gacha_probability_Manger : MonoBehaviour
         {
             if(n<pair.Value)
             {
-                if(CharacterData.currentCharacter.Length <= 2)
+                if(!CharacterData.currentCharacter.Contains(fristCharacter))
                 {
                     CharacterDataSO = fristCharacter;
-                    CharacterData.charcterDatas.Append(CharacterDataSO);
+                    CharacterData.currentCharacter = CharacterData.currentCharacter.Append(CharacterDataSO).Distinct().ToArray();
                     return fristCharacter;
                 }
                 CharacterDataSO = CharacterData.charcterDatas[pair.Key];
-                CharacterData.charcterDatas.Append(CharacterDataSO);
+                CharacterData.currentCharacter = CharacterData.currentCharacter.Append(CharacterDataSO).Distinct().ToArray();
+                CharcterRank charcterRank = CharacterDataSO.charcterRank;
+                if (charcterRank == CharcterRank.NORMAL)
+                {
+                    material.SetFloat("_HologramFade", 0f);
+                    material.SetFloat("_OuterOutlineFade", 0f);
+                    material.SetFloat("_GlitchFade", 0f);
+                }
+                else if (charcterRank == CharcterRank.RARE)
+                {
+                    material.SetFloat("_HologramFade", 0f);
+                    material.SetFloat("_OuterOutlineFade", 0f);
+                    material.SetFloat("_GlitchFade", 1f);
+                }
+                else if (charcterRank == CharcterRank.HIDDEN)
+                {
+                    material.SetFloat("_HologramFade", 0.86f);
+                    material.SetFloat("_OuterOutlineFade", 0.98f);
+                    material.SetFloat("_GlitchFade", 0f);
+                }
                 return CharacterData.charcterDatas[pair.Key];
             }
             n -= pair.Value;

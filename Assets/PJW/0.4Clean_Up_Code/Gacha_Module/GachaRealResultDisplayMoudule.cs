@@ -3,6 +3,7 @@ using RYU.Script.Charcter;
 using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
+using UnityEngine.SceneManagement;
 
 public class GachaRealResultDisplayMoudule : MonoBehaviour,IGachaEnterModule,IGachaMarkModule,IGachaExitModule
 {
@@ -28,6 +29,8 @@ public class GachaRealResultDisplayMoudule : MonoBehaviour,IGachaEnterModule,IGa
         imageUI.sprite = characterDataSO.sprite;
         textUI.text = $"{characterDataSO.charcterRank}";
     }
+
+    public void ReturnToMain() => SceneManager.LoadScene("MainScene");
 
     public void Exit()
     {

@@ -9,5 +9,6 @@ namespace RYU.Script.Service.StorageService
         event Action OnChanged;
         bool AddStorage(int kb);
         void MinusStorage(int kb);
+        void SetMaxStorage(int kb);
     }
 }
