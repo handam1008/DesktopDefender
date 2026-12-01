@@ -16,15 +16,19 @@ namespace RYU.Script.UI
         [SerializeField] private TextMeshProUGUI statText;
         [SerializeField] private TextMeshProUGUI costText;
         [SerializeField] private Button powerUpButton;
+        private const int TowerHpPerLevel = 100;
+
         private CharacterDataSO _data;
+        private bool _isTower;
 
         private void Awake() => powerUpButton.onClick.AddListener(PowerUp);
 
         private void OnEnable() => Refresh();
 
-        public void Select(CharacterDataSO data)
+        public void Select(CharacterDataSO data, bool isTower = false)
         {
             _data = data;
+            _isTower = isTower;
             Refresh();
         }
 
@@ -33,7 +37,14 @@ namespace RYU.Script.UI
         private void PowerUp()
         {
             if (_data == null || _data.level >= MaxLevel || !ServiceLocator.Get<IGoldService>().RemoveGold(Cost)) return;
-            PowerUPCalc.PowerUp(ref _data.level, ref _data.maxHp, ref _data.attackDmg);
+            if (_isTower)
+            {
+                //타워는 체력만 오른다
+                _data.level++;
+                _data.maxHp += TowerHpPerLevel;
+            }
+            else
+                PowerUPCalc.PowerUp(ref _data.level, ref _data.maxHp, ref _data.attackDmg);
             Refresh();
         }
 
@@ -51,8 +62,10 @@ namespace RYU.Script.UI
 
             icon.sprite = _data.sprite;
             nameText.text = _data.Name + "  Lv." + _data.level;
-            statText.text = "체력 " + _data.maxHp + "  →  " + (_data.maxHp + 10)
-                + "\n공격력 " + _data.attackDmg + "  →  " + (_data.attackDmg + 10);
+            statText.text = _isTower
+                ? "체력 " + _data.maxHp + "  →  " + (_data.maxHp + TowerHpPerLevel)
+                : "체력 " + _data.maxHp + "  →  " + (_data.maxHp + 10)
+                  + "\n공격력 " + _data.attackDmg + "  →  " + (_data.attackDmg + 10);
             costText.text = _data.level >= MaxLevel ? "최대 레벨" : "비용 " + Cost + " 골드  (보유 " + ServiceLocator.Get<IGoldService>().Gold + ")";
         }
     }

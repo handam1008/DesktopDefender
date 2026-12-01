@@ -17,17 +17,14 @@ MonoBehaviour:
   prefab: {fileID: 6043266772044319355, guid: a5fe9ffbcfa18be4d88c18f4160fd1a6, type: 3}
   animatorController: {fileID: 9100000, guid: 2c4e7a65b9b99ed6af5dd418efe21052, type: 2}
   moveSpeed: 2.5
-  maxHp: 160
+  maxHp: 150
   whatIsDetect:
     serializedVersion: 2
     m_Bits: 64
   unitType: 0
-  knockbackList:
-  - 0.8
-  - 0.5
-  - 0.2
+  knockbackList: []
   attackRange: 1.5
   attackCoolTime: 2.5
-  attackDmg: 25
+  attackDmg: 90
   vaccinegauge: 15
-  type: 0
+  charaterType: 0

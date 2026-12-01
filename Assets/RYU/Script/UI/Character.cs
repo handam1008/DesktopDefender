@@ -93,8 +93,11 @@ namespace RYU.Script.UI
             _powerUpItem.onClick.AddListener(() =>
             {
                 HideContextMenu();
-                GetComponentInChildren<PowerUpPanel>(true).Select(data);
+                GetComponentInChildren<PowerUpPanel>(true).Select(data, data == list.tower);
             });
+
+            //타워는 덱에 못 넣는다
+            _pinItem.gameObject.SetActive(data != list.tower);
 
             //고정된 캐릭터는 체크 표시, 다시 누르면 덱에서 뺀다 (마지막 한 명은 못 뺌)
             bool inDeck = list.InDeckDatas.Contains(data);

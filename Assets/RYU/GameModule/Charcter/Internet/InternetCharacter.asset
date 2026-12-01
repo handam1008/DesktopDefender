@@ -26,7 +26,7 @@ MonoBehaviour:
   - 0.5
   attackRange: 4.5
   attackCoolTime: 2
-  attackDmg: 30
+  attackDmg: 60
   charcterRank: 1
   number: 0
   <WhatIsStrong>k__BackingField: []
