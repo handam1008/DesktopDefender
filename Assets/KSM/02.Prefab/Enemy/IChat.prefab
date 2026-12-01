@@ -82,7 +82,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 4
   m_MaskInteraction: 0
   m_Sprite: {fileID: 21300000, guid: 08ffa14d77a9348335724db29859b813, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -301,6 +301,10 @@ PrefabInstance:
       propertyPath: ShapeModule.m_Sprite
       value: 
       objectReference: {fileID: 21300000, guid: 25c2b96673b43e349b10098306bab37d, type: 3}
+    - target: {fileID: 7519050665447161293, guid: d53f4fa2439470440ab9b8ed52628084, type: 3}
+      propertyPath: ShapeModule.radiusThickness
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 8494825859360085059, guid: d53f4fa2439470440ab9b8ed52628084, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0

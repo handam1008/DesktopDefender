@@ -46,7 +46,7 @@ public class HealthSystem : MonoBehaviour ,IDamageAble
         if (Dead) return;
 
         Health -= TypeDamageManager.instance.TypeChecking(_unit,unit,dmg);
-
+        
         if (Dead)
         {
             Debug.Log(gameObject.name +" 사망");

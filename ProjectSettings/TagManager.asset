@@ -52,6 +52,9 @@ TagManager:
   - name: UI
     uniqueID: 3893535233
     locked: 0
+  - name: Enemy
+    uniqueID: 3078360855
+    locked: 0
   m_RenderingLayers:
   - Default
   m_MigratedRenderPipelines: []
