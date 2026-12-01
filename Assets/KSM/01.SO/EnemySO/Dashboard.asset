@@ -16,7 +16,7 @@ MonoBehaviour:
   sprite: {fileID: 21300000, guid: d4855b9341bfc505981a2401505b13c5, type: 3}
   prefab: {fileID: 6043266772044319355, guid: f4cb728e4a3c37e4582810bee5f334d9, type: 3}
   animatorController: {fileID: 9100000, guid: abd3d067fe7605e5e038cfcb6e45b8ce, type: 2}
-  moveSpeed: 4.5
+  moveSpeed: 8
   maxHp: 70
   whatIsDetect:
     serializedVersion: 2
@@ -30,4 +30,4 @@ MonoBehaviour:
   attackCoolTime: 0.8
   attackDmg: 8
   vaccinegauge: 12
-  type: 0
+  charaterType: 0
