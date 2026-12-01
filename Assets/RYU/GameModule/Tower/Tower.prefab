@@ -53,7 +53,7 @@ MonoBehaviour:
   <Attack>k__BackingField: {fileID: 11400000, guid: d2cc302880ba0d141b32777ab5c40136, type: 2}
   target: {fileID: 0}
   lastAttackTime: 0
-  stage: {fileID: 11400000, guid: cb0ff412211cf0a4e821c182e23e70cc, type: 2}
+  stage: {fileID: 11400000, guid: 30a94e8175ba29445b2660403be71902, type: 2}
   trigger: {fileID: 0}
 --- !u!114 &3811024987237724140
 MonoBehaviour:
@@ -102,7 +102,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: -0.016700745, y: -0.033155203}
+  m_Offset: {x: 0, y: 0.00000011920929}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
@@ -112,7 +112,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 1.683197, y: 1.553371}
+  m_Size: {x: 1.6227331, y: 1.9399998}
   m_EdgeRadius: 0
 --- !u!114 &209519063314137962
 MonoBehaviour:

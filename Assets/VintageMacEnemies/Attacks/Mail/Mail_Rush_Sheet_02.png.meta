@@ -239,7 +239,7 @@ TextureImporter:
   spriteExtrude: 1
   spriteMeshType: 0
   alignment: 9
-  spritePivot: {x: 0.76953125, y: 0.09202453988}
+  spritePivot: {x: 0.76953125, y: 0.09202454}
   spritePixelsToUnits: 32
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 0
@@ -261,7 +261,7 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 2048
+    maxTextureSize: 4096
     resizeAlgorithm: 0
     textureFormat: -1
     textureCompression: 0
@@ -298,6 +298,19 @@ TextureImporter:
     ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
     sprites:
@@ -306,11 +319,11 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 0
-        y: 1141
-        width: 256
+        y: 2316
+        width: 328
         height: 163
-      alignment: 9
-      pivot: {x: 0.76953125, y: 0.09202453988}
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -327,12 +340,12 @@ TextureImporter:
       name: Mail_Midboss_067
       rect:
         serializedVersion: 2
-        x: 256
-        y: 1141
-        width: 256
+        x: 348
+        y: 2316
+        width: 318
         height: 163
-      alignment: 9
-      pivot: {x: 0.76953125, y: 0.09202453988}
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -349,12 +362,12 @@ TextureImporter:
       name: Mail_Midboss_068
       rect:
         serializedVersion: 2
-        x: 512
-        y: 1141
-        width: 256
+        x: 696
+        y: 2316
+        width: 314
         height: 163
-      alignment: 9
-      pivot: {x: 0.76953125, y: 0.09202453988}
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -371,12 +384,12 @@ TextureImporter:
       name: Mail_Midboss_069
       rect:
         serializedVersion: 2
-        x: 768
-        y: 1141
-        width: 256
+        x: 1044
+        y: 2316
+        width: 294
         height: 163
-      alignment: 9
-      pivot: {x: 0.76953125, y: 0.09202453988}
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -393,12 +406,12 @@ TextureImporter:
       name: Mail_Midboss_070
       rect:
         serializedVersion: 2
-        x: 1024
-        y: 1141
-        width: 256
+        x: 1392
+        y: 2316
+        width: 272
         height: 163
-      alignment: 9
-      pivot: {x: 0.76953125, y: 0.09202453988}
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -415,12 +428,12 @@ TextureImporter:
       name: Mail_Midboss_071
       rect:
         serializedVersion: 2
-        x: 1280
-        y: 1141
+        x: 0
+        y: 2123
         width: 256
         height: 163
-      alignment: 9
-      pivot: {x: 0.76953125, y: 0.09202453988}
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -437,12 +450,12 @@ TextureImporter:
       name: Mail_Midboss_072
       rect:
         serializedVersion: 2
-        x: 1536
-        y: 1141
+        x: 348
+        y: 2123
         width: 256
         height: 163
-      alignment: 9
-      pivot: {x: 0.76953125, y: 0.09202453988}
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -459,12 +472,12 @@ TextureImporter:
       name: Mail_Midboss_073
       rect:
         serializedVersion: 2
-        x: 1792
-        y: 1141
+        x: 696
+        y: 2123
         width: 256
         height: 163
-      alignment: 9
-      pivot: {x: 0.76953125, y: 0.09202453988}
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -481,12 +494,12 @@ TextureImporter:
       name: Mail_Midboss_074
       rect:
         serializedVersion: 2
-        x: 0
-        y: 978
+        x: 1044
+        y: 2123
         width: 256
         height: 163
-      alignment: 9
-      pivot: {x: 0.76953125, y: 0.09202453988}
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -503,12 +516,12 @@ TextureImporter:
       name: Mail_Midboss_075
       rect:
         serializedVersion: 2
-        x: 256
-        y: 978
+        x: 1392
+        y: 2123
         width: 256
         height: 163
-      alignment: 9
-      pivot: {x: 0.76953125, y: 0.09202453988}
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -525,12 +538,12 @@ TextureImporter:
       name: Mail_Midboss_076
       rect:
         serializedVersion: 2
-        x: 512
-        y: 978
+        x: 0
+        y: 1930
         width: 256
         height: 163
-      alignment: 9
-      pivot: {x: 0.76953125, y: 0.09202453988}
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -547,12 +560,12 @@ TextureImporter:
       name: Mail_Midboss_077
       rect:
         serializedVersion: 2
-        x: 768
-        y: 978
+        x: 348
+        y: 1930
         width: 256
         height: 163
-      alignment: 9
-      pivot: {x: 0.76953125, y: 0.09202453988}
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -569,12 +582,12 @@ TextureImporter:
       name: Mail_Midboss_078
       rect:
         serializedVersion: 2
-        x: 1024
-        y: 978
+        x: 696
+        y: 1930
         width: 256
         height: 163
-      alignment: 9
-      pivot: {x: 0.76953125, y: 0.09202453988}
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -591,12 +604,12 @@ TextureImporter:
       name: Mail_Midboss_079
       rect:
         serializedVersion: 2
-        x: 1280
-        y: 978
+        x: 1044
+        y: 1930
         width: 256
         height: 163
-      alignment: 9
-      pivot: {x: 0.76953125, y: 0.09202453988}
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -613,12 +626,12 @@ TextureImporter:
       name: Mail_Midboss_080
       rect:
         serializedVersion: 2
-        x: 1536
-        y: 978
+        x: 1392
+        y: 1930
         width: 256
         height: 163
-      alignment: 9
-      pivot: {x: 0.76953125, y: 0.09202453988}
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -635,12 +648,12 @@ TextureImporter:
       name: Mail_Midboss_081
       rect:
         serializedVersion: 2
-        x: 1792
-        y: 978
+        x: 0
+        y: 1737
         width: 256
         height: 163
-      alignment: 9
-      pivot: {x: 0.76953125, y: 0.09202453988}
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -657,12 +670,12 @@ TextureImporter:
       name: Mail_Midboss_082
       rect:
         serializedVersion: 2
-        x: 0
-        y: 815
+        x: 348
+        y: 1737
         width: 256
         height: 163
-      alignment: 9
-      pivot: {x: 0.76953125, y: 0.09202453988}
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -679,12 +692,12 @@ TextureImporter:
       name: Mail_Midboss_083
       rect:
         serializedVersion: 2
-        x: 256
-        y: 815
+        x: 696
+        y: 1737
         width: 256
         height: 163
-      alignment: 9
-      pivot: {x: 0.76953125, y: 0.09202453988}
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -701,12 +714,12 @@ TextureImporter:
       name: Mail_Midboss_084
       rect:
         serializedVersion: 2
-        x: 512
-        y: 815
+        x: 1044
+        y: 1737
         width: 256
         height: 163
-      alignment: 9
-      pivot: {x: 0.76953125, y: 0.09202453988}
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -723,12 +736,12 @@ TextureImporter:
       name: Mail_Midboss_085
       rect:
         serializedVersion: 2
-        x: 768
-        y: 815
+        x: 1392
+        y: 1737
         width: 256
         height: 163
-      alignment: 9
-      pivot: {x: 0.76953125, y: 0.09202453988}
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -745,12 +758,12 @@ TextureImporter:
       name: Mail_Midboss_086
       rect:
         serializedVersion: 2
-        x: 1024
-        y: 815
+        x: 0
+        y: 1544
         width: 256
         height: 163
-      alignment: 9
-      pivot: {x: 0.76953125, y: 0.09202453988}
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -767,12 +780,12 @@ TextureImporter:
       name: Mail_Midboss_087
       rect:
         serializedVersion: 2
-        x: 1280
-        y: 815
-        width: 256
+        x: 348
+        y: 1544
+        width: 268
         height: 163
-      alignment: 9
-      pivot: {x: 0.76953125, y: 0.09202453988}
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -789,12 +802,12 @@ TextureImporter:
       name: Mail_Midboss_088
       rect:
         serializedVersion: 2
-        x: 1536
-        y: 815
-        width: 256
+        x: 696
+        y: 1544
+        width: 300
         height: 163
-      alignment: 9
-      pivot: {x: 0.76953125, y: 0.09202453988}
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -811,12 +824,12 @@ TextureImporter:
       name: Mail_Midboss_089
       rect:
         serializedVersion: 2
-        x: 1792
-        y: 815
-        width: 256
+        x: 1044
+        y: 1544
+        width: 324
         height: 163
-      alignment: 9
-      pivot: {x: 0.76953125, y: 0.09202453988}
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -833,12 +846,12 @@ TextureImporter:
       name: Mail_Midboss_090
       rect:
         serializedVersion: 2
-        x: 0
-        y: 652
-        width: 256
+        x: 1392
+        y: 1544
+        width: 334
         height: 163
-      alignment: 9
-      pivot: {x: 0.76953125, y: 0.09202453988}
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -855,12 +868,12 @@ TextureImporter:
       name: Mail_Midboss_091
       rect:
         serializedVersion: 2
-        x: 256
-        y: 652
-        width: 256
+        x: 0
+        y: 1351
+        width: 326
         height: 163
-      alignment: 9
-      pivot: {x: 0.76953125, y: 0.09202453988}
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -877,12 +890,12 @@ TextureImporter:
       name: Mail_Midboss_092
       rect:
         serializedVersion: 2
-        x: 512
-        y: 652
-        width: 256
+        x: 348
+        y: 1351
+        width: 340
         height: 163
-      alignment: 9
-      pivot: {x: 0.76953125, y: 0.09202453988}
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -899,12 +912,12 @@ TextureImporter:
       name: Mail_Midboss_093
       rect:
         serializedVersion: 2
-        x: 768
-        y: 652
-        width: 256
+        x: 696
+        y: 1351
+        width: 348
         height: 163
-      alignment: 9
-      pivot: {x: 0.76953125, y: 0.09202453988}
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -921,12 +934,12 @@ TextureImporter:
       name: Mail_Midboss_094
       rect:
         serializedVersion: 2
-        x: 1024
-        y: 652
-        width: 256
+        x: 1044
+        y: 1351
+        width: 342
         height: 163
-      alignment: 9
-      pivot: {x: 0.76953125, y: 0.09202453988}
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -943,12 +956,12 @@ TextureImporter:
       name: Mail_Midboss_095
       rect:
         serializedVersion: 2
-        x: 1280
-        y: 652
-        width: 256
+        x: 1392
+        y: 1351
+        width: 330
         height: 163
-      alignment: 9
-      pivot: {x: 0.76953125, y: 0.09202453988}
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -965,12 +978,12 @@ TextureImporter:
       name: Mail_Midboss_096
       rect:
         serializedVersion: 2
-        x: 1536
-        y: 652
-        width: 256
+        x: 0
+        y: 1158
+        width: 310
         height: 163
-      alignment: 9
-      pivot: {x: 0.76953125, y: 0.09202453988}
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -987,12 +1000,12 @@ TextureImporter:
       name: Mail_Midboss_097
       rect:
         serializedVersion: 2
-        x: 1792
-        y: 652
-        width: 256
+        x: 348
+        y: 1158
+        width: 298
         height: 163
-      alignment: 9
-      pivot: {x: 0.76953125, y: 0.09202453988}
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1009,12 +1022,12 @@ TextureImporter:
       name: Mail_Midboss_098
       rect:
         serializedVersion: 2
-        x: 0
-        y: 489
-        width: 256
+        x: 696
+        y: 1158
+        width: 276
         height: 163
-      alignment: 9
-      pivot: {x: 0.76953125, y: 0.09202453988}
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1031,12 +1044,12 @@ TextureImporter:
       name: Mail_Midboss_099
       rect:
         serializedVersion: 2
-        x: 256
-        y: 489
+        x: 1044
+        y: 1158
         width: 256
         height: 163
-      alignment: 9
-      pivot: {x: 0.76953125, y: 0.09202453988}
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1053,12 +1066,12 @@ TextureImporter:
       name: Mail_Midboss_100
       rect:
         serializedVersion: 2
-        x: 512
-        y: 489
+        x: 1392
+        y: 1158
         width: 256
         height: 163
-      alignment: 9
-      pivot: {x: 0.76953125, y: 0.09202453988}
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1075,12 +1088,12 @@ TextureImporter:
       name: Mail_Midboss_101
       rect:
         serializedVersion: 2
-        x: 768
-        y: 489
+        x: 0
+        y: 965
         width: 256
         height: 163
-      alignment: 9
-      pivot: {x: 0.76953125, y: 0.09202453988}
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1097,12 +1110,12 @@ TextureImporter:
       name: Mail_Midboss_102
       rect:
         serializedVersion: 2
-        x: 1024
-        y: 489
+        x: 348
+        y: 965
         width: 256
         height: 163
-      alignment: 9
-      pivot: {x: 0.76953125, y: 0.09202453988}
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1119,12 +1132,12 @@ TextureImporter:
       name: Mail_Midboss_103
       rect:
         serializedVersion: 2
-        x: 1280
-        y: 489
+        x: 696
+        y: 965
         width: 256
-        height: 163
-      alignment: 9
-      pivot: {x: 0.76953125, y: 0.09202453988}
+        height: 169
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1141,12 +1154,12 @@ TextureImporter:
       name: Mail_Midboss_104
       rect:
         serializedVersion: 2
-        x: 1536
-        y: 489
+        x: 1044
+        y: 965
         width: 256
-        height: 163
-      alignment: 9
-      pivot: {x: 0.76953125, y: 0.09202453988}
+        height: 189
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1163,12 +1176,12 @@ TextureImporter:
       name: Mail_Midboss_105
       rect:
         serializedVersion: 2
-        x: 1792
-        y: 489
+        x: 1392
+        y: 965
         width: 256
-        height: 163
-      alignment: 9
-      pivot: {x: 0.76953125, y: 0.09202453988}
+        height: 193
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1186,11 +1199,11 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 0
-        y: 326
+        y: 772
         width: 256
-        height: 163
-      alignment: 9
-      pivot: {x: 0.76953125, y: 0.09202453988}
+        height: 185
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1207,12 +1220,12 @@ TextureImporter:
       name: Mail_Midboss_107
       rect:
         serializedVersion: 2
-        x: 256
-        y: 326
+        x: 348
+        y: 772
         width: 256
-        height: 163
-      alignment: 9
-      pivot: {x: 0.76953125, y: 0.09202453988}
+        height: 187
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1229,12 +1242,12 @@ TextureImporter:
       name: Mail_Midboss_108
       rect:
         serializedVersion: 2
-        x: 512
-        y: 326
+        x: 696
+        y: 772
         width: 256
-        height: 163
-      alignment: 9
-      pivot: {x: 0.76953125, y: 0.09202453988}
+        height: 181
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1251,12 +1264,12 @@ TextureImporter:
       name: Mail_Midboss_109
       rect:
         serializedVersion: 2
-        x: 768
-        y: 326
+        x: 1044
+        y: 772
         width: 256
         height: 163
-      alignment: 9
-      pivot: {x: 0.76953125, y: 0.09202453988}
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1273,12 +1286,12 @@ TextureImporter:
       name: Mail_Midboss_110
       rect:
         serializedVersion: 2
-        x: 1024
-        y: 326
+        x: 1392
+        y: 772
         width: 256
         height: 163
-      alignment: 9
-      pivot: {x: 0.76953125, y: 0.09202453988}
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1295,12 +1308,12 @@ TextureImporter:
       name: Mail_Midboss_111
       rect:
         serializedVersion: 2
-        x: 1280
-        y: 326
+        x: 0
+        y: 579
         width: 256
         height: 163
-      alignment: 9
-      pivot: {x: 0.76953125, y: 0.09202453988}
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1317,12 +1330,12 @@ TextureImporter:
       name: Mail_Midboss_112
       rect:
         serializedVersion: 2
-        x: 1536
-        y: 326
+        x: 348
+        y: 579
         width: 256
         height: 163
-      alignment: 9
-      pivot: {x: 0.76953125, y: 0.09202453988}
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1339,12 +1352,12 @@ TextureImporter:
       name: Mail_Midboss_113
       rect:
         serializedVersion: 2
-        x: 1792
-        y: 326
+        x: 696
+        y: 579
         width: 256
         height: 163
-      alignment: 9
-      pivot: {x: 0.76953125, y: 0.09202453988}
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1361,12 +1374,12 @@ TextureImporter:
       name: Mail_Midboss_114
       rect:
         serializedVersion: 2
-        x: 0
-        y: 163
+        x: 1044
+        y: 579
         width: 256
         height: 163
-      alignment: 9
-      pivot: {x: 0.76953125, y: 0.09202453988}
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1383,12 +1396,12 @@ TextureImporter:
       name: Mail_Midboss_115
       rect:
         serializedVersion: 2
-        x: 256
-        y: 163
+        x: 1392
+        y: 579
         width: 256
         height: 163
-      alignment: 9
-      pivot: {x: 0.76953125, y: 0.09202453988}
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1405,12 +1418,12 @@ TextureImporter:
       name: Mail_Midboss_116
       rect:
         serializedVersion: 2
-        x: 512
-        y: 163
+        x: 0
+        y: 386
         width: 256
         height: 163
-      alignment: 9
-      pivot: {x: 0.76953125, y: 0.09202453988}
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1427,12 +1440,12 @@ TextureImporter:
       name: Mail_Midboss_117
       rect:
         serializedVersion: 2
-        x: 768
-        y: 163
-        width: 256
+        x: 348
+        y: 386
+        width: 284
         height: 163
-      alignment: 9
-      pivot: {x: 0.76953125, y: 0.09202453988}
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1449,12 +1462,12 @@ TextureImporter:
       name: Mail_Midboss_118
       rect:
         serializedVersion: 2
-        x: 1024
-        y: 163
-        width: 256
+        x: 696
+        y: 386
+        width: 308
         height: 163
-      alignment: 9
-      pivot: {x: 0.76953125, y: 0.09202453988}
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1471,12 +1484,12 @@ TextureImporter:
       name: Mail_Midboss_119
       rect:
         serializedVersion: 2
-        x: 1280
-        y: 163
-        width: 256
+        x: 1044
+        y: 386
+        width: 326
         height: 163
-      alignment: 9
-      pivot: {x: 0.76953125, y: 0.09202453988}
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1493,12 +1506,12 @@ TextureImporter:
       name: Mail_Midboss_120
       rect:
         serializedVersion: 2
-        x: 1536
-        y: 163
-        width: 256
+        x: 1392
+        y: 386
+        width: 330
         height: 163
-      alignment: 9
-      pivot: {x: 0.76953125, y: 0.09202453988}
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1515,12 +1528,12 @@ TextureImporter:
       name: Mail_Midboss_121
       rect:
         serializedVersion: 2
-        x: 1792
-        y: 163
-        width: 256
+        x: 0
+        y: 193
+        width: 326
         height: 163
-      alignment: 9
-      pivot: {x: 0.76953125, y: 0.09202453988}
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1537,12 +1550,12 @@ TextureImporter:
       name: Mail_Midboss_122
       rect:
         serializedVersion: 2
-        x: 0
-        y: 0
-        width: 256
+        x: 348
+        y: 193
+        width: 312
         height: 163
-      alignment: 9
-      pivot: {x: 0.76953125, y: 0.09202453988}
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1559,12 +1572,12 @@ TextureImporter:
       name: Mail_Midboss_123
       rect:
         serializedVersion: 2
-        x: 256
-        y: 0
-        width: 256
+        x: 696
+        y: 193
+        width: 326
         height: 163
-      alignment: 9
-      pivot: {x: 0.76953125, y: 0.09202453988}
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1581,12 +1594,12 @@ TextureImporter:
       name: Mail_Midboss_124
       rect:
         serializedVersion: 2
-        x: 512
-        y: 0
-        width: 256
+        x: 1044
+        y: 193
+        width: 328
         height: 163
-      alignment: 9
-      pivot: {x: 0.76953125, y: 0.09202453988}
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1603,12 +1616,12 @@ TextureImporter:
       name: Mail_Midboss_125
       rect:
         serializedVersion: 2
-        x: 768
-        y: 0
-        width: 256
+        x: 1392
+        y: 193
+        width: 330
         height: 163
-      alignment: 9
-      pivot: {x: 0.76953125, y: 0.09202453988}
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1625,12 +1638,12 @@ TextureImporter:
       name: Mail_Midboss_126
       rect:
         serializedVersion: 2
-        x: 1024
+        x: 0
         y: 0
-        width: 256
+        width: 334
         height: 163
-      alignment: 9
-      pivot: {x: 0.76953125, y: 0.09202453988}
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1647,12 +1660,12 @@ TextureImporter:
       name: Mail_Midboss_127
       rect:
         serializedVersion: 2
-        x: 1280
+        x: 348
         y: 0
-        width: 256
+        width: 334
         height: 163
-      alignment: 9
-      pivot: {x: 0.76953125, y: 0.09202453988}
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1669,12 +1682,12 @@ TextureImporter:
       name: Mail_Midboss_128
       rect:
         serializedVersion: 2
-        x: 1536
+        x: 696
         y: 0
-        width: 256
+        width: 326
         height: 163
-      alignment: 9
-      pivot: {x: 0.76953125, y: 0.09202453988}
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1691,12 +1704,12 @@ TextureImporter:
       name: Mail_Midboss_129
       rect:
         serializedVersion: 2
-        x: 1792
+        x: 1044
         y: 0
-        width: 256
+        width: 314
         height: 163
-      alignment: 9
-      pivot: {x: 0.76953125, y: 0.09202453988}
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []

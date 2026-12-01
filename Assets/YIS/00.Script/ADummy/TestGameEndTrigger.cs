@@ -1,5 +1,4 @@
 using DevLib.ServiceLocator;
-using DG.Tweening;
 using RYU.Script.Service.GoldService;
 using RYU.Script.UI;
 using TMPro;
@@ -16,7 +15,6 @@ public class TestGameEndTrigger : MonoBehaviour
     [Header("게임 결과 관련")]
     [SerializeField] private GameObject _victoryPanel;
     [SerializeField] private TextMeshProUGUI vicotryText;
-    [SerializeField] private Image fadePanel;
 
 
     public void End(int gold)
@@ -25,7 +23,6 @@ public class TestGameEndTrigger : MonoBehaviour
       goldService.AddGold(gold);
       vicotryText.SetText($"+{gold} \uACE8\uB4DC\n\uBCF4\uC720 \uACE8\uB4DC {goldService.Gold}");
       _victoryPanel.SetActive(true);
-      fadePanel.DOFade(1, 1);
     }
 
     public void Lose()
@@ -39,7 +36,6 @@ public class TestGameEndTrigger : MonoBehaviour
     {
 
 
-        fadePanel.DOFade(0, 1);
         _network.OnStageCleared();
         GameLoopManager.Instance.ChangeState(CurrentGameType.Prepare);
 

@@ -9,6 +9,8 @@ namespace RYU.Script.Charcter
 
         public CharacterDataSO[] currentCharacter; 
         
-        public CharacterDataSO[]  InDeckDatas; 
+        public CharacterDataSO[]  InDeckDatas;
+
+        public CharacterDataSO tower; //캐릭터 창에서 강화만 가능 (덱에는 못 넣음)
     }
 }

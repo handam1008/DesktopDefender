@@ -11,8 +11,6 @@ public class GachaOwner : MonoBehaviour
 {
     private Dictionary<Type, IGachaModule> _moduleDict = new();
 
-    //위코드 mmf_player가 igachamodule과 매칭되기 때문에 이렇게 나눌빠에는 구조체로 묶는게 좋다는 쌤의 조언
-
     private IGachaModule _currentModule;
 
     private TaskCompletionSource<bool> firstClickSource;

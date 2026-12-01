@@ -15,7 +15,7 @@ MonoBehaviour:
   Name: Blue
   sprite: {fileID: 0}
   prefab: {fileID: 0}
-  animatorController: {fileID: 0}
+  animatorController: {fileID: 9100000, guid: c148cb1bd2d9252428d7ce08afe05371, type: 2}
   moveSpeed: 2.5
   maxHp: 130
   whatIsDetect:
@@ -25,7 +25,7 @@ MonoBehaviour:
   knockbackList:
   - 0.8
   attackRange: 5.5
-  attackCoolTime: 3.2
+  attackCoolTime: 2.1
   attackDmg: 40
   vaccinegauge: 12
-  type: 0
+  charaterType: 0

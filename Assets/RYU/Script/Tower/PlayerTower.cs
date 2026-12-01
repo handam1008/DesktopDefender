@@ -18,6 +18,12 @@ namespace RYU.Script.Tower
             HpCompo.OnDeath += TowerDead;
         }
 
+        //강화한 최대 체력을 다음 전투부터 반영
+        private void OnEnable()
+        {
+            HpCompo.Init(UnitSo.maxHp, UnitSo);
+        }
+
         private void TowerDead()
         {
             _defeated = true;
