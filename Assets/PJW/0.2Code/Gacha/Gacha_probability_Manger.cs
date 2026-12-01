@@ -83,6 +83,8 @@ public class Gacha_probability_Manger : MonoBehaviour
                 if (CharacterData.currentCharacter.Contains(CharacterData.charcterDatas[pair.Key]))
                 {
                     IsFrist = true;
+                    PowerUpManger.instance.ChageNumberCharacter(pair.Key);
+                    PowerUpManger.instance.LevelPowerUp();
                 }
                 CharacterData.currentCharacter = CharacterData.currentCharacter.Append(CharacterDataSO).Distinct().ToArray();
                 return CharacterData.charcterDatas[pair.Key];
