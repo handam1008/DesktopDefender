@@ -14,7 +14,6 @@ namespace KSM._00.Scripts
         public override void Enter()
         {
             base.Enter();
-            Debug.Log("Wait");
         }
 
         public override void UpdateState()

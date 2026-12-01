@@ -13,9 +13,9 @@ MonoBehaviour:
   m_Name: Zim
   m_EditorClassIdentifier: Assembly-CSharp::KSM._00.Scripts.EnemySO
   Name: Zim
-  sprite: {fileID: 0}
+  sprite: {fileID: 21300000, guid: fd06f469757b4664a4463f69e88adbc9, type: 3}
   prefab: {fileID: 565456948563004533, guid: 16e491a17e836a641b60033cf114a4ac, type: 3}
-  animatorController: {fileID: 0}
+  animatorController: {fileID: 9100000, guid: ee3606b64ae7a9e40b43e6310c9cffb4, type: 2}
   moveSpeed: 5
   maxHp: 200
   whatIsDetect:

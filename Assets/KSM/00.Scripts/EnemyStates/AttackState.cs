@@ -11,7 +11,6 @@ using UnityEngine;
         {
             _abstractUnit.PrepareAttack();
             base.Enter();
-            Debug.Log("attack");
         }
 
         public override void Exit()
@@ -31,7 +30,6 @@ using UnityEngine;
         public override void HandleAttacked()
         {
             base.HandleAttacked();
-            Debug.Log(_abstractUnit.name + " attacked");
             _abstractUnit.Attack.Attacking(_abstractUnit);
             _abstractUnit.NotifyAttack();
         }

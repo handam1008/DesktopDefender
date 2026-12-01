@@ -13,9 +13,12 @@ public class ZimUnit : AbstractUnit
     {
         foreach(ZimPancl pen in _pen)
         {
-            if(pen != null && pen.Target == target) return true;
+            if (pen != null && pen.Target == target)
+            {
+                return true;
+            }
         }
-        return false;
+         return false;
     }
 
     public AbstractUnit FindNearTarget()

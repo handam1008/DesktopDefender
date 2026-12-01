@@ -9,35 +9,34 @@ public class ZimPancl : MonoBehaviour
     public AbstractUnit Target { get; private set; }
     public bool IsConnected { get; private set; }
 
-    private readonly Rigidbody2D _rb;
+    private Rigidbody2D _rb;
 
     private void Awake()
     {
-        _rb.GetComponent<Rigidbody2D>();
+        _rb = GetComponent<Rigidbody2D>();
+        
     }
 
     public void Launch(AbstractUnit target)
     {
         Target = target;
-        IsConnected = false;
     }
 
     private void FixedUpdate()
     {
-        if(Target == null)
+        if (Target == null)
         {
-            DisConnect();
+            Disconnect();
             return;
         }
-    
-        if(IsConnected)
+
+        if (IsConnected)
         {
             _rb.MovePosition(Target.transform.position);
             return;
         }
 
-        transform.position = Target.transform.position - transform.position;
-
+        _rb.MovePosition(Vector2.MoveTowards(_rb.position,Target.transform.position, speed * Time.fixedDeltaTime ));
     }
 
     private void OnTriggerEnter2D(Collider2D other)
@@ -52,10 +51,11 @@ public class ZimPancl : MonoBehaviour
         }
     }
 
-    public void DisConnect()
+    public void Disconnect()
     {
         Target = null;
         IsConnected = false;
-        transform.position = _origin.transform.position - transform.position;
+
+        _rb.MovePosition(_origin.position);
     }
 }

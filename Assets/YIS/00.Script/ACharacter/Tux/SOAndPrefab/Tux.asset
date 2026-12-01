@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Tux
   m_EditorClassIdentifier: Assembly-CSharp::KSM._00.Scripts.EnemySO
   Name: Tux
-  sprite: {fileID: 922898623, guid: d0aa90a79f7210a44bc6c02418c2864b, type: 3}
+  sprite: {fileID: -863704727, guid: d6f510ea08917d743ba38562886bb810, type: 3}
   prefab: {fileID: 5463226076990399940, guid: 16d6cba24411d0f449b60128d9b2f9c9, type: 3}
   animatorController: {fileID: 9100000, guid: 99732edccb3e0eb4c81afdc7e8ed7f49, type: 2}
   moveSpeed: 3
