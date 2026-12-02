@@ -4926,63 +4926,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 192920758}
   m_CullTransparentMesh: 1
---- !u!1001 &199672339
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 0}
-    m_Modifications:
-    - target: {fileID: 4202108473853958836, guid: ea8f04771484c534ab9ae2906a6abede, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: 5.41
-      objectReference: {fileID: 0}
-    - target: {fileID: 4202108473853958836, guid: ea8f04771484c534ab9ae2906a6abede, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: -4.03
-      objectReference: {fileID: 0}
-    - target: {fileID: 4202108473853958836, guid: ea8f04771484c534ab9ae2906a6abede, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4202108473853958836, guid: ea8f04771484c534ab9ae2906a6abede, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 4202108473853958836, guid: ea8f04771484c534ab9ae2906a6abede, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4202108473853958836, guid: ea8f04771484c534ab9ae2906a6abede, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4202108473853958836, guid: ea8f04771484c534ab9ae2906a6abede, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4202108473853958836, guid: ea8f04771484c534ab9ae2906a6abede, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4202108473853958836, guid: ea8f04771484c534ab9ae2906a6abede, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4202108473853958836, guid: ea8f04771484c534ab9ae2906a6abede, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 5765712201375209696, guid: ea8f04771484c534ab9ae2906a6abede, type: 3}
-      propertyPath: m_Name
-      value: WasteBucket
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: ea8f04771484c534ab9ae2906a6abede, type: 3}
 --- !u!1 &204420031
 GameObject:
   m_ObjectHideFlags: 0
@@ -6899,6 +6842,7 @@ MonoBehaviour:
   - {fileID: 455826814}
   - {fileID: 2071931317}
   clearCountText: {fileID: 1949457745}
+  characters: {fileID: 11400000, guid: c1fe10547a837ae4ea7d2847df7117a1, type: 2}
   errorDialog: {fileID: 999133210}
   errorText: {fileID: 2002196974}
   connectDialog: {fileID: 2079087066}
@@ -12385,6 +12329,7 @@ MonoBehaviour:
   icon: {fileID: 361937459}
   nameText: {fileID: 502881469}
   statusText: {fileID: 2008787085}
+  clearReward: {fileID: 0}
 --- !u!1 &462211187
 GameObject:
   m_ObjectHideFlags: 0
@@ -12446,6 +12391,7 @@ MonoBehaviour:
   icon: {fileID: 1991597772}
   nameText: {fileID: 162303593}
   statusText: {fileID: 1634918573}
+  clearReward: {fileID: 0}
 --- !u!114 &462211190
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -15907,6 +15853,7 @@ MonoBehaviour:
   icon: {fileID: 1554005428}
   nameText: {fileID: 12546147}
   statusText: {fileID: 1829573651}
+  clearReward: {fileID: 0}
 --- !u!114 &563259656
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -23392,6 +23339,7 @@ MonoBehaviour:
   icon: {fileID: 481942279}
   nameText: {fileID: 2004975912}
   statusText: {fileID: 1177315645}
+  clearReward: {fileID: 0}
 --- !u!114 &838283022
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -25209,6 +25157,7 @@ MonoBehaviour:
   icon: {fileID: 1039620530}
   nameText: {fileID: 1875166912}
   statusText: {fileID: 347598273}
+  clearReward: {fileID: 0}
 --- !u!114 &896575093
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -25447,6 +25396,7 @@ MonoBehaviour:
   icon: {fileID: 49100742}
   nameText: {fileID: 1610472486}
   statusText: {fileID: 607816892}
+  clearReward: {fileID: 0}
 --- !u!114 &906193952
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -28771,6 +28721,7 @@ MonoBehaviour:
   icon: {fileID: 1008111269}
   nameText: {fileID: 762898951}
   statusText: {fileID: 756848928}
+  clearReward: {fileID: 11400000, guid: ee4d4012daef1d9499d0892c66f0cd76, type: 2}
 --- !u!1 &1047762543
 GameObject:
   m_ObjectHideFlags: 0
@@ -31289,6 +31240,7 @@ MonoBehaviour:
   icon: {fileID: 486637341}
   nameText: {fileID: 1868738839}
   statusText: {fileID: 1972896853}
+  clearReward: {fileID: 0}
 --- !u!114 &1153493445
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -42398,6 +42350,7 @@ MonoBehaviour:
   icon: {fileID: 1350845090}
   nameText: {fileID: 1463397168}
   statusText: {fileID: 511799160}
+  clearReward: {fileID: 0}
 --- !u!114 &1618423287
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -42677,6 +42630,7 @@ MonoBehaviour:
   icon: {fileID: 1755564834}
   nameText: {fileID: 124856418}
   statusText: {fileID: 2137550190}
+  clearReward: {fileID: 0}
 --- !u!114 &1628727179
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -45987,6 +45941,7 @@ MonoBehaviour:
   icon: {fileID: 630935473}
   nameText: {fileID: 1402430520}
   statusText: {fileID: 1571513805}
+  clearReward: {fileID: 0}
 --- !u!114 &1735476406
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -56493,6 +56448,7 @@ MonoBehaviour:
   icon: {fileID: 1758410249}
   nameText: {fileID: 250729148}
   statusText: {fileID: 1814512221}
+  clearReward: {fileID: 0}
 --- !u!114 &2077516926 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 3811024987237724140, guid: 556ae36769e48b24e8f82c2a5361ca2a, type: 3}
@@ -68339,4 +68295,3 @@ SceneRoots:
   - {fileID: 1047828419}
   - {fileID: 832377030}
   - {fileID: 1965458093}
-  - {fileID: 199672339}

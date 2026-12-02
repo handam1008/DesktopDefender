@@ -23,9 +23,9 @@ MonoBehaviour:
     m_Bits: 128
   unitType: 1
   knockbackList: []
-  attackRange: 1.2
-  attackCoolTime: 2
-  attackDmg: 15
+  attackRange: 1
+  attackCoolTime: 1.5
+  attackDmg: 40
   charcterRank: 0
   number: 0
   <WhatIsStrong>k__BackingField: []
@@ -33,4 +33,4 @@ MonoBehaviour:
   spawnStorage: 120
   attackStorage: 1
   <Weight>k__BackingField: 17.5
-  spawnCoolTime: 8
+  spawnCoolTime: 4

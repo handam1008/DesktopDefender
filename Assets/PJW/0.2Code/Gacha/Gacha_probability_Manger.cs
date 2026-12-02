@@ -94,7 +94,7 @@ public class Gacha_probability_Manger : MonoBehaviour
                     filematerial.SetFloat("_GlitchFade", 0f);
                 }
                 
-                if (CharacterData.currentCharacter.Contains(CharacterData.charcterDatas[pair.Key]))
+                if (CharacterData.currentCharacter.Contains(CharacterData.currentCharacter[pair.Key]))
                 {
                     IsFrist = true;
                     PowerUpManger.instance.ChageNumberCharacter(pair.Key);
