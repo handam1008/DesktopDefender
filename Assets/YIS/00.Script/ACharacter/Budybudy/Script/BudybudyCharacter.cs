@@ -6,9 +6,22 @@ public class BudybudyCharacter : AbstractUnit
     private LineRenderer _lr;
     [SerializeField] private LayerMask _whatIsUnit;
 
+    protected override void Awake()
+    {
+        base.Awake();
+    }
     
     private void Start()
     {
+        HpCompo.OnDeath += () =>
+        {
+            StateMachine.ChangeState(State.Dead);
+        };
+
+        HpCompo.OnKnockbacked += () =>
+        {
+            StateMachine.ChangeState(State.Hit);
+        };
 
         _lr = GetComponent<LineRenderer>();
         _lr.useWorldSpace = true;

@@ -43,7 +43,7 @@ public class Tux : AbstractUnit
         if (dmg >= 300)
         {
             nowbarrialing = true;
-            barria.SetActive(nowbarrialing);
+            barria.SetActive(false);
             Debug.Log("가드브레이크");
         }
         else Debug.Log("텐카이");

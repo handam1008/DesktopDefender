@@ -19,7 +19,10 @@ public class ZimPancl : MonoBehaviour
 
     public void Launch(AbstractUnit target)
     {
+       if (target == null || Target != null) return;
+
         Target = target;
+        IsConnected = false;
     }
 
     private void FixedUpdate()
