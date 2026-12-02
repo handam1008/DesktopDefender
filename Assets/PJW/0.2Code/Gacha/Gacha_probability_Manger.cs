@@ -9,7 +9,9 @@ public class Gacha_probability_Manger : MonoBehaviour
 
     [SerializeField] private CharacterDataSO fristCharacter;
 
-    [SerializeField] private Material material;
+    [SerializeField] private Material bridMaterail;
+
+    [SerializeField] private Material filematerial;
 
     private Dictionary<int, float> weighsDic = new();
 
@@ -18,6 +20,8 @@ public class Gacha_probability_Manger : MonoBehaviour
     public static Gacha_probability_Manger instance;
 
     public CharacterDataSO CharacterDataSO { get; private set; }
+
+    public bool IsFrist { get; private set; }
 
     private void Awake()
     {
@@ -28,6 +32,7 @@ public class Gacha_probability_Manger : MonoBehaviour
     {
         weighsDic.Clear();
         sumWeigh = 0;
+        IsFrist = false;
 
         for (int i = 0; i < CharacterData.charcterDatas.Length;i++)
         {
@@ -57,26 +62,45 @@ public class Gacha_probability_Manger : MonoBehaviour
                     return fristCharacter;
                 }
                 CharacterDataSO = CharacterData.charcterDatas[pair.Key];
-                CharacterData.currentCharacter = CharacterData.currentCharacter.Append(CharacterDataSO).Distinct().ToArray();
                 CharcterRank charcterRank = CharacterDataSO.charcterRank;
                 if (charcterRank == CharcterRank.NORMAL)
                 {
-                    material.SetFloat("_HologramFade", 0f);
-                    material.SetFloat("_OuterOutlineFade", 0f);
-                    material.SetFloat("_GlitchFade", 0f);
+                    bridMaterail.SetFloat("_HologramFade", 0f);
+                    bridMaterail.SetFloat("_OuterOutlineFade", 0f);
+                    bridMaterail.SetFloat("_GlitchFade", 0f);
+                    
+                    filematerial.SetFloat("_HologramFade", 0f);
+                    filematerial.SetFloat("_OuterOutlineFade", 0f);
+                    filematerial.SetFloat("_GlitchFade", 0f);
                 }
                 else if (charcterRank == CharcterRank.RARE)
                 {
-                    material.SetFloat("_HologramFade", 0f);
-                    material.SetFloat("_OuterOutlineFade", 0f);
-                    material.SetFloat("_GlitchFade", 1f);
+                    bridMaterail.SetFloat("_HologramFade", 0f);
+                    bridMaterail.SetFloat("_OuterOutlineFade", 0f);
+                    bridMaterail.SetFloat("_GlitchFade", 1f);
+
+                    filematerial.SetFloat("_HologramFade", 0f);
+                    filematerial.SetFloat("_OuterOutlineFade", 0f);
+                    filematerial.SetFloat("_GlitchFade", 1f);
                 }
                 else if (charcterRank == CharcterRank.HIDDEN)
                 {
-                    material.SetFloat("_HologramFade", 0.86f);
-                    material.SetFloat("_OuterOutlineFade", 0.98f);
-                    material.SetFloat("_GlitchFade", 0f);
+                    bridMaterail.SetFloat("_HologramFade", 0.86f);
+                    bridMaterail.SetFloat("_OuterOutlineFade", 0.98f);
+                    bridMaterail.SetFloat("_GlitchFade", 0f);
+
+                    filematerial.SetFloat("_HologramFade", 0.86f);
+                    filematerial.SetFloat("_OuterOutlineFade", 0.98f);
+                    filematerial.SetFloat("_GlitchFade", 0f);
                 }
+                
+                if (CharacterData.currentCharacter.Contains(CharacterData.charcterDatas[pair.Key]))
+                {
+                    IsFrist = true;
+                    PowerUpManger.instance.ChageNumberCharacter(pair.Key);
+                    PowerUpManger.instance.LevelPowerUp();
+                }
+                CharacterData.currentCharacter = CharacterData.currentCharacter.Append(CharacterDataSO).Distinct().ToArray();
                 return CharacterData.charcterDatas[pair.Key];
             }
             n -= pair.Value;

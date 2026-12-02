@@ -169,6 +169,7 @@ GameObject:
   - component: {fileID: 6745007001616625958}
   - component: {fileID: 8632572423688345095}
   - component: {fileID: 5654807280604809514}
+  - component: {fileID: 785062521741697312}
   m_Layer: 6
   m_Name: Paint
   m_TagString: Character
@@ -252,7 +253,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HealthSystem
   <Health>k__BackingField: 0
-  _maxHealth: 0
 --- !u!61 &8632572423688345095
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -311,6 +311,21 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4b105695aea9407d8419f253d2816b3f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MoveSystem
+  SpeedMultiplier: 1
+--- !u!114 &785062521741697312
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8990643378376136301}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e480b4a6e8cc37d448ccef142d102c35, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RYU.Script.Feedback.HitGlitch
+  hitMaterial: {fileID: 2100000, guid: 8b5c794e39c61e44fa8f701fede8c80e, type: 2}
+  duration: 0.5
 --- !u!1 &9087043564416806608
 GameObject:
   m_ObjectHideFlags: 0
