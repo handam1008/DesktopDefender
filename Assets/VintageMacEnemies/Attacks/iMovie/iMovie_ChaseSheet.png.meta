@@ -1,0 +1,520 @@
+fileFormatVersion: 2
+guid: 22af76684f185541bf86585618a6ffc1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8198243033238448208
+    second: iMovie_Chase_000
+  - first:
+      213: 2733714382633339935
+    second: iMovie_Chase_002
+  - first:
+      213: 7268617280198409688
+    second: iMovie_Chase_004
+  - first:
+      213: 3470980358954452842
+    second: iMovie_Chase_006
+  - first:
+      213: 4873048255850289514
+    second: iMovie_Chase_008
+  - first:
+      213: 21846657616790387
+    second: iMovie_Chase_010
+  - first:
+      213: 6137994915373647590
+    second: iMovie_Chase_012
+  - first:
+      213: 7098636808077875490
+    second: iMovie_Chase_014
+  - first:
+      213: 5344551905923629444
+    second: iMovie_Chase_016
+  - first:
+      213: 8442375859605903169
+    second: iMovie_Chase_018
+  - first:
+      213: 3660833416194554142
+    second: iMovie_Chase_020
+  - first:
+      213: 4252634476858544318
+    second: iMovie_Chase_022
+  - first:
+      213: 5306798335072033225
+    second: iMovie_Chase_024
+  - first:
+      213: 1622687260477374442
+    second: iMovie_Chase_026
+  - first:
+      213: 1777031151889342798
+    second: iMovie_Chase_028
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: iMovie_Chase_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 472
+        width: 210
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 058af724a9206c170000000000000000
+      internalID: 8198243033238448208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iMovie_Chase_002
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 472
+        width: 210
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1c8c364fba10f520000000000000000
+      internalID: 2733714382633339935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iMovie_Chase_004
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 472
+        width: 210
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ddfd72d7e05fd460000000000000000
+      internalID: 7268617280198409688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iMovie_Chase_006
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 354
+        width: 210
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6786d51f366b2030000000000000000
+      internalID: 3470980358954452842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iMovie_Chase_008
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 354
+        width: 210
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a691b47f19b80a340000000000000000
+      internalID: 4873048255850289514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iMovie_Chase_010
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 354
+        width: 210
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37347ca5b6d9d4000000000000000000
+      internalID: 21846657616790387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iMovie_Chase_012
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 236
+        width: 210
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e60004ead98e2550000000000000000
+      internalID: 6137994915373647590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iMovie_Chase_014
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 236
+        width: 210
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2299ef6119c638260000000000000000
+      internalID: 7098636808077875490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iMovie_Chase_016
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 236
+        width: 210
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 481073c44a9ab2a40000000000000000
+      internalID: 5344551905923629444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iMovie_Chase_018
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 118
+        width: 210
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 147942c5d18592570000000000000000
+      internalID: 8442375859605903169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iMovie_Chase_020
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 118
+        width: 210
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e19f72a9894edc230000000000000000
+      internalID: 3660833416194554142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iMovie_Chase_022
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 118
+        width: 210
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb09bb87684640b30000000000000000
+      internalID: 4252634476858544318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iMovie_Chase_024
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 210
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c95a9818f885a940000000000000000
+      internalID: 5306798335072033225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iMovie_Chase_026
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 0
+        width: 210
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aef3e4e4771f48610000000000000000
+      internalID: 1622687260477374442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iMovie_Chase_028
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 0
+        width: 210
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e41ea23ea6849a810000000000000000
+      internalID: 1777031151889342798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 6e7bbc072cd7585495ba9b81c7b400f8
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      iMovie_Chase_000: 8198243033238448208
+      iMovie_Chase_002: 2733714382633339935
+      iMovie_Chase_004: 7268617280198409688
+      iMovie_Chase_006: 3470980358954452842
+      iMovie_Chase_008: 4873048255850289514
+      iMovie_Chase_010: 21846657616790387
+      iMovie_Chase_012: 6137994915373647590
+      iMovie_Chase_014: 7098636808077875490
+      iMovie_Chase_016: 5344551905923629444
+      iMovie_Chase_018: 8442375859605903169
+      iMovie_Chase_020: 3660833416194554142
+      iMovie_Chase_022: 4252634476858544318
+      iMovie_Chase_024: 5306798335072033225
+      iMovie_Chase_026: 1622687260477374442
+      iMovie_Chase_028: 1777031151889342798
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -13,46 +13,34 @@ MonoBehaviour:
   m_Name: Mac1-10
   m_EditorClassIdentifier: Assembly-CSharp::RYU.Script.Stage.StageSO
   stageDates:
-  - enemy: {fileID: 11400000, guid: 0f5411dfd3919f548b460307c7758692, type: 2}
-    nextWaitTime: 12
+  - enemy: {fileID: 11400000, guid: f007cfd4470005541840c5ee1f4db973, type: 2}
+    nextWaitTime: 10
     count: 2
     countInterval: 1
     percent: 100
     once: 0
-    reviveEnemy: {fileID: 0}
     isSpawn: 0
-  - enemy: {fileID: 11400000, guid: e4a626d9d21dd804684b7c1090058bd0, type: 2}
-    nextWaitTime: 18
-    count: 1
-    countInterval: 1
+  - enemy: {fileID: 11400000, guid: 7f1b2d0f1b2b0f44bbac265a7cef6898, type: 2}
+    nextWaitTime: 10
+    count: 2
+    countInterval: 0.4
     percent: 100
-    once: 1
-    reviveEnemy: {fileID: 0}
+    once: 0
     isSpawn: 0
   - enemy: {fileID: 11400000, guid: e76fb8e4f0f01e9469126d5e78cf9d6e, type: 2}
-    nextWaitTime: 12
-    count: 2
+    nextWaitTime: 0
+    count: 1
     countInterval: 1
     percent: 100
     once: 0
-    reviveEnemy: {fileID: 0}
     isSpawn: 0
-  - enemy: {fileID: 11400000, guid: 495a7bc79bb192e4bb9f23be4b725c8d, type: 2}
+  - enemy: {fileID: 11400000, guid: f007cfd4470005541840c5ee1f4db973, type: 2}
     nextWaitTime: 12
     count: 1
     countInterval: 1
     percent: 100
     once: 0
-    reviveEnemy: {fileID: 0}
-    isSpawn: 0
-  - enemy: {fileID: 11400000, guid: f007cfd4470005541840c5ee1f4db973, type: 2}
-    nextWaitTime: 18
-    count: 2
-    countInterval: 1
-    percent: 100
-    once: 0
-    reviveEnemy: {fileID: 0}
     isSpawn: 0
   getGold: 3000
-  towerHp: 1800
-  maxStorage: 2160
+  towerHp: 1500
+  maxStorage: 1530

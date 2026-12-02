@@ -1,0 +1,2080 @@
+fileFormatVersion: 2
+guid: 167cf42d0b49525aaf6d57696ca54998
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 9105418379341704746
+    second: ALZip_Attack_000
+  - first:
+      213: 1552003453843207917
+    second: ALZip_Attack_004
+  - first:
+      213: 333486068982951340
+    second: ALZip_Attack_005
+  - first:
+      213: 1172666707305379050
+    second: ALZip_Attack_006
+  - first:
+      213: 8475396424078556495
+    second: ALZip_Attack_007
+  - first:
+      213: 8410944986163619429
+    second: ALZip_Attack_008
+  - first:
+      213: 804569945462674890
+    second: ALZip_Attack_009
+  - first:
+      213: 5730376737580224869
+    second: ALZip_Attack_010
+  - first:
+      213: 8001511605001851189
+    second: ALZip_Attack_011
+  - first:
+      213: 2473112170682427013
+    second: ALZip_Attack_012
+  - first:
+      213: 138139530790764080
+    second: ALZip_Attack_013
+  - first:
+      213: 8580495507306214636
+    second: ALZip_Attack_014
+  - first:
+      213: 1702028045187054340
+    second: ALZip_Attack_015
+  - first:
+      213: 4793323457626443093
+    second: ALZip_Attack_016
+  - first:
+      213: 4739196205491860690
+    second: ALZip_Attack_017
+  - first:
+      213: 3453800672459442887
+    second: ALZip_Attack_018
+  - first:
+      213: 1458923834776139805
+    second: ALZip_Attack_019
+  - first:
+      213: 8906480115194557523
+    second: ALZip_Attack_020
+  - first:
+      213: 4083321295786245447
+    second: ALZip_Attack_021
+  - first:
+      213: 4006924402119231117
+    second: ALZip_Attack_022
+  - first:
+      213: 3923785196159470698
+    second: ALZip_Attack_023
+  - first:
+      213: 7112746697174955267
+    second: ALZip_Attack_024
+  - first:
+      213: 3660564293138174031
+    second: ALZip_Attack_025
+  - first:
+      213: 8211367167375172199
+    second: ALZip_Attack_027
+  - first:
+      213: 8112453719062871768
+    second: ALZip_Attack_028
+  - first:
+      213: 1666358731248932982
+    second: ALZip_Attack_029
+  - first:
+      213: 702542346464515902
+    second: ALZip_Attack_030
+  - first:
+      213: 6884839880021467454
+    second: ALZip_Attack_031
+  - first:
+      213: 7148596382217737448
+    second: ALZip_Attack_032
+  - first:
+      213: 5453601055012342278
+    second: ALZip_Attack_033
+  - first:
+      213: 7218311222778662060
+    second: ALZip_Attack_034
+  - first:
+      213: 4006462056938250418
+    second: ALZip_Attack_035
+  - first:
+      213: 1757468134863795788
+    second: ALZip_Attack_036
+  - first:
+      213: 1786222840893039334
+    second: ALZip_Attack_037
+  - first:
+      213: 7239305819512521703
+    second: ALZip_Attack_038
+  - first:
+      213: 7238171681087127912
+    second: ALZip_Attack_039
+  - first:
+      213: 2731837870129008606
+    second: ALZip_Attack_040
+  - first:
+      213: 2421485672121771914
+    second: ALZip_Attack_041
+  - first:
+      213: 7265397453907323460
+    second: ALZip_Attack_042
+  - first:
+      213: 39060194233811575
+    second: ALZip_Attack_043
+  - first:
+      213: 7911663567911095359
+    second: ALZip_Attack_044
+  - first:
+      213: 3064257438247936290
+    second: ALZip_Attack_046
+  - first:
+      213: 7903072344662099508
+    second: ALZip_Attack_047
+  - first:
+      213: 3641666663405038136
+    second: ALZip_Attack_048
+  - first:
+      213: 7769927194708870221
+    second: ALZip_Attack_049
+  - first:
+      213: 4248169740938881521
+    second: ALZip_Attack_050
+  - first:
+      213: 8180498213092428653
+    second: ALZip_Attack_051
+  - first:
+      213: 4528009940374340439
+    second: ALZip_Attack_052
+  - first:
+      213: 1457906307443464754
+    second: ALZip_Attack_053
+  - first:
+      213: 7059606394424139048
+    second: ALZip_Attack_054
+  - first:
+      213: 7997155216414080833
+    second: ALZip_Attack_055
+  - first:
+      213: 3770142964255699462
+    second: ALZip_Attack_056
+  - first:
+      213: 5997256376092628591
+    second: ALZip_Attack_057
+  - first:
+      213: 6745146830265834011
+    second: ALZip_Attack_058
+  - first:
+      213: 5013333708143697740
+    second: ALZip_Attack_059
+  - first:
+      213: 5207269212231926841
+    second: ALZip_Attack_060
+  - first:
+      213: 3271379724699741528
+    second: ALZip_Attack_061
+  - first:
+      213: 8589392619760742695
+    second: ALZip_Attack_062
+  - first:
+      213: 3602506347049408429
+    second: ALZip_Attack_064
+  - first:
+      213: 7231528369446616657
+    second: ALZip_Attack_065
+  - first:
+      213: 741305790785479071
+    second: ALZip_Attack_066
+  - first:
+      213: 1476492040156988101
+    second: ALZip_Attack_067
+  - first:
+      213: 2513271146822811132
+    second: ALZip_Attack_068
+  - first:
+      213: 2994905054733965747
+    second: ALZip_Attack_069
+  - first:
+      213: 5242009004054744490
+    second: ALZip_Attack_070
+  - first:
+      213: 3495108709311229340
+    second: ALZip_Attack_071
+  - first:
+      213: 3778674938278859392
+    second: ALZip_Attack_072
+  - first:
+      213: 8706372848765696422
+    second: ALZip_Attack_073
+  - first:
+      213: 4833198863780844376
+    second: ALZip_Attack_074
+  - first:
+      213: 490044701741651301
+    second: ALZip_Attack_075
+  - first:
+      213: 5666804266066038997
+    second: ALZip_Attack_076
+  - first:
+      213: 8341419708321332666
+    second: ALZip_Attack_077
+  - first:
+      213: 4429789026693411773
+    second: ALZip_Attack_078
+  - first:
+      213: 8891338557507405538
+    second: ALZip_Attack_079
+  - first:
+      213: 5310591668067684717
+    second: ALZip_Attack_080
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ALZip_Attack_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 896
+        width: 185
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2ea9fff5c1fc5e70000000000000000
+      internalID: 9105418379341704746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ALZip_Attack_004
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 896
+        width: 185
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de6f08c1be2d98510000000000000000
+      internalID: 1552003453843207917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ALZip_Attack_005
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 896
+        width: 185
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cad254710d7c0a400000000000000000
+      internalID: 333486068982951340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ALZip_Attack_006
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 896
+        width: 185
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae43dd04826264010000000000000000
+      internalID: 1172666707305379050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ALZip_Attack_007
+      rect:
+        serializedVersion: 2
+        x: 740
+        y: 896
+        width: 185
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4d71d3a428ae9570000000000000000
+      internalID: 8475396424078556495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ALZip_Attack_008
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 832
+        width: 185
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 566a2add6eda9b470000000000000000
+      internalID: 8410944986163619429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ALZip_Attack_009
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 832
+        width: 185
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac512444a186a2b00000000000000000
+      internalID: 804569945462674890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ALZip_Attack_010
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 832
+        width: 185
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56191a03843668f40000000000000000
+      internalID: 5730376737580224869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ALZip_Attack_011
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 832
+        width: 185
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5311d4239641b0f60000000000000000
+      internalID: 8001511605001851189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ALZip_Attack_012
+      rect:
+        serializedVersion: 2
+        x: 740
+        y: 832
+        width: 185
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 586a8378a62425220000000000000000
+      internalID: 2473112170682427013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ALZip_Attack_013
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 768
+        width: 185
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03ef83edb25cae100000000000000000
+      internalID: 138139530790764080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ALZip_Attack_014
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 768
+        width: 185
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce472d5d33b041770000000000000000
+      internalID: 8580495507306214636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ALZip_Attack_015
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 768
+        width: 185
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40b70274d71de9710000000000000000
+      internalID: 1702028045187054340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ALZip_Attack_016
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 768
+        width: 185
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55d0f51e94e458240000000000000000
+      internalID: 4793323457626443093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ALZip_Attack_017
+      rect:
+        serializedVersion: 2
+        x: 740
+        y: 768
+        width: 185
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d4b83de6d105c140000000000000000
+      internalID: 4739196205491860690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ALZip_Attack_018
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 704
+        width: 185
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ca43fe996d5eef20000000000000000
+      internalID: 3453800672459442887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ALZip_Attack_019
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 704
+        width: 185
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d18be2e7f732f3410000000000000000
+      internalID: 1458923834776139805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ALZip_Attack_020
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 704
+        width: 185
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3547049e97c2a9b70000000000000000
+      internalID: 8906480115194557523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ALZip_Attack_021
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 704
+        width: 185
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74d702b851fdaa830000000000000000
+      internalID: 4083321295786245447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ALZip_Attack_022
+      rect:
+        serializedVersion: 2
+        x: 740
+        y: 704
+        width: 185
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d86492e93847b9730000000000000000
+      internalID: 4006924402119231117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ALZip_Attack_023
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 640
+        width: 185
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6c8508c8d5147630000000000000000
+      internalID: 3923785196159470698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ALZip_Attack_024
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 640
+        width: 185
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3053276af6d85b260000000000000000
+      internalID: 7112746697174955267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ALZip_Attack_025
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 640
+        width: 185
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f40daf184dfecc230000000000000000
+      internalID: 3660564293138174031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ALZip_Attack_027
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 640
+        width: 185
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 762e3bbdee2a4f170000000000000000
+      internalID: 8211367167375172199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ALZip_Attack_028
+      rect:
+        serializedVersion: 2
+        x: 740
+        y: 640
+        width: 185
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8def9850da9359070000000000000000
+      internalID: 8112453719062871768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ALZip_Attack_029
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 576
+        width: 185
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6789674ff68102710000000000000000
+      internalID: 1666358731248932982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ALZip_Attack_030
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 576
+        width: 185
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e37dfa8ba8eefb900000000000000000
+      internalID: 702542346464515902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ALZip_Attack_031
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 576
+        width: 185
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e316f18b46ddb8f50000000000000000
+      internalID: 6884839880021467454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ALZip_Attack_032
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 576
+        width: 185
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e41bb4e88ae43360000000000000000
+      internalID: 7148596382217737448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ALZip_Attack_033
+      rect:
+        serializedVersion: 2
+        x: 740
+        y: 576
+        width: 185
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60ac4bed3451fab40000000000000000
+      internalID: 5453601055012342278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ALZip_Attack_034
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 185
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cac00f710d79c2460000000000000000
+      internalID: 7218311222778662060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ALZip_Attack_035
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 512
+        width: 185
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b0a2ed7300d99730000000000000000
+      internalID: 4006462056938250418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ALZip_Attack_036
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 512
+        width: 185
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c46ff9a05f7c36810000000000000000
+      internalID: 1757468134863795788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ALZip_Attack_037
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 512
+        width: 185
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e26e11c530f9c810000000000000000
+      internalID: 1786222840893039334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ALZip_Attack_038
+      rect:
+        serializedVersion: 2
+        x: 740
+        y: 512
+        width: 185
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e34670994e277460000000000000000
+      internalID: 7239305819512521703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ALZip_Attack_039
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 448
+        width: 185
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8618d726bc6237460000000000000000
+      internalID: 7238171681087127912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ALZip_Attack_040
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 448
+        width: 185
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edfcff8a11079e520000000000000000
+      internalID: 2731837870129008606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ALZip_Attack_041
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 448
+        width: 185
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a872483a368da9120000000000000000
+      internalID: 2421485672121771914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ALZip_Attack_042
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 448
+        width: 185
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44a6c289d70e3d460000000000000000
+      internalID: 7265397453907323460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ALZip_Attack_043
+      rect:
+        serializedVersion: 2
+        x: 740
+        y: 448
+        width: 185
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7720a2a2a05ca8000000000000000000
+      internalID: 39060194233811575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ALZip_Attack_044
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 384
+        width: 185
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3c8db3e810ebcd60000000000000000
+      internalID: 7911663567911095359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ALZip_Attack_046
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 384
+        width: 185
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 221ed1ba7ed668a20000000000000000
+      internalID: 3064257438247936290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ALZip_Attack_047
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 384
+        width: 185
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4364cc9dc6a5dad60000000000000000
+      internalID: 7903072344662099508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ALZip_Attack_048
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 384
+        width: 185
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83aa3a6398cc98230000000000000000
+      internalID: 3641666663405038136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ALZip_Attack_049
+      rect:
+        serializedVersion: 2
+        x: 740
+        y: 384
+        width: 185
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d440543ed9354db60000000000000000
+      internalID: 7769927194708870221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ALZip_Attack_050
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 320
+        width: 185
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f9a9322fd784fa30000000000000000
+      internalID: 4248169740938881521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ALZip_Attack_051
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 320
+        width: 185
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6b871d58c7f68170000000000000000
+      internalID: 8180498213092428653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ALZip_Attack_052
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 320
+        width: 185
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7534373ec09b6de30000000000000000
+      internalID: 4528009940374340439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ALZip_Attack_053
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 320
+        width: 185
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23a18f2ff068b3410000000000000000
+      internalID: 1457906307443464754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ALZip_Attack_054
+      rect:
+        serializedVersion: 2
+        x: 740
+        y: 320
+        width: 185
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82d1ab1cc92c8f160000000000000000
+      internalID: 7059606394424139048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ALZip_Attack_055
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 256
+        width: 185
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14ff5007c4a9bfe60000000000000000
+      internalID: 7997155216414080833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ALZip_Attack_056
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 256
+        width: 185
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60236e80d0d325430000000000000000
+      internalID: 3770142964255699462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ALZip_Attack_057
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 256
+        width: 185
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6692f336e88a3350000000000000000
+      internalID: 5997256376092628591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ALZip_Attack_058
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 256
+        width: 185
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1ad8d70e439b9d50000000000000000
+      internalID: 6745146830265834011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ALZip_Attack_059
+      rect:
+        serializedVersion: 2
+        x: 740
+        y: 256
+        width: 185
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4f956e1270f29540000000000000000
+      internalID: 5013333708143697740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ALZip_Attack_060
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 192
+        width: 185
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93489ec52cfe34840000000000000000
+      internalID: 5207269212231926841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ALZip_Attack_061
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 192
+        width: 185
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85da420f686466d20000000000000000
+      internalID: 3271379724699741528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ALZip_Attack_062
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 192
+        width: 185
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72173314417a33770000000000000000
+      internalID: 8589392619760742695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ALZip_Attack_064
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 192
+        width: 185
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da758fc8f6caef130000000000000000
+      internalID: 3602506347049408429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ALZip_Attack_065
+      rect:
+        serializedVersion: 2
+        x: 740
+        y: 192
+        width: 185
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15e760cdcbc8b5460000000000000000
+      internalID: 7231528369446616657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ALZip_Attack_066
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 185
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9165b960b5a94a00000000000000000
+      internalID: 741305790785479071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ALZip_Attack_067
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 128
+        width: 185
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c2cf3f00bd8d7410000000000000000
+      internalID: 1476492040156988101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ALZip_Attack_068
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 128
+        width: 185
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfdbc9acacee0e220000000000000000
+      internalID: 2513271146822811132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ALZip_Attack_069
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 128
+        width: 185
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b99073974a009920000000000000000
+      internalID: 2994905054733965747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ALZip_Attack_070
+      rect:
+        serializedVersion: 2
+        x: 740
+        y: 128
+        width: 185
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aad05147a6b5fb840000000000000000
+      internalID: 5242009004054744490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ALZip_Attack_071
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 64
+        width: 185
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9daedd6ade118030000000000000000
+      internalID: 3495108709311229340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ALZip_Attack_072
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 64
+        width: 185
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08258c906dc807430000000000000000
+      internalID: 3778674938278859392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ALZip_Attack_073
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 64
+        width: 185
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a9f8c44aff33d870000000000000000
+      internalID: 8706372848765696422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ALZip_Attack_074
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 64
+        width: 185
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8539a7c52c8f21340000000000000000
+      internalID: 4833198863780844376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ALZip_Attack_075
+      rect:
+        serializedVersion: 2
+        x: 740
+        y: 64
+        width: 185
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5659f535f0dfcc600000000000000000
+      internalID: 490044701741651301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ALZip_Attack_076
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 185
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d0d88ab47884ae40000000000000000
+      internalID: 5666804266066038997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ALZip_Attack_077
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 0
+        width: 185
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abd7feca70da2c370000000000000000
+      internalID: 8341419708321332666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ALZip_Attack_078
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 0
+        width: 185
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db3fbf556a5c97d30000000000000000
+      internalID: 4429789026693411773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ALZip_Attack_079
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 0
+        width: 185
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e686f94f41646b70000000000000000
+      internalID: 8891338557507405538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ALZip_Attack_080
+      rect:
+        serializedVersion: 2
+        x: 740
+        y: 0
+        width: 185
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d61d2524cf203b940000000000000000
+      internalID: 5310591668067684717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 352cc21e584e5f30b361f47b3e2e78d4
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ALZip_Attack_000: 9105418379341704746
+      ALZip_Attack_004: 1552003453843207917
+      ALZip_Attack_005: 333486068982951340
+      ALZip_Attack_006: 1172666707305379050
+      ALZip_Attack_007: 8475396424078556495
+      ALZip_Attack_008: 8410944986163619429
+      ALZip_Attack_009: 804569945462674890
+      ALZip_Attack_010: 5730376737580224869
+      ALZip_Attack_011: 8001511605001851189
+      ALZip_Attack_012: 2473112170682427013
+      ALZip_Attack_013: 138139530790764080
+      ALZip_Attack_014: 8580495507306214636
+      ALZip_Attack_015: 1702028045187054340
+      ALZip_Attack_016: 4793323457626443093
+      ALZip_Attack_017: 4739196205491860690
+      ALZip_Attack_018: 3453800672459442887
+      ALZip_Attack_019: 1458923834776139805
+      ALZip_Attack_020: 8906480115194557523
+      ALZip_Attack_021: 4083321295786245447
+      ALZip_Attack_022: 4006924402119231117
+      ALZip_Attack_023: 3923785196159470698
+      ALZip_Attack_024: 7112746697174955267
+      ALZip_Attack_025: 3660564293138174031
+      ALZip_Attack_027: 8211367167375172199
+      ALZip_Attack_028: 8112453719062871768
+      ALZip_Attack_029: 1666358731248932982
+      ALZip_Attack_030: 702542346464515902
+      ALZip_Attack_031: 6884839880021467454
+      ALZip_Attack_032: 7148596382217737448
+      ALZip_Attack_033: 5453601055012342278
+      ALZip_Attack_034: 7218311222778662060
+      ALZip_Attack_035: 4006462056938250418
+      ALZip_Attack_036: 1757468134863795788
+      ALZip_Attack_037: 1786222840893039334
+      ALZip_Attack_038: 7239305819512521703
+      ALZip_Attack_039: 7238171681087127912
+      ALZip_Attack_040: 2731837870129008606
+      ALZip_Attack_041: 2421485672121771914
+      ALZip_Attack_042: 7265397453907323460
+      ALZip_Attack_043: 39060194233811575
+      ALZip_Attack_044: 7911663567911095359
+      ALZip_Attack_046: 3064257438247936290
+      ALZip_Attack_047: 7903072344662099508
+      ALZip_Attack_048: 3641666663405038136
+      ALZip_Attack_049: 7769927194708870221
+      ALZip_Attack_050: 4248169740938881521
+      ALZip_Attack_051: 8180498213092428653
+      ALZip_Attack_052: 4528009940374340439
+      ALZip_Attack_053: 1457906307443464754
+      ALZip_Attack_054: 7059606394424139048
+      ALZip_Attack_055: 7997155216414080833
+      ALZip_Attack_056: 3770142964255699462
+      ALZip_Attack_057: 5997256376092628591
+      ALZip_Attack_058: 6745146830265834011
+      ALZip_Attack_059: 5013333708143697740
+      ALZip_Attack_060: 5207269212231926841
+      ALZip_Attack_061: 3271379724699741528
+      ALZip_Attack_062: 8589392619760742695
+      ALZip_Attack_064: 3602506347049408429
+      ALZip_Attack_065: 7231528369446616657
+      ALZip_Attack_066: 741305790785479071
+      ALZip_Attack_067: 1476492040156988101
+      ALZip_Attack_068: 2513271146822811132
+      ALZip_Attack_069: 2994905054733965747
+      ALZip_Attack_070: 5242009004054744490
+      ALZip_Attack_071: 3495108709311229340
+      ALZip_Attack_072: 3778674938278859392
+      ALZip_Attack_073: 8706372848765696422
+      ALZip_Attack_074: 4833198863780844376
+      ALZip_Attack_075: 490044701741651301
+      ALZip_Attack_076: 5666804266066038997
+      ALZip_Attack_077: 8341419708321332666
+      ALZip_Attack_078: 4429789026693411773
+      ALZip_Attack_079: 8891338557507405538
+      ALZip_Attack_080: 5310591668067684717
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

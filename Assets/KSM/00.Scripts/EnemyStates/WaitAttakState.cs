@@ -28,6 +28,8 @@ namespace KSM._00.Scripts
 
             _abstractUnit.target = target.transform;
 
+            if (_abstractUnit.Attack is Tanking) return;
+
             if ((target != null && _abstractUnit.lastAttackTime + _abstractUnit.UnitSo.attackCoolTime < Time.time) 
                 || _firstAttack)
             {

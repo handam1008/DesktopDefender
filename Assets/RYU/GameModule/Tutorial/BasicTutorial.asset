@@ -1,0 +1,47 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3e0a6d76156307f4fa651258459015bd, type: 3}
+  m_Name: BasicTutorial
+  m_EditorClassIdentifier: Assembly-CSharp::TutorialStepData
+  steps:
+  - title: "\uBC14\uC774\uB7EC\uC2A4 \uACBD\uBCF4!"
+    description: "Mac \uBC14\uC774\uB7EC\uC2A4\uAC00 \uB124\uD2B8\uC6CC\uD06C \uCEF4\uD4E8\uD130\uB4E4\uC744
+      \uAC10\uC5FC\uC2DC\uCF30\uC5B4\uC694!\n\uB0B4 PC\uC758 \uD504\uB85C\uADF8\uB7A8\uB4E4\uB85C
+      \uC815\uB9AC\uD574 \uC8FC\uC138\uC694."
+    arrowTarget: 0
+    completionType: 0
+    seconds: 3
+    clickTarget: 0
+  - title: "\uB124\uD2B8\uC6CC\uD06C \uC811\uC18D"
+    description: "\uBC14\uD0D5\uD654\uBA74\uC758 [\uB0B4 \uB124\uD2B8\uC6CC\uD06C
+      \uD658\uACBD]\uC744 \uB354\uBE14\uD074\uB9AD\uD558\uACE0\n\uAC10\uC5FC\uB41C
+      \uCEF4\uD4E8\uD130\uC5D0 \uC811\uC18D\uD558\uBA74 \uC804\uD22C\uAC00 \uC2DC\uC791\uB3FC\uC694."
+    arrowTarget: 0
+    completionType: 0
+    seconds: 3
+    clickTarget: 0
+  - title: "\uD504\uB85C\uADF8\uB7A8 \uC18C\uD658"
+    description: "\uC804\uD22C \uC911\uC5D0 [\uC2DC\uC791] \uBA54\uB274\uB97C \uC5F4\uACE0
+      \uD504\uB85C\uADF8\uB7A8\uC744\n\uCC3D \uBC16\uC73C\uB85C \uB04C\uC5B4\uB2E4
+      \uB193\uC73C\uBA74 \uC18C\uD658\uB3FC\uC694."
+    arrowTarget: 1
+    completionType: 0
+    seconds: 3
+    clickTarget: 0
+  - title: "\uC800\uC7A5 \uACF5\uAC04 \uC8FC\uC758"
+    description: "\uD504\uB85C\uADF8\uB7A8\uACFC \uBC14\uC774\uB7EC\uC2A4 \uD53C\uD574\uB294
+      \uC800\uC7A5 \uACF5\uAC04(KB)\uC744 \uCC28\uC9C0\uD574\uC694.\n\uAC00\uB4DD
+      \uCC28\uAE30 \uC804\uC5D0 \uC801 \uCEF4\uD4E8\uD130\uB97C \uBD80\uC218\uC138\uC694!"
+    arrowTarget: 0
+    completionType: 0
+    seconds: 3
+    clickTarget: 0

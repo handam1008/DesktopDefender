@@ -39,6 +39,7 @@ namespace KSM._00.Scripts.Enemy
 
             if (target.TryGetComponent(out AbstractUnit v))
             {
+                Slam();
                 v.HpCompo.Damage(UnitSo.attackDmg, this);
             }
         }

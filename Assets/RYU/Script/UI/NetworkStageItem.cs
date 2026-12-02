@@ -1,4 +1,5 @@
-﻿ using TMPro;
+﻿ using RYU.Script.Charcter;
+using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -13,10 +14,12 @@ namespace RYU.Script.UI
         [SerializeField] private Image icon;
         [SerializeField] private TextMeshProUGUI nameText;
         [SerializeField] private TextMeshProUGUI statusText;
+        [SerializeField] private CharacterDataSO clearReward; //처음 깨면 지급할 캐릭터
 
         public string ComputerName => computerName;
         public GameObject Stage => stage;
         public bool Unlocked => unlocked;
+        public CharacterDataSO ClearReward => clearReward;
         public bool Cleared { get; private set; }
 
         private void Awake()

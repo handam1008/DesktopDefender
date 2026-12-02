@@ -142,6 +142,7 @@ GameObject:
   - component: {fileID: 7083916882451221461}
   - component: {fileID: 4644604699094200574}
   - component: {fileID: 57476467731069477}
+  - component: {fileID: 4786352411605611869}
   m_Layer: 6
   m_Name: MediaPlayer
   m_TagString: Character
@@ -250,6 +251,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4b105695aea9407d8419f253d2816b3f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MoveSystem
+  SpeedMultiplier: 1
 --- !u!114 &4644604699094200574
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -263,7 +265,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HealthSystem
   <Health>k__BackingField: 0
-  _maxHealth: 0
 --- !u!114 &57476467731069477
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -280,3 +281,18 @@ MonoBehaviour:
   <Attack>k__BackingField: {fileID: 11400000, guid: 0f306e288876ee441a8d1e0e30e37298, type: 2}
   target: {fileID: 0}
   lastAttackTime: 0
+  pauseImage: {fileID: 0}
+--- !u!114 &4786352411605611869
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5999863600243364925}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e480b4a6e8cc37d448ccef142d102c35, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RYU.Script.Feedback.HitGlitch
+  hitMaterial: {fileID: 2100000, guid: 8b5c794e39c61e44fa8f701fede8c80e, type: 2}
+  duration: 0.5

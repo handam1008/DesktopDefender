@@ -1,6 +1,7 @@
 using RYU.Script.Charcter;
 using System.Collections.Generic;
 using System.Linq;
+using TMPro;
 using UnityEngine;
 
 public class Gacha_probability_Manger : MonoBehaviour
@@ -9,7 +10,12 @@ public class Gacha_probability_Manger : MonoBehaviour
 
     [SerializeField] private CharacterDataSO fristCharacter;
 
-    [SerializeField] private Material material;
+    [SerializeField] private Material bridMaterail;
+
+    [SerializeField] private Material filematerial;
+
+    [SerializeField] private TextMeshProUGUI levelUpText;
+    [SerializeField] private TextMeshProUGUI newText;
 
     private Dictionary<int, float> weighsDic = new();
 
@@ -19,7 +25,6 @@ public class Gacha_probability_Manger : MonoBehaviour
 
     public CharacterDataSO CharacterDataSO { get; private set; }
 
-    public bool IsFrist { get; private set; }
 
     private void Awake()
     {
@@ -29,8 +34,9 @@ public class Gacha_probability_Manger : MonoBehaviour
     public void Init()
     {
         weighsDic.Clear();
+        levelUpText.gameObject.SetActive(false);
+        newText.gameObject.SetActive(false);
         sumWeigh = 0;
-        IsFrist = false;
 
         for (int i = 0; i < CharacterData.charcterDatas.Length;i++)
         {
@@ -56,35 +62,22 @@ public class Gacha_probability_Manger : MonoBehaviour
                 if(!CharacterData.currentCharacter.Contains(fristCharacter))
                 {
                     CharacterDataSO = fristCharacter;
+                    ApplyRankMaterial(CharacterDataSO.charcterRank);
                     CharacterData.currentCharacter = CharacterData.currentCharacter.Append(CharacterDataSO).Distinct().ToArray();
                     return fristCharacter;
                 }
                 CharacterDataSO = CharacterData.charcterDatas[pair.Key];
-                CharcterRank charcterRank = CharacterDataSO.charcterRank;
-                if (charcterRank == CharcterRank.NORMAL)
-                {
-                    material.SetFloat("_HologramFade", 0f);
-                    material.SetFloat("_OuterOutlineFade", 0f);
-                    material.SetFloat("_GlitchFade", 0f);
-                }
-                else if (charcterRank == CharcterRank.RARE)
-                {
-                    material.SetFloat("_HologramFade", 0f);
-                    material.SetFloat("_OuterOutlineFade", 0f);
-                    material.SetFloat("_GlitchFade", 1f);
-                }
-                else if (charcterRank == CharcterRank.HIDDEN)
-                {
-                    material.SetFloat("_HologramFade", 0.86f);
-                    material.SetFloat("_OuterOutlineFade", 0.98f);
-                    material.SetFloat("_GlitchFade", 0f);
-                }
-                
+                ApplyRankMaterial(CharacterDataSO.charcterRank);
+
                 if (CharacterData.currentCharacter.Contains(CharacterData.charcterDatas[pair.Key]))
-                {
-                    IsFrist = true;
+                {   
                     PowerUpManger.instance.ChageNumberCharacter(pair.Key);
                     PowerUpManger.instance.LevelPowerUp();
+                    levelUpText.gameObject.SetActive(true);
+                }
+                else
+                {
+                    newText.gameObject.SetActive(true);
                 }
                 CharacterData.currentCharacter = CharacterData.currentCharacter.Append(CharacterDataSO).Distinct().ToArray();
                 return CharacterData.charcterDatas[pair.Key];
@@ -93,5 +86,20 @@ public class Gacha_probability_Manger : MonoBehaviour
         }
 
         return null;
+    }
+
+    // 등급마다 세 값을 모두 정해서 이전 뽑기 효과가 남지 않게 한다 (TRASH·NORMAL은 효과 없음)
+    private void ApplyRankMaterial(CharcterRank rank)
+    {
+        float hologram = rank == CharcterRank.HIDDEN ? 0.86f : 0f;
+        float outline = rank == CharcterRank.HIDDEN ? 0.98f : 0f;
+        float glitch = rank == CharcterRank.RARE ? 1f : 0f;
+
+        foreach (var mat in new[] { bridMaterail, filematerial })
+        {
+            mat.SetFloat("_HologramFade", hologram);
+            mat.SetFloat("_OuterOutlineFade", outline);
+            mat.SetFloat("_GlitchFade", glitch);
+        }
     }
 }

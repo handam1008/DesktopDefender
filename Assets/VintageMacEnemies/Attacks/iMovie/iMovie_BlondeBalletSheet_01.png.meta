@@ -1,0 +1,2028 @@
+fileFormatVersion: 2
+guid: b0ce4c4ab7a855dabbd74e356291b1ff
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5780008494536214145
+    second: iMovie_BlondeBallet_000
+  - first:
+      213: 7668916003118094643
+    second: iMovie_BlondeBallet_001
+  - first:
+      213: 7853708844793751947
+    second: iMovie_BlondeBallet_002
+  - first:
+      213: 1140393281056447328
+    second: iMovie_BlondeBallet_003
+  - first:
+      213: 5325285256563581797
+    second: iMovie_BlondeBallet_004
+  - first:
+      213: 4399590238100683051
+    second: iMovie_BlondeBallet_005
+  - first:
+      213: 1491908806665592902
+    second: iMovie_BlondeBallet_006
+  - first:
+      213: 3239694673675417568
+    second: iMovie_BlondeBallet_007
+  - first:
+      213: 4759785075368476199
+    second: iMovie_BlondeBallet_008
+  - first:
+      213: 4350841299243777105
+    second: iMovie_BlondeBallet_009
+  - first:
+      213: 6439592569561028075
+    second: iMovie_BlondeBallet_010
+  - first:
+      213: 3404318229538045141
+    second: iMovie_BlondeBallet_011
+  - first:
+      213: 7855424225733291317
+    second: iMovie_BlondeBallet_012
+  - first:
+      213: 5757360631915404693
+    second: iMovie_BlondeBallet_013
+  - first:
+      213: 3106648615651876770
+    second: iMovie_BlondeBallet_014
+  - first:
+      213: 2966786850832074565
+    second: iMovie_BlondeBallet_015
+  - first:
+      213: 2558399254741520933
+    second: iMovie_BlondeBallet_016
+  - first:
+      213: 4498540531805473392
+    second: iMovie_BlondeBallet_017
+  - first:
+      213: 4159108873590547440
+    second: iMovie_BlondeBallet_018
+  - first:
+      213: 6668345900131686884
+    second: iMovie_BlondeBallet_019
+  - first:
+      213: 8297999488628391290
+    second: iMovie_BlondeBallet_020
+  - first:
+      213: 7724560538587483134
+    second: iMovie_BlondeBallet_021
+  - first:
+      213: 1401850268522929882
+    second: iMovie_BlondeBallet_022
+  - first:
+      213: 8114344392757082885
+    second: iMovie_BlondeBallet_023
+  - first:
+      213: 914740027375527172
+    second: iMovie_BlondeBallet_024
+  - first:
+      213: 8380495728319048160
+    second: iMovie_BlondeBallet_025
+  - first:
+      213: 2377082147585387470
+    second: iMovie_BlondeBallet_026
+  - first:
+      213: 4620726715869825800
+    second: iMovie_BlondeBallet_027
+  - first:
+      213: 8204835636323353595
+    second: iMovie_BlondeBallet_028
+  - first:
+      213: 266138821924974460
+    second: iMovie_BlondeBallet_029
+  - first:
+      213: 5229178319025714310
+    second: iMovie_BlondeBallet_030
+  - first:
+      213: 3372112589126721701
+    second: iMovie_BlondeBallet_031
+  - first:
+      213: 2537413864282764719
+    second: iMovie_BlondeBallet_032
+  - first:
+      213: 6314102331024693309
+    second: iMovie_BlondeBallet_033
+  - first:
+      213: 8280353020271334894
+    second: iMovie_BlondeBallet_034
+  - first:
+      213: 3055915879114914171
+    second: iMovie_BlondeBallet_035
+  - first:
+      213: 849068572595025848
+    second: iMovie_BlondeBallet_036
+  - first:
+      213: 4931923975312439452
+    second: iMovie_BlondeBallet_037
+  - first:
+      213: 6416604904349734910
+    second: iMovie_BlondeBallet_038
+  - first:
+      213: 5506515476399346244
+    second: iMovie_BlondeBallet_039
+  - first:
+      213: 4510252738155260443
+    second: iMovie_BlondeBallet_040
+  - first:
+      213: 9085172132092117423
+    second: iMovie_BlondeBallet_041
+  - first:
+      213: 6577188693199411889
+    second: iMovie_BlondeBallet_042
+  - first:
+      213: 2305102520619580873
+    second: iMovie_BlondeBallet_043
+  - first:
+      213: 1110462985582743550
+    second: iMovie_BlondeBallet_044
+  - first:
+      213: 378588258088923679
+    second: iMovie_BlondeBallet_045
+  - first:
+      213: 6670791221983174951
+    second: iMovie_BlondeBallet_046
+  - first:
+      213: 957583239811196392
+    second: iMovie_BlondeBallet_047
+  - first:
+      213: 7650916213877609594
+    second: iMovie_BlondeBallet_048
+  - first:
+      213: 4275897540390584512
+    second: iMovie_BlondeBallet_049
+  - first:
+      213: 8330837069177309702
+    second: iMovie_BlondeBallet_050
+  - first:
+      213: 7592040865937590090
+    second: iMovie_BlondeBallet_051
+  - first:
+      213: 5160333014614801361
+    second: iMovie_BlondeBallet_052
+  - first:
+      213: 8115971595885134015
+    second: iMovie_BlondeBallet_053
+  - first:
+      213: 5723974011813660394
+    second: iMovie_BlondeBallet_054
+  - first:
+      213: 6035787220803222944
+    second: iMovie_BlondeBallet_055
+  - first:
+      213: 4193941992113695500
+    second: iMovie_BlondeBallet_056
+  - first:
+      213: 6429222084603377213
+    second: iMovie_BlondeBallet_057
+  - first:
+      213: 7448155107744252872
+    second: iMovie_BlondeBallet_058
+  - first:
+      213: 7412550806222442336
+    second: iMovie_BlondeBallet_059
+  - first:
+      213: 1204085443221389523
+    second: iMovie_BlondeBallet_060
+  - first:
+      213: 1469302653080918243
+    second: iMovie_BlondeBallet_061
+  - first:
+      213: 365615082203110768
+    second: iMovie_BlondeBallet_062
+  - first:
+      213: 6578429844707644478
+    second: iMovie_BlondeBallet_063
+  - first:
+      213: 5018777463815056315
+    second: iMovie_BlondeBallet_064
+  - first:
+      213: 950728744598712732
+    second: iMovie_BlondeBallet_065
+  - first:
+      213: 6964691468312370675
+    second: iMovie_BlondeBallet_066
+  - first:
+      213: 4968493295026316953
+    second: iMovie_BlondeBallet_067
+  - first:
+      213: 1457246062574096595
+    second: iMovie_BlondeBallet_068
+  - first:
+      213: 5333155503104395286
+    second: iMovie_BlondeBallet_069
+  - first:
+      213: 6071917137535016766
+    second: iMovie_BlondeBallet_070
+  - first:
+      213: 5483100325767222300
+    second: iMovie_BlondeBallet_071
+  - first:
+      213: 8488457043717670467
+    second: iMovie_BlondeBallet_072
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: iMovie_BlondeBallet_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1180
+        width: 210
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 186429b1a17b63050000000000000000
+      internalID: 5780008494536214145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iMovie_BlondeBallet_001
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 1180
+        width: 210
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 339992229767d6a60000000000000000
+      internalID: 7668916003118094643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iMovie_BlondeBallet_002
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 1180
+        width: 210
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b896647659afdfc60000000000000000
+      internalID: 7853708844793751947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iMovie_BlondeBallet_003
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 1180
+        width: 210
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06b9c95a5ad73df00000000000000000
+      internalID: 1140393281056447328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iMovie_BlondeBallet_004
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 1180
+        width: 210
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 563e81de9b637e940000000000000000
+      internalID: 5325285256563581797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iMovie_BlondeBallet_005
+      rect:
+        serializedVersion: 2
+        x: 1050
+        y: 1180
+        width: 210
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b297443f20c7e0d30000000000000000
+      internalID: 4399590238100683051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iMovie_BlondeBallet_006
+      rect:
+        serializedVersion: 2
+        x: 1260
+        y: 1180
+        width: 210
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 640649ab72354b410000000000000000
+      internalID: 1491908806665592902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iMovie_BlondeBallet_007
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1062
+        width: 210
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e7f52d1425b5fc20000000000000000
+      internalID: 3239694673675417568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iMovie_BlondeBallet_008
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 1062
+        width: 210
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72e3b80ce472e0240000000000000000
+      internalID: 4759785075368476199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iMovie_BlondeBallet_009
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 1062
+        width: 210
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15c36832c1b416c30000000000000000
+      internalID: 4350841299243777105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iMovie_BlondeBallet_010
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 1062
+        width: 210
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be51ee6d2570e5950000000000000000
+      internalID: 6439592569561028075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iMovie_BlondeBallet_011
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 1062
+        width: 210
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5dc700694619e3f20000000000000000
+      internalID: 3404318229538045141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iMovie_BlondeBallet_012
+      rect:
+        serializedVersion: 2
+        x: 1050
+        y: 1062
+        width: 210
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53da4d6a6b2140d60000000000000000
+      internalID: 7855424225733291317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iMovie_BlondeBallet_013
+      rect:
+        serializedVersion: 2
+        x: 1260
+        y: 1062
+        width: 210
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59dd22dadf046ef40000000000000000
+      internalID: 5757360631915404693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iMovie_BlondeBallet_014
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 944
+        width: 210
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2af93e9c4780d1b20000000000000000
+      internalID: 3106648615651876770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iMovie_BlondeBallet_015
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 944
+        width: 210
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54745201ce42c2920000000000000000
+      internalID: 2966786850832074565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iMovie_BlondeBallet_016
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 944
+        width: 210
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5221e743192418320000000000000000
+      internalID: 2558399254741520933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iMovie_BlondeBallet_017
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 944
+        width: 210
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07a46f587c60e6e30000000000000000
+      internalID: 4498540531805473392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iMovie_BlondeBallet_018
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 944
+        width: 210
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f32a801c7f18b930000000000000000
+      internalID: 4159108873590547440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iMovie_BlondeBallet_019
+      rect:
+        serializedVersion: 2
+        x: 1050
+        y: 944
+        width: 210
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e918c80449ba8c50000000000000000
+      internalID: 6668345900131686884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iMovie_BlondeBallet_020
+      rect:
+        serializedVersion: 2
+        x: 1260
+        y: 944
+        width: 210
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7d711af19a682370000000000000000
+      internalID: 8297999488628391290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iMovie_BlondeBallet_021
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 826
+        width: 210
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efbc18422e6233b60000000000000000
+      internalID: 7724560538587483134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iMovie_BlondeBallet_022
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 826
+        width: 210
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ade5893546f547310000000000000000
+      internalID: 1401850268522929882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iMovie_BlondeBallet_023
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 826
+        width: 210
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50bf77bcb31fb9070000000000000000
+      internalID: 8114344392757082885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iMovie_BlondeBallet_024
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 826
+        width: 210
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 405ac89553fc1bc00000000000000000
+      internalID: 914740027375527172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iMovie_BlondeBallet_025
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 826
+        width: 210
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e9a22096708d4470000000000000000
+      internalID: 8380495728319048160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iMovie_BlondeBallet_026
+      rect:
+        serializedVersion: 2
+        x: 1050
+        y: 826
+        width: 210
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecbefb07e971df020000000000000000
+      internalID: 2377082147585387470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iMovie_BlondeBallet_027
+      rect:
+        serializedVersion: 2
+        x: 1260
+        y: 826
+        width: 210
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80b0497677e102040000000000000000
+      internalID: 4620726715869825800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iMovie_BlondeBallet_028
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 708
+        width: 210
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf305874a8e6dd170000000000000000
+      internalID: 8204835636323353595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iMovie_BlondeBallet_029
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 708
+        width: 210
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7f67c539d381b300000000000000000
+      internalID: 266138821924974460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iMovie_BlondeBallet_030
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 708
+        width: 210
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 684b3bcc9f5c19840000000000000000
+      internalID: 5229178319025714310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iMovie_BlondeBallet_031
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 708
+        width: 210
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a0658998862cce20000000000000000
+      internalID: 3372112589126721701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iMovie_BlondeBallet_032
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 708
+        width: 210
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa5b9bc3774b63320000000000000000
+      internalID: 2537413864282764719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iMovie_BlondeBallet_033
+      rect:
+        serializedVersion: 2
+        x: 1050
+        y: 708
+        width: 210
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d385134dd9230a750000000000000000
+      internalID: 6314102331024693309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iMovie_BlondeBallet_034
+      rect:
+        serializedVersion: 2
+        x: 1260
+        y: 708
+        width: 210
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee51b146339b9e270000000000000000
+      internalID: 8280353020271334894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iMovie_BlondeBallet_035
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 590
+        width: 210
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b79be161d4bc86a20000000000000000
+      internalID: 3055915879114914171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iMovie_BlondeBallet_036
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 590
+        width: 210
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b779734e5f78cb00000000000000000
+      internalID: 849068572595025848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iMovie_BlondeBallet_037
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 590
+        width: 210
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c98fabf99b6b17440000000000000000
+      internalID: 4931923975312439452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iMovie_BlondeBallet_038
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 590
+        width: 210
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef79bc3f92c5c0950000000000000000
+      internalID: 6416604904349734910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iMovie_BlondeBallet_039
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 590
+        width: 210
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44259f8a6a21b6c40000000000000000
+      internalID: 5506515476399346244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iMovie_BlondeBallet_040
+      rect:
+        serializedVersion: 2
+        x: 1050
+        y: 590
+        width: 210
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1a2af018f2a79e30000000000000000
+      internalID: 4510252738155260443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iMovie_BlondeBallet_041
+      rect:
+        serializedVersion: 2
+        x: 1260
+        y: 590
+        width: 210
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa101a83be3051e70000000000000000
+      internalID: 9085172132092117423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iMovie_BlondeBallet_042
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 472
+        width: 210
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1baddded44ed64b50000000000000000
+      internalID: 6577188693199411889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iMovie_BlondeBallet_043
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 472
+        width: 210
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cd3360978e5dff10000000000000000
+      internalID: 2305102520619580873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iMovie_BlondeBallet_044
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 472
+        width: 210
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eff01efa338296f00000000000000000
+      internalID: 1110462985582743550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iMovie_BlondeBallet_045
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 472
+        width: 210
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f12368fc304014500000000000000000
+      internalID: 378588258088923679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iMovie_BlondeBallet_046
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 472
+        width: 210
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 721e915e549639c50000000000000000
+      internalID: 6670791221983174951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iMovie_BlondeBallet_047
+      rect:
+        serializedVersion: 2
+        x: 1050
+        y: 472
+        width: 210
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e560d312e40a4d00000000000000000
+      internalID: 957583239811196392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iMovie_BlondeBallet_048
+      rect:
+        serializedVersion: 2
+        x: 1260
+        y: 472
+        width: 210
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a74937e92c38d2a60000000000000000
+      internalID: 7650916213877609594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iMovie_BlondeBallet_049
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 354
+        width: 210
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c082f6882a075b30000000000000000
+      internalID: 4275897540390584512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iMovie_BlondeBallet_050
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 354
+        width: 210
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60a48fdfc241d9370000000000000000
+      internalID: 8330837069177309702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iMovie_BlondeBallet_051
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 354
+        width: 210
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a47857671f85c5960000000000000000
+      internalID: 7592040865937590090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iMovie_BlondeBallet_052
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 354
+        width: 210
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dbf5d2498f2d9740000000000000000
+      internalID: 5160333014614801361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iMovie_BlondeBallet_053
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 354
+        width: 210
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb0c4eb8a29b1a070000000000000000
+      internalID: 8115971595885134015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iMovie_BlondeBallet_054
+      rect:
+        serializedVersion: 2
+        x: 1050
+        y: 354
+        width: 210
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae688bd6904af6f40000000000000000
+      internalID: 5723974011813660394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iMovie_BlondeBallet_055
+      rect:
+        serializedVersion: 2
+        x: 1260
+        y: 354
+        width: 210
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ad71d39f7c63c350000000000000000
+      internalID: 6035787220803222944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iMovie_BlondeBallet_056
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 236
+        width: 210
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0be7887500e33a30000000000000000
+      internalID: 4193941992113695500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iMovie_BlondeBallet_057
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 236
+        width: 210
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3671e62c6f293950000000000000000
+      internalID: 6429222084603377213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iMovie_BlondeBallet_058
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 236
+        width: 210
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c38b15cb992d5760000000000000000
+      internalID: 7448155107744252872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iMovie_BlondeBallet_059
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 236
+        width: 210
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06f8c645fabaed660000000000000000
+      internalID: 7412550806222442336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iMovie_BlondeBallet_060
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 236
+        width: 210
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d00e62c455c5b010000000000000000
+      internalID: 1204085443221389523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iMovie_BlondeBallet_061
+      rect:
+        serializedVersion: 2
+        x: 1050
+        y: 236
+        width: 210
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e85d607af2046410000000000000000
+      internalID: 1469302653080918243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iMovie_BlondeBallet_062
+      rect:
+        serializedVersion: 2
+        x: 1260
+        y: 236
+        width: 210
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07ddd3beafce21500000000000000000
+      internalID: 365615082203110768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iMovie_BlondeBallet_063
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 118
+        width: 210
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3490a9f6174b4b50000000000000000
+      internalID: 6578429844707644478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iMovie_BlondeBallet_064
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 118
+        width: 210
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbbae61438746a540000000000000000
+      internalID: 5018777463815056315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iMovie_BlondeBallet_065
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 118
+        width: 210
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c913f8b81caa13d00000000000000000
+      internalID: 950728744598712732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iMovie_BlondeBallet_066
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 118
+        width: 210
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fdd3fa6dfd87a060000000000000000
+      internalID: 6964691468312370675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iMovie_BlondeBallet_067
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 118
+        width: 210
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99624fed352a3f440000000000000000
+      internalID: 4968493295026316953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iMovie_BlondeBallet_068
+      rect:
+        serializedVersion: 2
+        x: 1050
+        y: 118
+        width: 210
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d0d016b29d293410000000000000000
+      internalID: 1457246062574096595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iMovie_BlondeBallet_069
+      rect:
+        serializedVersion: 2
+        x: 1260
+        y: 118
+        width: 210
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 618057e7cac230a40000000000000000
+      internalID: 5333155503104395286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iMovie_BlondeBallet_070
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 210
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3f91685778c34450000000000000000
+      internalID: 6071917137535016766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iMovie_BlondeBallet_071
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 0
+        width: 210
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c141f2112b2e71c40000000000000000
+      internalID: 5483100325767222300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iMovie_BlondeBallet_072
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 0
+        width: 210
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34644fd15be0dc570000000000000000
+      internalID: 8488457043717670467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 551678165aca5c79a86302a44a01f9ef
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      iMovie_BlondeBallet_000: 5780008494536214145
+      iMovie_BlondeBallet_001: 7668916003118094643
+      iMovie_BlondeBallet_002: 7853708844793751947
+      iMovie_BlondeBallet_003: 1140393281056447328
+      iMovie_BlondeBallet_004: 5325285256563581797
+      iMovie_BlondeBallet_005: 4399590238100683051
+      iMovie_BlondeBallet_006: 1491908806665592902
+      iMovie_BlondeBallet_007: 3239694673675417568
+      iMovie_BlondeBallet_008: 4759785075368476199
+      iMovie_BlondeBallet_009: 4350841299243777105
+      iMovie_BlondeBallet_010: 6439592569561028075
+      iMovie_BlondeBallet_011: 3404318229538045141
+      iMovie_BlondeBallet_012: 7855424225733291317
+      iMovie_BlondeBallet_013: 5757360631915404693
+      iMovie_BlondeBallet_014: 3106648615651876770
+      iMovie_BlondeBallet_015: 2966786850832074565
+      iMovie_BlondeBallet_016: 2558399254741520933
+      iMovie_BlondeBallet_017: 4498540531805473392
+      iMovie_BlondeBallet_018: 4159108873590547440
+      iMovie_BlondeBallet_019: 6668345900131686884
+      iMovie_BlondeBallet_020: 8297999488628391290
+      iMovie_BlondeBallet_021: 7724560538587483134
+      iMovie_BlondeBallet_022: 1401850268522929882
+      iMovie_BlondeBallet_023: 8114344392757082885
+      iMovie_BlondeBallet_024: 914740027375527172
+      iMovie_BlondeBallet_025: 8380495728319048160
+      iMovie_BlondeBallet_026: 2377082147585387470
+      iMovie_BlondeBallet_027: 4620726715869825800
+      iMovie_BlondeBallet_028: 8204835636323353595
+      iMovie_BlondeBallet_029: 266138821924974460
+      iMovie_BlondeBallet_030: 5229178319025714310
+      iMovie_BlondeBallet_031: 3372112589126721701
+      iMovie_BlondeBallet_032: 2537413864282764719
+      iMovie_BlondeBallet_033: 6314102331024693309
+      iMovie_BlondeBallet_034: 8280353020271334894
+      iMovie_BlondeBallet_035: 3055915879114914171
+      iMovie_BlondeBallet_036: 849068572595025848
+      iMovie_BlondeBallet_037: 4931923975312439452
+      iMovie_BlondeBallet_038: 6416604904349734910
+      iMovie_BlondeBallet_039: 5506515476399346244
+      iMovie_BlondeBallet_040: 4510252738155260443
+      iMovie_BlondeBallet_041: 9085172132092117423
+      iMovie_BlondeBallet_042: 6577188693199411889
+      iMovie_BlondeBallet_043: 2305102520619580873
+      iMovie_BlondeBallet_044: 1110462985582743550
+      iMovie_BlondeBallet_045: 378588258088923679
+      iMovie_BlondeBallet_046: 6670791221983174951
+      iMovie_BlondeBallet_047: 957583239811196392
+      iMovie_BlondeBallet_048: 7650916213877609594
+      iMovie_BlondeBallet_049: 4275897540390584512
+      iMovie_BlondeBallet_050: 8330837069177309702
+      iMovie_BlondeBallet_051: 7592040865937590090
+      iMovie_BlondeBallet_052: 5160333014614801361
+      iMovie_BlondeBallet_053: 8115971595885134015
+      iMovie_BlondeBallet_054: 5723974011813660394
+      iMovie_BlondeBallet_055: 6035787220803222944
+      iMovie_BlondeBallet_056: 4193941992113695500
+      iMovie_BlondeBallet_057: 6429222084603377213
+      iMovie_BlondeBallet_058: 7448155107744252872
+      iMovie_BlondeBallet_059: 7412550806222442336
+      iMovie_BlondeBallet_060: 1204085443221389523
+      iMovie_BlondeBallet_061: 1469302653080918243
+      iMovie_BlondeBallet_062: 365615082203110768
+      iMovie_BlondeBallet_063: 6578429844707644478
+      iMovie_BlondeBallet_064: 5018777463815056315
+      iMovie_BlondeBallet_065: 950728744598712732
+      iMovie_BlondeBallet_066: 6964691468312370675
+      iMovie_BlondeBallet_067: 4968493295026316953
+      iMovie_BlondeBallet_068: 1457246062574096595
+      iMovie_BlondeBallet_069: 5333155503104395286
+      iMovie_BlondeBallet_070: 6071917137535016766
+      iMovie_BlondeBallet_071: 5483100325767222300
+      iMovie_BlondeBallet_072: 8488457043717670467
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -26,11 +26,11 @@ MonoBehaviour:
   attackRange: 4
   attackCoolTime: 12
   attackDmg: 0
-  charcterRank: 2
+  charcterRank: 3
   number: 2
   <WhatIsStrong>k__BackingField: []
   level: 1
   spawnStorage: 200
   attackStorage: 5
-  <Weight>k__BackingField: 6
+  <Weight>k__BackingField: 5
   spawnCoolTime: 20

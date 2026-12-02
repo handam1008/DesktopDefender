@@ -235,6 +235,7 @@ GameObject:
   - component: {fileID: 8432356058434437471}
   - component: {fileID: 6047774803488749579}
   - component: {fileID: 8297106797523917422}
+  - component: {fileID: 7910017058237246202}
   m_Layer: 6
   m_Name: Photoshop
   m_TagString: Character
@@ -363,3 +364,17 @@ MonoBehaviour:
   <Attack>k__BackingField: {fileID: 11400000, guid: 1719dc63547d13b49b49f9e42e9ec47a, type: 2}
   target: {fileID: 0}
   lastAttackTime: 0
+--- !u!114 &7910017058237246202
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8636948739007706110}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e480b4a6e8cc37d448ccef142d102c35, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RYU.Script.Feedback.HitGlitch
+  hitMaterial: {fileID: 2100000, guid: 8b5c794e39c61e44fa8f701fede8c80e, type: 2}
+  duration: 0.5
