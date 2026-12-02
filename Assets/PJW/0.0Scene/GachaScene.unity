@@ -16604,7 +16604,6 @@ MonoBehaviour:
   resultUi: {fileID: 1471341076}
   imageUI: {fileID: 807372201}
   textUI: {fileID: 223601450}
-  text: {fileID: 1438960653}
 --- !u!1 &1936226787
 GameObject:
   m_ObjectHideFlags: 0
@@ -17842,6 +17841,8 @@ MonoBehaviour:
   fristCharacter: {fileID: 11400000, guid: 5d045db5e87b3154ba01825547d07c88, type: 2}
   bridMaterail: {fileID: 2100000, guid: 6adb53d74b3943f43b5d6c31fe533aa0, type: 2}
   filematerial: {fileID: 2100000, guid: 0217e3c71f8cdbd47adfdf5ff64fb32f, type: 2}
+  levelUpText: {fileID: 1438960655}
+  newText: {fileID: 0}
 --- !u!4 &1987615060
 Transform:
   m_ObjectHideFlags: 0

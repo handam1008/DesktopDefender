@@ -124,7 +124,7 @@ public class GachaOwner : MonoBehaviour
         InitModule<GachaArchiveRevealModule>();//모듈에 시작점에 진입
 
         //파일 이름 초기화하기
-        GachaFileTextManger.instance.NameFileTitle();
+        GachaFileTextManger.Instance.NameFileTitle();
 
         //계산기 데이터 초기화 하기
         Gacha_probability_Manger.instance.Init();
