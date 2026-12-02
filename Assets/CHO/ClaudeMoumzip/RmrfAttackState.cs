@@ -11,6 +11,13 @@ public class RmrfAttackState : AttackState
     {
     }
 
+    public override void HandleAttacked()
+    {
+        base.HandleAttacked(); // Boom: 폭발 데미지
+        // 터진 순간 죽음 확정: 이 뒤에 넉백이 와도 살아서 다시 공격하지 않음
+        if (_abstractUnit is rmrfUnit rmrf) rmrf.LockDeath();
+    }
+
     public override void HandleAnimEnd()
     {
         // AttackState.HandleAnimEnd(Chase로 복귀)를 호출하지 않고 바로 사망 처리
