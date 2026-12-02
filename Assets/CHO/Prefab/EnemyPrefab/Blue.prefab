@@ -198,6 +198,7 @@ GameObject:
   - component: {fileID: 6213108969559876697}
   - component: {fileID: 6313377662463438664}
   - component: {fileID: 6164591287887031257}
+  - component: {fileID: 5576926426818699051}
   m_Layer: 7
   m_Name: Blue
   m_TagString: Untagged
@@ -336,6 +337,20 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HealthSystem
   <Health>k__BackingField: 0
+--- !u!114 &5576926426818699051
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1824461234960634528}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e480b4a6e8cc37d448ccef142d102c35, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RYU.Script.Feedback.HitGlitch
+  hitMaterial: {fileID: 2100000, guid: 8b5c794e39c61e44fa8f701fede8c80e, type: 2}
+  duration: 0.5
 --- !u!1 &4117897368925118925
 GameObject:
   m_ObjectHideFlags: 0

@@ -14,6 +14,7 @@ GameObject:
   - component: {fileID: 3979742162750756450}
   - component: {fileID: 8981396934730563000}
   - component: {fileID: 6461602614266474566}
+  - component: {fileID: 4227887084258732379}
   m_Layer: 6
   m_Name: Pinball
   m_TagString: Character
@@ -93,7 +94,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HealthSystem
   <Health>k__BackingField: 0
-  _maxHealth: 0
 --- !u!114 &8981396934730563000
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -106,6 +106,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4b105695aea9407d8419f253d2816b3f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MoveSystem
+  SpeedMultiplier: 1
 --- !u!58 &6461602614266474566
 CircleCollider2D:
   m_ObjectHideFlags: 0
@@ -142,6 +143,20 @@ CircleCollider2D:
   m_CompositeOrder: 0
   m_Offset: {x: 0.00012779236, y: 0}
   m_Radius: 0.24919176
+--- !u!114 &4227887084258732379
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2858165242075683444}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e480b4a6e8cc37d448ccef142d102c35, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RYU.Script.Feedback.HitGlitch
+  hitMaterial: {fileID: 2100000, guid: 8b5c794e39c61e44fa8f701fede8c80e, type: 2}
+  duration: 0.5
 --- !u!1 &7623355524147798409
 GameObject:
   m_ObjectHideFlags: 0
