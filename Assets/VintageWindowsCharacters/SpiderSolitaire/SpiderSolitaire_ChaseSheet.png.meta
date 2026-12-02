@@ -1,0 +1,546 @@
+fileFormatVersion: 2
+guid: 44cb391df3f65f2ab31a8ddfa41f8d9d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4344425415248782893
+    second: SpiderSolitaire_Chase_000
+  - first:
+      213: 5934299977027731162
+    second: SpiderSolitaire_Chase_001
+  - first:
+      213: 3270994656567682153
+    second: SpiderSolitaire_Chase_002
+  - first:
+      213: 7929524015893432831
+    second: SpiderSolitaire_Chase_003
+  - first:
+      213: 6361548953159885663
+    second: SpiderSolitaire_Chase_004
+  - first:
+      213: 9064913676492533876
+    second: SpiderSolitaire_Chase_005
+  - first:
+      213: 2943879262156505972
+    second: SpiderSolitaire_Chase_006
+  - first:
+      213: 1947948765143454175
+    second: SpiderSolitaire_Chase_007
+  - first:
+      213: 5479582263058192830
+    second: SpiderSolitaire_Chase_008
+  - first:
+      213: 4523125365738933875
+    second: SpiderSolitaire_Chase_009
+  - first:
+      213: 7721092972503652676
+    second: SpiderSolitaire_Chase_010
+  - first:
+      213: 5578982902746928817
+    second: SpiderSolitaire_Chase_011
+  - first:
+      213: 314021905083193886
+    second: SpiderSolitaire_Chase_012
+  - first:
+      213: 1438885192699074979
+    second: SpiderSolitaire_Chase_013
+  - first:
+      213: 1482705898143738335
+    second: SpiderSolitaire_Chase_014
+  - first:
+      213: 8505522938546519363
+    second: SpiderSolitaire_Chase_015
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: SpiderSolitaire_Chase_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 518
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d26251db5ef7a4c30000000000000000
+      internalID: 4344425415248782893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Chase_001
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 518
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adeb859436eda5250000000000000000
+      internalID: 5934299977027731162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Chase_002
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 444
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 964eae64f48e46d20000000000000000
+      internalID: 3270994656567682153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Chase_003
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 444
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff9c14d74145b0e60000000000000000
+      internalID: 7929524015893432831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Chase_004
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 370
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f536a566113c84850000000000000000
+      internalID: 6361548953159885663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Chase_005
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 370
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 470fae6f5fa0dcd70000000000000000
+      internalID: 9064913676492533876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Chase_006
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 296
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4734a727792cad820000000000000000
+      internalID: 2943879262156505972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Chase_007
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 296
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd1590bc411880b10000000000000000
+      internalID: 1947948765143454175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Chase_008
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 222
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb95d1349036b0c40000000000000000
+      internalID: 5479582263058192830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Chase_009
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 222
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37e8d6b3e8e55ce30000000000000000
+      internalID: 4523125365738933875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Chase_010
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 148
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44958df7625d62b60000000000000000
+      internalID: 7721092972503652676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Chase_011
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 148
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b6553e24678c6d40000000000000000
+      internalID: 5578982902746928817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Chase_012
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 74
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1adc284241ab5400000000000000000
+      internalID: 314021905083193886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Chase_013
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 74
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a9d56f8572f7f310000000000000000
+      internalID: 1438885192699074979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Chase_014
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd9eb3d9821a39410000000000000000
+      internalID: 1482705898143738335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Chase_015
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 0
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34d70056c00b90670000000000000000
+      internalID: 8505522938546519363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 06697c1d692a5efbbb5648b7c48ef8f8
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      SpiderSolitaire_Chase_000: 4344425415248782893
+      SpiderSolitaire_Chase_001: 5934299977027731162
+      SpiderSolitaire_Chase_002: 3270994656567682153
+      SpiderSolitaire_Chase_003: 7929524015893432831
+      SpiderSolitaire_Chase_004: 6361548953159885663
+      SpiderSolitaire_Chase_005: 9064913676492533876
+      SpiderSolitaire_Chase_006: 2943879262156505972
+      SpiderSolitaire_Chase_007: 1947948765143454175
+      SpiderSolitaire_Chase_008: 5479582263058192830
+      SpiderSolitaire_Chase_009: 4523125365738933875
+      SpiderSolitaire_Chase_010: 7721092972503652676
+      SpiderSolitaire_Chase_011: 5578982902746928817
+      SpiderSolitaire_Chase_012: 314021905083193886
+      SpiderSolitaire_Chase_013: 1438885192699074979
+      SpiderSolitaire_Chase_014: 1482705898143738335
+      SpiderSolitaire_Chase_015: 8505522938546519363
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
