@@ -14,7 +14,6 @@ public class GachaRealResultDisplayMoudule : MonoBehaviour,IGachaEnterModule,IGa
 
     [SerializeField] private TextMeshProUGUI textUI;
 
-    [SerializeField] private GameObject text;
 
     public async void Init()
     {
@@ -22,10 +21,7 @@ public class GachaRealResultDisplayMoudule : MonoBehaviour,IGachaEnterModule,IGa
 
         await Task.Delay(4*100*6);
 
-        if(Gacha_probability_Manger.instance.IsFrist)
-        {
-            text.SetActive(true);
-        }
+        
     }
 
     public void Enter()
@@ -44,6 +40,5 @@ public class GachaRealResultDisplayMoudule : MonoBehaviour,IGachaEnterModule,IGa
     public void Exit()
     {
         resultUi.SetActive(false);
-        text.SetActive(false);
     }
 }

@@ -15,6 +15,7 @@ namespace RYU.Script.UI
 
         private void Update()
         {
+            if (!tower) return;
             bool inBattle = tower.isActiveAndEnabled;
             bool low = inBattle && tower.VirusRatio >= warnRatio;
 
