@@ -27,6 +27,8 @@ public class TutorialView : MonoBehaviour
 
     [SerializeField] private Animator animator;
 
+    [SerializeField] private Febucci.UI.TypewriterByCharacter typewriter;
+
     private int parameters = Animator.StringToHash("Talking");
 
     public void SetContent(TutorialData data)
@@ -35,6 +37,11 @@ public class TutorialView : MonoBehaviour
         titleText.text = data.Title;
 
         descriptionText.text = data.Description;
+    }
+
+    public void SkipDescription()
+    {
+        typewriter.SkipTypewriter();
     }
 
     public void SetArrow(ArrowTarget target)
