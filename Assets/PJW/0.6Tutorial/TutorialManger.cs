@@ -10,7 +10,7 @@ public class TutorialManger : MonoBehaviour
 
     [SerializeField] private TutorialStepData gachaTutorial;//뽑기 튜토리얼 SO
 
-    [SerializeField] private TutorialStepData pinTutorial;//바탕화면 고정 튜토리얼 SO
+    [SerializeField] private TutorialStepData pinTutorial;
 
     private TutorialRunner runner;//튜토리얼 실행 객체
 
@@ -18,7 +18,7 @@ public class TutorialManger : MonoBehaviour
 
     private bool gachaCompleted;//뽑기 튜토리얼 완료 여부
 
-    private bool pinCompleted;//바탕화면 고정 튜토리얼 완료 여부
+    private bool pinCompleted;
 
     private void Awake()
     {
@@ -28,47 +28,41 @@ public class TutorialManger : MonoBehaviour
         //값을 바꾸지 못함
     }
 
-    public async Task PlayBasicTutorialAsync()
+    private async Task PlayBasicTutorialAsync()
     {
         if (basicCompleted)
             return;
-
-        while (runner.IsRunning) //다른 튜토리얼이 끝날 때까지 기다렸다가 이어서 실행
-            await Task.Yield();
 
         await runner.RunAsync(basicTutorial);
 
         basicCompleted = true;
     }
 
-    public async Task PlayGachaTutorialAsync()
+    private async Task PlayGachaTutorialAsync()
     {
         if (gachaCompleted)
             return;
-
-        while (runner.IsRunning) //다른 튜토리얼이 끝날 때까지 기다렸다가 이어서 실행
-            await Task.Yield();
 
         await runner.RunAsync(gachaTutorial);
 
         gachaCompleted = true;
     }
 
-    public async Task PlayPinTutorialAsync()
+    private async Task PlayPinTutorialAsync()
     {
         if (pinCompleted)
             return;
-
-        while (runner.IsRunning) //다른 튜토리얼이 끝날 때까지 기다렸다가 이어서 실행
-            await Task.Yield();
 
         await runner.RunAsync(pinTutorial);
 
         pinCompleted = true;
     }
 
+    //아래가 실행하는 메서드들
+
+
+    //[기본 튜토리얼 실행하는 메서드]
     public async void PlayBasicTutorial()
-    //기본 튜토리얼 실행하는 메서드
     {
         try
         {
@@ -80,12 +74,12 @@ public class TutorialManger : MonoBehaviour
         }
     }
 
-    public async void PlayPinTutorial()
-    //바탕화면 고정 튜토리얼 실행하는 메서드
+    //[뽑기 튜토리얼 실행하는 메서드]
+    public async void PlayGachaTutorial()
     {
         try
         {
-            await PlayPinTutorialAsync();
+            await PlayGachaTutorialAsync();
         }
         catch(Exception e)
         {
@@ -93,12 +87,11 @@ public class TutorialManger : MonoBehaviour
         }
     }
 
-    public async void PlayGachaTutorial()
-    //뽑기 튜토리얼 실행하는 메서드
+    public async void PlayPinTutorial()
     {
         try
         {
-            await PlayGachaTutorialAsync();
+            await PlayPinTutorialAsync();
         }
         catch(Exception e)
         {
