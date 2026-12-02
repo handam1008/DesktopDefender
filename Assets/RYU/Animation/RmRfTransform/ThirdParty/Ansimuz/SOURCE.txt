@@ -1,0 +1,6 @@
+Animated Explosions by Luis Zuno (@ansimuz)
+https://opengameart.org/content/animated-explosions
+Published March 18, 2015. Downloaded December 2, 2026.
+CC0: https://creativecommons.org/publicdomain/zero/1.0/
+Original file: explosions-pack.zip / spritesheets / explosion-3.png
+Image pixels and palette are unmodified. The existing rm -rf burst animation samples ten 128x80 frames in Unity.

@@ -3,8 +3,6 @@ using UnityEngine;
 
 namespace RYU.Script.UI
 {
-    //컴퓨터의 바이러스 사용량이 기준을 넘으면 XP 알림 영역에 '디스크 공간 부족' 풍선을 띄운다
-    //기준 아래로 내려갔다가 다시 넘으면 또 띄운다. 항상 켜져 있는 오브젝트(알림 영역)에 붙인다
     public class LowDiskBalloon : MonoBehaviour
     {
         [SerializeField] private TowerHealth tower;
@@ -31,7 +29,6 @@ namespace RYU.Script.UI
                 balloon.SetActive(false);
         }
 
-        //풍선의 닫기(X) 버튼 onClick
         public void Close()
         {
             balloon.SetActive(false);

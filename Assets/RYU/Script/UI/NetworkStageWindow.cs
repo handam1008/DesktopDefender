@@ -12,6 +12,7 @@ namespace RYU.Script.UI
         [SerializeField] private NetworkStageItem[] items;
         [SerializeField] private TextMeshProUGUI clearCountText;
         [SerializeField] private CharacterDataSoList characters;
+        [SerializeField] private TutorialFlow tutorial;
 
         [Header("Dialogs")]
         [SerializeField] private GameObject errorDialog;
@@ -78,7 +79,8 @@ namespace RYU.Script.UI
             if (_current != null)
             {
                 _current.SetCleared();
-                GiveReward(_current);
+                if (GiveReward(_current))
+                    tutorial.OnRewardGiven(_current.ClearReward);
                 int next = System.Array.IndexOf(items, _current) + 1;
                 if (next < items.Length)
                     items[next].Unlock();
@@ -90,22 +92,21 @@ namespace RYU.Script.UI
             window.Show();
         }
 
-        //스테이지 보상 캐릭터를 보유 목록과 덱에 넣는다 (이미 있으면 그대로)
-        private void GiveReward(NetworkStageItem item)
+        //스테이지 보상 캐릭터를 보유 목록에 넣는다 (덱 고정은 플레이어가 직접). 새로 줬으면 true
+        private bool GiveReward(NetworkStageItem item)
         {
             var reward = item.ClearReward;
-            if (reward == null || characters.currentCharacter.Contains(reward)) return;
+            if (reward == null || characters.currentCharacter.Contains(reward)) return false;
 
             characters.currentCharacter = characters.currentCharacter.Append(reward).ToArray();
-            if (!characters.InDeckDatas.Contains(reward))
-                characters.InDeckDatas = characters.InDeckDatas.Append(reward).ToArray();
-            foreach (var taskbar in FindObjectsByType<SetTaskbarUISlot>(FindObjectsSortMode.None)) taskbar.SetUI();
+            return true;
         }
 
         public void OnStageFailed()
         {
             _current = null;
             window.Show();
+            tutorial.OnStageFailed();
         }
 
         public void ShowError(string message)

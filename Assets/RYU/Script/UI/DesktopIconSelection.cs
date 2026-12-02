@@ -16,6 +16,10 @@ namespace RYU.Script.UI
 
         public UnityEvent onDoubleClick;
 
+        private bool _glowing;
+        private Color _baseColor;
+        private static readonly Color GlowColor = new(1f, 0.95f, 0.55f);
+
         private void Awake()
         {
             _image = GetComponent<Image>();
@@ -28,6 +32,26 @@ namespace RYU.Script.UI
         {
             _material.SetFloat(_selectionAmount, 0f);
             _text.color =  Color.white;
+        }
+
+        //튜토리얼 안내용: 켜져 있는 동안 아이콘이 노랗게 깜빡인다
+        public void SetGlow(bool on)
+        {
+            if (_glowing == on) return;
+            _glowing = on;
+            if (on) _baseColor = _material.GetColor(_color);
+            else
+            {
+                _material.SetColor(_color, _baseColor);
+                _material.SetFloat(_selectionAmount, 0f);
+            }
+        }
+
+        private void Update()
+        {
+            if (!_glowing) return;
+            _material.SetColor(_color, GlowColor);
+            _material.SetFloat(_selectionAmount, Mathf.PingPong(Time.unscaledTime * 1.2f, 0.6f));
         }
 
         private void OnDestroy()
