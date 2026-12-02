@@ -142,6 +142,7 @@ GameObject:
   - component: {fileID: 6012359847116612823}
   - component: {fileID: 9036693623535841543}
   - component: {fileID: 922544061718595133}
+  - component: {fileID: 1365198129333552137}
   m_Layer: 7
   m_Name: Raw
   m_TagString: Untagged
@@ -181,6 +182,26 @@ MonoBehaviour:
   <Attack>k__BackingField: {fileID: 11400000, guid: e4afc67c08a72d04ca69cc072c44a9a2, type: 2}
   target: {fileID: 0}
   lastAttackTime: 0
+  buffs:
+  - name: "Red \uACF5\uACA9\uB825"
+    color: {r: 1, g: 0, b: 0, a: 1}
+    damageRate: 1.5
+    attackSpeedRate: 1
+    hpRate: 1
+  - name: "Green \uCCB4\uB825"
+    color: {r: 0, g: 1, b: 0, a: 1}
+    damageRate: 1
+    attackSpeedRate: 1
+    hpRate: 1.5
+  - name: "Blue \uACF5\uACA9\uC18D\uB3C4"
+    color: {r: 0, g: 0, b: 1, a: 1}
+    damageRate: 1
+    attackSpeedRate: 1.5
+    hpRate: 1
+  rouletteRounds: 3
+  rouletteInterval: 0.05
+  rouletteSlowdown: 1.15
+  tint: 0.6
 --- !u!114 &3957480800901370139
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -280,3 +301,17 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HealthSystem
   <Health>k__BackingField: 0
+--- !u!114 &1365198129333552137
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7851764989880950630}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e480b4a6e8cc37d448ccef142d102c35, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RYU.Script.Feedback.HitGlitch
+  hitMaterial: {fileID: 2100000, guid: 8b5c794e39c61e44fa8f701fede8c80e, type: 2}
+  duration: 0.5

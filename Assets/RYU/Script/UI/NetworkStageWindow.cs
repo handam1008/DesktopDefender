@@ -1,4 +1,6 @@
 ﻿using System.Collections;
+using System.Linq;
+using RYU.Script.Charcter;
 using TMPro;
 using UnityEngine;
 
@@ -9,6 +11,8 @@ namespace RYU.Script.UI
         [SerializeField] private TaskbarWindow window;
         [SerializeField] private NetworkStageItem[] items;
         [SerializeField] private TextMeshProUGUI clearCountText;
+        [SerializeField] private CharacterDataSoList characters;
+        [SerializeField] private TutorialFlow tutorial;
 
         [Header("Dialogs")]
         [SerializeField] private GameObject errorDialog;
@@ -28,6 +32,7 @@ namespace RYU.Script.UI
             for (int i = 0; i < cleared && i < items.Length; i++)
             {
                 items[i].SetCleared();
+                GiveReward(items[i]);
                 if (i + 1 < items.Length) items[i + 1].Unlock();
             }
         }
@@ -74,6 +79,8 @@ namespace RYU.Script.UI
             if (_current != null)
             {
                 _current.SetCleared();
+                if (GiveReward(_current))
+                    tutorial.OnRewardGiven(_current.ClearReward);
                 int next = System.Array.IndexOf(items, _current) + 1;
                 if (next < items.Length)
                     items[next].Unlock();
@@ -85,10 +92,21 @@ namespace RYU.Script.UI
             window.Show();
         }
 
+        //스테이지 보상 캐릭터를 보유 목록에 넣는다 (덱 고정은 플레이어가 직접). 새로 줬으면 true
+        private bool GiveReward(NetworkStageItem item)
+        {
+            var reward = item.ClearReward;
+            if (reward == null || characters.currentCharacter.Contains(reward)) return false;
+
+            characters.currentCharacter = characters.currentCharacter.Append(reward).ToArray();
+            return true;
+        }
+
         public void OnStageFailed()
         {
             _current = null;
             window.Show();
+            tutorial.OnStageFailed();
         }
 
         public void ShowError(string message)

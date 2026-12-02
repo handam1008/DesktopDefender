@@ -14,6 +14,7 @@ GameObject:
   - component: {fileID: 5994412893687501794}
   - component: {fileID: 6337089826486986089}
   - component: {fileID: 7055359186639956176}
+  - component: {fileID: 5515507585660433739}
   m_Layer: 7
   m_Name: Ferris
   m_TagString: Untagged
@@ -152,6 +153,20 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HealthSystem
   <Health>k__BackingField: 0
+--- !u!114 &5515507585660433739
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7473200588191562161}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e480b4a6e8cc37d448ccef142d102c35, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RYU.Script.Feedback.HitGlitch
+  hitMaterial: {fileID: 2100000, guid: 8b5c794e39c61e44fa8f701fede8c80e, type: 2}
+  duration: 0.5
 --- !u!1 &8913331905746318038
 GameObject:
   m_ObjectHideFlags: 0

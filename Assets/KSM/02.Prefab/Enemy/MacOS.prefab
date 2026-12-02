@@ -143,6 +143,7 @@ GameObject:
   - component: {fileID: 5695448373054272143}
   - component: {fileID: 2296123503213925902}
   - component: {fileID: 3785844500768781335}
+  - component: {fileID: 4868304547185689246}
   m_Layer: 7
   m_Name: MacOS
   m_TagString: Untagged
@@ -281,6 +282,20 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HealthSystem
   <Health>k__BackingField: 0
+--- !u!114 &4868304547185689246
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6043266772044319355}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e480b4a6e8cc37d448ccef142d102c35, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RYU.Script.Feedback.HitGlitch
+  hitMaterial: {fileID: 2100000, guid: 8b5c794e39c61e44fa8f701fede8c80e, type: 2}
+  duration: 0.5
 --- !u!1001 &4537034571661740610
 PrefabInstance:
   m_ObjectHideFlags: 0

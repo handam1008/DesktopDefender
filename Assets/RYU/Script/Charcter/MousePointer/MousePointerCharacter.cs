@@ -1,5 +1,6 @@
 using System.Collections.Generic;
 using KSM._00.Scripts;
+using RYU.Script.Feedback;
 using UnityEngine;
 
 namespace RYU.Script.Charcter.MousePointer
@@ -30,6 +31,8 @@ namespace RYU.Script.Charcter.MousePointer
                     || enemy is Tower.Tower)
                     continue;
 
+                //글리치 중에 잡으면 글리치 머테리얼을 원래 것으로 기억하지 않도록 먼저 끈다
+                if (enemy.TryGetComponent(out HitGlitch glitch)) glitch.CancelMaterial();
                 _selected.Add((enemy, body, enemy.RenderCompo.sharedMaterial));
                 body.linearVelocity = Vector2.zero;
                 body.simulated = false;

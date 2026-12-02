@@ -56,6 +56,12 @@ namespace DynamicPanels
 		{
 			PanelCursorHandler.OnPointerExit( this );
 		}
+
+		// 마우스를 올린 채로 창이 꺼지면 Exit 이벤트가 오지 않아 크기 조절 커서가 남는다
+		private void OnDisable()
+		{
+			PanelCursorHandler.OnPointerExit( this );
+		}
 #endif
 
 		public void OnBeginDrag( PointerEventData eventData )
