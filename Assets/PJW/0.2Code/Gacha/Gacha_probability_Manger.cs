@@ -9,7 +9,9 @@ public class Gacha_probability_Manger : MonoBehaviour
 
     [SerializeField] private CharacterDataSO fristCharacter;
 
-    [SerializeField] private Material material;
+    [SerializeField] private Material bridMaterail;
+
+    [SerializeField] private Material filematerial;
 
     private Dictionary<int, float> weighsDic = new();
 
@@ -63,21 +65,33 @@ public class Gacha_probability_Manger : MonoBehaviour
                 CharcterRank charcterRank = CharacterDataSO.charcterRank;
                 if (charcterRank == CharcterRank.NORMAL)
                 {
-                    material.SetFloat("_HologramFade", 0f);
-                    material.SetFloat("_OuterOutlineFade", 0f);
-                    material.SetFloat("_GlitchFade", 0f);
+                    bridMaterail.SetFloat("_HologramFade", 0f);
+                    bridMaterail.SetFloat("_OuterOutlineFade", 0f);
+                    bridMaterail.SetFloat("_GlitchFade", 0f);
+                    
+                    filematerial.SetFloat("_HologramFade", 0f);
+                    filematerial.SetFloat("_OuterOutlineFade", 0f);
+                    filematerial.SetFloat("_GlitchFade", 0f);
                 }
                 else if (charcterRank == CharcterRank.RARE)
                 {
-                    material.SetFloat("_HologramFade", 0f);
-                    material.SetFloat("_OuterOutlineFade", 0f);
-                    material.SetFloat("_GlitchFade", 1f);
+                    bridMaterail.SetFloat("_HologramFade", 0f);
+                    bridMaterail.SetFloat("_OuterOutlineFade", 0f);
+                    bridMaterail.SetFloat("_GlitchFade", 1f);
+
+                    filematerial.SetFloat("_HologramFade", 0f);
+                    filematerial.SetFloat("_OuterOutlineFade", 0f);
+                    filematerial.SetFloat("_GlitchFade", 1f);
                 }
                 else if (charcterRank == CharcterRank.HIDDEN)
                 {
-                    material.SetFloat("_HologramFade", 0.86f);
-                    material.SetFloat("_OuterOutlineFade", 0.98f);
-                    material.SetFloat("_GlitchFade", 0f);
+                    bridMaterail.SetFloat("_HologramFade", 0.86f);
+                    bridMaterail.SetFloat("_OuterOutlineFade", 0.98f);
+                    bridMaterail.SetFloat("_GlitchFade", 0f);
+
+                    filematerial.SetFloat("_HologramFade", 0.86f);
+                    filematerial.SetFloat("_OuterOutlineFade", 0.98f);
+                    filematerial.SetFloat("_GlitchFade", 0f);
                 }
                 
                 if (CharacterData.currentCharacter.Contains(CharacterData.charcterDatas[pair.Key]))

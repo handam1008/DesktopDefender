@@ -13064,7 +13064,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &1438960654
 RectTransform:
   m_ObjectHideFlags: 0
@@ -17702,7 +17702,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Gacha_probability_Manger
   CharacterData: {fileID: 11400000, guid: c1fe10547a837ae4ea7d2847df7117a1, type: 2}
   fristCharacter: {fileID: 11400000, guid: 5d045db5e87b3154ba01825547d07c88, type: 2}
-  material: {fileID: 2100000, guid: 6adb53d74b3943f43b5d6c31fe533aa0, type: 2}
+  bridMaterail: {fileID: 2100000, guid: 6adb53d74b3943f43b5d6c31fe533aa0, type: 2}
+  filematerial: {fileID: 2100000, guid: 0217e3c71f8cdbd47adfdf5ff64fb32f, type: 2}
 --- !u!4 &1987615060
 Transform:
   m_ObjectHideFlags: 0
