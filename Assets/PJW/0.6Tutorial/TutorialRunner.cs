@@ -1,4 +1,5 @@
 using JetBrains.Annotations;
+using System.Threading;
 using System.Threading.Tasks;
 using Unity.VisualScripting;
 using UnityEngine;
@@ -14,6 +15,8 @@ public class TutorialRunner
     public bool IsRunning => isRunning;
     //읽기 전용 프로퍼티
 
+    private CancellationTokenSource delayCts;
+
     public TutorialRunner(TutorialView view)
     //생성자를 통해서 view 전달받기
     {
@@ -24,6 +27,8 @@ public class TutorialRunner
     private async Task ExecuteStepAsync(TutorialData data)
     //외부에서 개별 접근하지 못하게 하나의 메서드로만 접근할수있도록 private사용
     {
+        delayCts = new CancellationTokenSource();
+
         //try~finally문으로 예외처리를 해서 오류가 생기면 UI를 종료하도록 했다.
         try
         {
@@ -33,7 +38,7 @@ public class TutorialRunner
             //종료 조건 확인하기
             {
                 case CompletionType.Time:
-                    await Task.Delay((int)(data.Seconds * 1000));
+                    await Task.Delay((int)(data.Seconds * 1000), delayCts.Token);
                     break;
                 //시간으로 종료하는 경우 정한 시간만큼 기다렸다가 다음 코드 실행하기
 
@@ -70,5 +75,10 @@ public class TutorialRunner
             isRunning = false;
             //위코드가 실행이 끝나고 isRunning이 false로 바뀌며 실행이 가능해진다.
         }
+    }
+
+    public void Skip()
+    {
+        delayCts.Cancel();
     }
 }
