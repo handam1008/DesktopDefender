@@ -27,5 +27,4 @@ MonoBehaviour:
   - {fileID: 11400000, guid: ee4d4012daef1d9499d0892c66f0cd76, type: 2}
   InDeckDatas:
   - {fileID: 11400000, guid: 05eff76fb4c0ee0449607b37bfef54ca, type: 2}
-  - {fileID: 11400000, guid: ee4d4012daef1d9499d0892c66f0cd76, type: 2}
   tower: {fileID: 11400000, guid: 34693f3a31e368445b2b727b9bfb71a1, type: 2}

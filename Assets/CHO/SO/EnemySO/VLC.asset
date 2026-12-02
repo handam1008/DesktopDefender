@@ -13,9 +13,9 @@ MonoBehaviour:
   m_Name: VLC
   m_EditorClassIdentifier: Assembly-CSharp::KSM._00.Scripts.EnemySO
   Name: VLC
-  sprite: {fileID: 21300000, guid: ae9080085f1748fea4eb5e44ddcf756d, type: 3}
+  sprite: {fileID: 21300000, guid: 9b29ed1dd140b064fbce96452b848cb2, type: 3}
   prefab: {fileID: 3110351508699413228, guid: 8ac6ff0e141598b46b1bccfb6f65dc6b, type: 3}
-  animatorController: {fileID: 0}
+  animatorController: {fileID: 9100000, guid: e326392b15ba2a64888b962089e79b83, type: 2}
   moveSpeed: 2
   maxHp: 600
   whatIsDetect:

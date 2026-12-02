@@ -17,7 +17,7 @@ MonoBehaviour:
     description: "\uBC14\uC774\uB7EC\uC2A4\uAC00 \uB108\uBB34 \uAC15\uD574\uC694...\n\uBAA8\uC740
       \uACE8\uB4DC\uB85C \uC0C8 \uD504\uB85C\uADF8\uB7A8\uC744 \uBF51\uC544 \uBCF4\uC138\uC694!"
     arrowTarget: 0
-    completionType: 1
+    completionType: 0
     seconds: 3
     clickTarget: 0
   - title: "\uD504\uB85C\uADF8\uB7A8 \uBF51\uAE30"
@@ -26,6 +26,6 @@ MonoBehaviour:
       \uD504\uB85C\uADF8\uB7A8\uC740 [\uCE90\uB9AD\uD130] \uD3F4\uB354\uC5D0\uC11C
       \uACE0\uC815\uD574\uC694."
     arrowTarget: 0
-    completionType: 1
+    completionType: 0
     seconds: 3
     clickTarget: 1
