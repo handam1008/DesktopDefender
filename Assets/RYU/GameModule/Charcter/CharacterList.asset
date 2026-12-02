@@ -25,6 +25,14 @@ MonoBehaviour:
   currentCharacter:
   - {fileID: 11400000, guid: 05eff76fb4c0ee0449607b37bfef54ca, type: 2}
   - {fileID: 11400000, guid: ee4d4012daef1d9499d0892c66f0cd76, type: 2}
+  - {fileID: 11400000, guid: 5d045db5e87b3154ba01825547d07c88, type: 2}
+  - {fileID: 11400000, guid: 3f0258252c104024ea332980a4eab2d0, type: 2}
+  - {fileID: 11400000, guid: 574fda8e87a6db441b68cb631c89ecc0, type: 2}
+  - {fileID: 11400000, guid: 4880228560edeeb479d5f687b0a452b8, type: 2}
   InDeckDatas:
   - {fileID: 11400000, guid: 05eff76fb4c0ee0449607b37bfef54ca, type: 2}
+  - {fileID: 11400000, guid: ee4d4012daef1d9499d0892c66f0cd76, type: 2}
+  - {fileID: 11400000, guid: 5d045db5e87b3154ba01825547d07c88, type: 2}
+  - {fileID: 11400000, guid: 3f0258252c104024ea332980a4eab2d0, type: 2}
+  - {fileID: 11400000, guid: 574fda8e87a6db441b68cb631c89ecc0, type: 2}
   tower: {fileID: 11400000, guid: 34693f3a31e368445b2b727b9bfb71a1, type: 2}

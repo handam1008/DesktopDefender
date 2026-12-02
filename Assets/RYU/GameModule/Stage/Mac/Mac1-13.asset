@@ -1,0 +1,53 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8af9a1dd857946ae890140ccada46dff, type: 3}
+  m_Name: Mac1-13
+  m_EditorClassIdentifier: Assembly-CSharp::RYU.Script.Stage.StageSO
+  stageDates:
+  - enemy: {fileID: 11400000, guid: 4083a834f69fb8445977392e9ff5a3c6, type: 2}
+    nextWaitTime: 8
+    count: 2
+    countInterval: 0.4
+    percent: 100
+    once: 0
+    isSpawn: 0
+  - enemy: {fileID: 11400000, guid: 0e4a540d44d9f4749b47b70547891b0f, type: 2}
+    nextWaitTime: 12
+    count: 1
+    countInterval: 1
+    percent: 100
+    once: 1
+    isSpawn: 0
+  - enemy: {fileID: 11400000, guid: c2d1cb39d4fe2a049b15f93926857240, type: 2}
+    nextWaitTime: 0
+    count: 1
+    countInterval: 1
+    percent: 100
+    once: 0
+    isSpawn: 0
+  - enemy: {fileID: 11400000, guid: 4083a834f69fb8445977392e9ff5a3c6, type: 2}
+    nextWaitTime: 12
+    count: 2
+    countInterval: 0.4
+    percent: 100
+    once: 0
+    isSpawn: 0
+  - enemy: {fileID: 11400000, guid: 0e4a540d44d9f4749b47b70547891b0f, type: 2}
+    nextWaitTime: 0
+    count: 1
+    countInterval: 1
+    percent: 50
+    once: 0
+    isSpawn: 0
+  getGold: 3600
+  towerHp: 2000
+  maxStorage: 1530

@@ -29,7 +29,7 @@ MonoBehaviour:
     isSpawn: 0
   - enemy: {fileID: 11400000, guid: 4083a834f69fb8445977392e9ff5a3c6, type: 2}
     nextWaitTime: 10
-    count: 2
+    count: 1
     countInterval: 0.4
     percent: 100
     once: 0
