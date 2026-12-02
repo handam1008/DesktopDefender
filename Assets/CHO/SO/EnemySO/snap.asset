@@ -13,9 +13,9 @@ MonoBehaviour:
   m_Name: snap
   m_EditorClassIdentifier: Assembly-CSharp::KSM._00.Scripts.EnemySO
   Name: snap
-  sprite: {fileID: 21300000, guid: f9052d0275cb4ec3bea9a5a725b378a6, type: 3}
+  sprite: {fileID: 21300000, guid: 8ab28b65c9dad244da6c3fdee60ecce8, type: 3}
   prefab: {fileID: 6705979280772065251, guid: 70de5ce5dd562f74083ff05cf052e4a2, type: 3}
-  animatorController: {fileID: 0}
+  animatorController: {fileID: 9100000, guid: 29f0fa70d3ad56341b0c1eb725dbb651, type: 2}
   moveSpeed: 5
   maxHp: 100
   whatIsDetect:

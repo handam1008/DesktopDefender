@@ -1,6 +1,7 @@
 using RYU.Script.Charcter;
 using System.Collections.Generic;
 using System.Linq;
+using TMPro;
 using UnityEngine;
 
 public class Gacha_probability_Manger : MonoBehaviour
@@ -13,6 +14,9 @@ public class Gacha_probability_Manger : MonoBehaviour
 
     [SerializeField] private Material filematerial;
 
+    [SerializeField] private TextMeshProUGUI levelUpText;
+    [SerializeField] private TextMeshProUGUI newText;
+
     private Dictionary<int, float> weighsDic = new();
 
     private float sumWeigh;
@@ -21,7 +25,6 @@ public class Gacha_probability_Manger : MonoBehaviour
 
     public CharacterDataSO CharacterDataSO { get; private set; }
 
-    public bool IsFrist { get; private set; }
 
     private void Awake()
     {
@@ -31,8 +34,9 @@ public class Gacha_probability_Manger : MonoBehaviour
     public void Init()
     {
         weighsDic.Clear();
+        levelUpText.gameObject.SetActive(false);
+        newText.gameObject.SetActive(false);
         sumWeigh = 0;
-        IsFrist = false;
 
         for (int i = 0; i < CharacterData.charcterDatas.Length;i++)
         {
@@ -95,10 +99,14 @@ public class Gacha_probability_Manger : MonoBehaviour
                 }
                 
                 if (CharacterData.currentCharacter.Contains(CharacterData.charcterDatas[pair.Key]))
-                {
-                    IsFrist = true;
+                {   
                     PowerUpManger.instance.ChageNumberCharacter(pair.Key);
                     PowerUpManger.instance.LevelPowerUp();
+                    levelUpText.gameObject.SetActive(true);
+                }
+                else
+                {
+                    newText.gameObject.SetActive(true);
                 }
                 CharacterData.currentCharacter = CharacterData.currentCharacter.Append(CharacterDataSO).Distinct().ToArray();
                 return CharacterData.charcterDatas[pair.Key];
