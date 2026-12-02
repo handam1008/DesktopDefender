@@ -20,5 +20,11 @@ namespace KSM._00.Scripts.EnemyAttackSO
             }
             
         }
+        public Vector2 GetAttackCenter(AbstractUnit unit)
+        {
+            return (Vector2)unit.transform.position + Vector2.right * (unit.Dir * attackRange.x * 0.5f);
+        }
+        
+        
     }
 }

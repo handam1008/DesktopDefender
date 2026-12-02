@@ -1,6 +1,8 @@
 using KSM._00.Scripts;
 using UnityEngine;
 using System.Collections;
+using KSM._00.Scripts.EnemyAttackSO;
+
 public enum UnitType
 {
     Enemy,
@@ -157,5 +159,12 @@ public abstract class AbstractUnit : MonoBehaviour
         if(UnitSo == null) return;
         Gizmos.color = Color.red;
         Gizmos.DrawWireSphere(transform.position, UnitSo.attackRange);
+
+        if (Attack is MacWriteAttack so)
+        {
+            Gizmos.color = Color.blue;
+            Gizmos.DrawCube(so.GetAttackCenter(this),so.attackRange);
+        }
+        
     }
 }
