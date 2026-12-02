@@ -1,0 +1,2938 @@
+fileFormatVersion: 2
+guid: b872bd47629c592bac709af34da5c290
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7451975018354050946
+    second: SpiderSolitaire_Attack_000
+  - first:
+      213: 4309061221099184097
+    second: SpiderSolitaire_Attack_001
+  - first:
+      213: 1611073933146312424
+    second: SpiderSolitaire_Attack_002
+  - first:
+      213: 1418045267014563573
+    second: SpiderSolitaire_Attack_003
+  - first:
+      213: 711429535683533418
+    second: SpiderSolitaire_Attack_004
+  - first:
+      213: 338082338158335526
+    second: SpiderSolitaire_Attack_005
+  - first:
+      213: 8752532770542051492
+    second: SpiderSolitaire_Attack_006
+  - first:
+      213: 4542165130090197496
+    second: SpiderSolitaire_Attack_007
+  - first:
+      213: 2932759266408802131
+    second: SpiderSolitaire_Attack_008
+  - first:
+      213: 5596400647778460873
+    second: SpiderSolitaire_Attack_009
+  - first:
+      213: 6289098172423469543
+    second: SpiderSolitaire_Attack_010
+  - first:
+      213: 2541798884385844281
+    second: SpiderSolitaire_Attack_011
+  - first:
+      213: 2231246278084458113
+    second: SpiderSolitaire_Attack_012
+  - first:
+      213: 3640745667697751612
+    second: SpiderSolitaire_Attack_013
+  - first:
+      213: 5759856352634065731
+    second: SpiderSolitaire_Attack_014
+  - first:
+      213: 8536630874844118498
+    second: SpiderSolitaire_Attack_015
+  - first:
+      213: 6230953443593037911
+    second: SpiderSolitaire_Attack_016
+  - first:
+      213: 5770210529154828740
+    second: SpiderSolitaire_Attack_017
+  - first:
+      213: 147310804933860780
+    second: SpiderSolitaire_Attack_018
+  - first:
+      213: 8973440995433892198
+    second: SpiderSolitaire_Attack_019
+  - first:
+      213: 1084479080512480406
+    second: SpiderSolitaire_Attack_020
+  - first:
+      213: 6288277576899711086
+    second: SpiderSolitaire_Attack_021
+  - first:
+      213: 2158134158501940777
+    second: SpiderSolitaire_Attack_022
+  - first:
+      213: 5408206689839020337
+    second: SpiderSolitaire_Attack_023
+  - first:
+      213: 8996963077136483370
+    second: SpiderSolitaire_Attack_024
+  - first:
+      213: 3754476890960429564
+    second: SpiderSolitaire_Attack_025
+  - first:
+      213: 7409386433148618469
+    second: SpiderSolitaire_Attack_026
+  - first:
+      213: 2641168895749480533
+    second: SpiderSolitaire_Attack_027
+  - first:
+      213: 2799491747092166937
+    second: SpiderSolitaire_Attack_028
+  - first:
+      213: 5628136880396655237
+    second: SpiderSolitaire_Attack_029
+  - first:
+      213: 8864623916307046667
+    second: SpiderSolitaire_Attack_030
+  - first:
+      213: 8874607829353613489
+    second: SpiderSolitaire_Attack_031
+  - first:
+      213: 7199387455318990989
+    second: SpiderSolitaire_Attack_032
+  - first:
+      213: 3426548771711382564
+    second: SpiderSolitaire_Attack_033
+  - first:
+      213: 4643661029219663314
+    second: SpiderSolitaire_Attack_034
+  - first:
+      213: 3643562698613688036
+    second: SpiderSolitaire_Attack_035
+  - first:
+      213: 340551922001371699
+    second: SpiderSolitaire_Attack_036
+  - first:
+      213: 5384953621933782657
+    second: SpiderSolitaire_Attack_037
+  - first:
+      213: 9001035329303946059
+    second: SpiderSolitaire_Attack_038
+  - first:
+      213: 7238638908861507884
+    second: SpiderSolitaire_Attack_039
+  - first:
+      213: 8859161421279597879
+    second: SpiderSolitaire_Attack_040
+  - first:
+      213: 8901876252407315996
+    second: SpiderSolitaire_Attack_041
+  - first:
+      213: 5119681523027683859
+    second: SpiderSolitaire_Attack_042
+  - first:
+      213: 3741761188696634513
+    second: SpiderSolitaire_Attack_043
+  - first:
+      213: 7402650966419598787
+    second: SpiderSolitaire_Attack_044
+  - first:
+      213: 4355009521264378686
+    second: SpiderSolitaire_Attack_045
+  - first:
+      213: 5973884354503365536
+    second: SpiderSolitaire_Attack_046
+  - first:
+      213: 7886775553738059967
+    second: SpiderSolitaire_Attack_047
+  - first:
+      213: 2045933128939202630
+    second: SpiderSolitaire_Attack_048
+  - first:
+      213: 8012173552620887894
+    second: SpiderSolitaire_Attack_049
+  - first:
+      213: 2033422219753496952
+    second: SpiderSolitaire_Attack_050
+  - first:
+      213: 7166992834972518815
+    second: SpiderSolitaire_Attack_051
+  - first:
+      213: 6860264305232196236
+    second: SpiderSolitaire_Attack_052
+  - first:
+      213: 4216265038414135276
+    second: SpiderSolitaire_Attack_053
+  - first:
+      213: 4369860625323252875
+    second: SpiderSolitaire_Attack_054
+  - first:
+      213: 3888029143391931598
+    second: SpiderSolitaire_Attack_055
+  - first:
+      213: 5249961941493887570
+    second: SpiderSolitaire_Attack_056
+  - first:
+      213: 7108924230631328614
+    second: SpiderSolitaire_Attack_057
+  - first:
+      213: 2918624073910627477
+    second: SpiderSolitaire_Attack_058
+  - first:
+      213: 365648535044162033
+    second: SpiderSolitaire_Attack_059
+  - first:
+      213: 4261153126918569376
+    second: SpiderSolitaire_Attack_060
+  - first:
+      213: 1266982523528310790
+    second: SpiderSolitaire_Attack_061
+  - first:
+      213: 8105172485729723132
+    second: SpiderSolitaire_Attack_062
+  - first:
+      213: 8928901134567503692
+    second: SpiderSolitaire_Attack_063
+  - first:
+      213: 6134368836249113347
+    second: SpiderSolitaire_Attack_064
+  - first:
+      213: 266362321564199014
+    second: SpiderSolitaire_Attack_065
+  - first:
+      213: 3845565423885311504
+    second: SpiderSolitaire_Attack_066
+  - first:
+      213: 5440674647113972563
+    second: SpiderSolitaire_Attack_067
+  - first:
+      213: 6416654205629196876
+    second: SpiderSolitaire_Attack_068
+  - first:
+      213: 8253521453064996004
+    second: SpiderSolitaire_Attack_069
+  - first:
+      213: 7244297487692511734
+    second: SpiderSolitaire_Attack_070
+  - first:
+      213: 1079655467520586084
+    second: SpiderSolitaire_Attack_071
+  - first:
+      213: 1588618628236607020
+    second: SpiderSolitaire_Attack_072
+  - first:
+      213: 1407568466996179936
+    second: SpiderSolitaire_Attack_073
+  - first:
+      213: 2813491019376951737
+    second: SpiderSolitaire_Attack_074
+  - first:
+      213: 1707189352750031844
+    second: SpiderSolitaire_Attack_075
+  - first:
+      213: 5003781168807162402
+    second: SpiderSolitaire_Attack_076
+  - first:
+      213: 6933398072730511882
+    second: SpiderSolitaire_Attack_077
+  - first:
+      213: 3861099616707042150
+    second: SpiderSolitaire_Attack_078
+  - first:
+      213: 5057555445921711700
+    second: SpiderSolitaire_Attack_079
+  - first:
+      213: 2514735511999677542
+    second: SpiderSolitaire_Attack_080
+  - first:
+      213: 8167245350150657559
+    second: SpiderSolitaire_Attack_081
+  - first:
+      213: 6887189039454176813
+    second: SpiderSolitaire_Attack_082
+  - first:
+      213: 5030349329842599730
+    second: SpiderSolitaire_Attack_083
+  - first:
+      213: 4933873919566922727
+    second: SpiderSolitaire_Attack_084
+  - first:
+      213: 1292479207518622560
+    second: SpiderSolitaire_Attack_085
+  - first:
+      213: 7653604539337690551
+    second: SpiderSolitaire_Attack_086
+  - first:
+      213: 4222936423044361957
+    second: SpiderSolitaire_Attack_087
+  - first:
+      213: 8850502831016623192
+    second: SpiderSolitaire_Attack_088
+  - first:
+      213: 4578257601870051146
+    second: SpiderSolitaire_Attack_089
+  - first:
+      213: 1594291947101597666
+    second: SpiderSolitaire_Attack_091
+  - first:
+      213: 313978918861405084
+    second: SpiderSolitaire_Attack_092
+  - first:
+      213: 1847036001616428335
+    second: SpiderSolitaire_Attack_093
+  - first:
+      213: 7823547850930845116
+    second: SpiderSolitaire_Attack_094
+  - first:
+      213: 558567214843141224
+    second: SpiderSolitaire_Attack_095
+  - first:
+      213: 8385306104207050052
+    second: SpiderSolitaire_Attack_096
+  - first:
+      213: 1270025177628318139
+    second: SpiderSolitaire_Attack_097
+  - first:
+      213: 8276065189503166531
+    second: SpiderSolitaire_Attack_098
+  - first:
+      213: 517784024270938129
+    second: SpiderSolitaire_Attack_099
+  - first:
+      213: 3877275292503758928
+    second: SpiderSolitaire_Attack_100
+  - first:
+      213: 708220750637896264
+    second: SpiderSolitaire_Attack_101
+  - first:
+      213: 5343808074678844903
+    second: SpiderSolitaire_Attack_102
+  - first:
+      213: 2202422621608587723
+    second: SpiderSolitaire_Attack_103
+  - first:
+      213: 6050857707273953775
+    second: SpiderSolitaire_Attack_104
+  - first:
+      213: 8423377266832397128
+    second: SpiderSolitaire_Attack_105
+  - first:
+      213: 3772935304981860385
+    second: SpiderSolitaire_Attack_106
+  - first:
+      213: 4258307030231991054
+    second: SpiderSolitaire_Attack_107
+  - first:
+      213: 1735411391150638790
+    second: SpiderSolitaire_Attack_108
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: SpiderSolitaire_Attack_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1258
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28704140ccbba6760000000000000000
+      internalID: 7451975018354050946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Attack_001
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 1258
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ef1707a95cdccb30000000000000000
+      internalID: 4309061221099184097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Attack_002
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 1258
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8eec314d43fab5610000000000000000
+      internalID: 1611073933146312424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Attack_003
+      rect:
+        serializedVersion: 2
+        x: 771
+        y: 1258
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f6b3df38a8eda310000000000000000
+      internalID: 1418045267014563573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Attack_004
+      rect:
+        serializedVersion: 2
+        x: 1028
+        y: 1258
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6a5325b4618fd900000000000000000
+      internalID: 711429535683533418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Attack_005
+      rect:
+        serializedVersion: 2
+        x: 1285
+        y: 1258
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 626d2c6681c11b400000000000000000
+      internalID: 338082338158335526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Attack_006
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1184
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a0ef119e2e377970000000000000000
+      internalID: 8752532770542051492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Attack_007
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 1184
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f13132de13090f30000000000000000
+      internalID: 4542165130090197496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Attack_008
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 1184
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 357280ea30143b820000000000000000
+      internalID: 2932759266408802131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Attack_009
+      rect:
+        serializedVersion: 2
+        x: 771
+        y: 1184
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c4e997fcb86aad40000000000000000
+      internalID: 5596400647778460873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Attack_010
+      rect:
+        serializedVersion: 2
+        x: 1028
+        y: 1184
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e9fbdc777d574750000000000000000
+      internalID: 6289098172423469543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Attack_011
+      rect:
+        serializedVersion: 2
+        x: 1285
+        y: 1184
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93c6d4a4e98464320000000000000000
+      internalID: 2541798884385844281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Attack_012
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1110
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 186f2a31baaf6fe10000000000000000
+      internalID: 2231246278084458113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Attack_013
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 1110
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c36baa035e6868230000000000000000
+      internalID: 3640745667697751612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Attack_014
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 1110
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 343d700f5de1fef40000000000000000
+      internalID: 5759856352634065731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Attack_015
+      rect:
+        serializedVersion: 2
+        x: 771
+        y: 1110
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ed37b93d84387670000000000000000
+      internalID: 8536630874844118498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Attack_016
+      rect:
+        serializedVersion: 2
+        x: 1028
+        y: 1110
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7582c59d42bc87650000000000000000
+      internalID: 6230953443593037911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Attack_017
+      rect:
+        serializedVersion: 2
+        x: 1285
+        y: 1110
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c90e7587e7e31050000000000000000
+      internalID: 5770210529154828740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Attack_018
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1036
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cadd8a7856a5b0200000000000000000
+      internalID: 147310804933860780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Attack_019
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 1036
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 669c3c1ca01188c70000000000000000
+      internalID: 8973440995433892198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Attack_020
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 1036
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 694e9485af7dc0f00000000000000000
+      internalID: 1084479080512480406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Attack_021
+      rect:
+        serializedVersion: 2
+        x: 771
+        y: 1036
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e605924b323744750000000000000000
+      internalID: 6288277576899711086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Attack_022
+      rect:
+        serializedVersion: 2
+        x: 1028
+        y: 1036
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92e0527359b33fd10000000000000000
+      internalID: 2158134158501940777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Attack_023
+      rect:
+        serializedVersion: 2
+        x: 1285
+        y: 1036
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 139febb945fcd0b40000000000000000
+      internalID: 5408206689839020337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Attack_024
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 962
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a24860e2042abdc70000000000000000
+      internalID: 8996963077136483370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Attack_025
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 962
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf10c1b17d49a1430000000000000000
+      internalID: 3754476890960429564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Attack_026
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 962
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e60c6f44bd63d660000000000000000
+      internalID: 7409386433148618469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Attack_027
+      rect:
+        serializedVersion: 2
+        x: 771
+        y: 962
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55065fefd1157a420000000000000000
+      internalID: 2641168895749480533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Attack_028
+      rect:
+        serializedVersion: 2
+        x: 1028
+        y: 962
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 919f01169eac9d620000000000000000
+      internalID: 2799491747092166937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Attack_029
+      rect:
+        serializedVersion: 2
+        x: 1285
+        y: 962
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58a515f6ca82b1e40000000000000000
+      internalID: 5628136880396655237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Attack_030
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 888
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b01e9ee2c78750b70000000000000000
+      internalID: 8864623916307046667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Attack_031
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 888
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b8c5851dc0f82b70000000000000000
+      internalID: 8874607829353613489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Attack_032
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 888
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8021b22fbc59e360000000000000000
+      internalID: 7199387455318990989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Attack_033
+      rect:
+        serializedVersion: 2
+        x: 771
+        y: 888
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 424786704fb8d8f20000000000000000
+      internalID: 3426548771711382564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Attack_034
+      rect:
+        serializedVersion: 2
+        x: 1028
+        y: 888
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2dd76f75a19917040000000000000000
+      internalID: 4643661029219663314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Attack_035
+      rect:
+        serializedVersion: 2
+        x: 1285
+        y: 888
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e68bbf48f8809230000000000000000
+      internalID: 3643562698613688036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Attack_036
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 814
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 332e7723b22e9b400000000000000000
+      internalID: 340551922001371699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Attack_037
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 814
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 186f057d9c23bba40000000000000000
+      internalID: 5384953621933782657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Attack_038
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 814
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4327e541f91aec70000000000000000
+      internalID: 9001035329303946059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Attack_039
+      rect:
+        serializedVersion: 2
+        x: 771
+        y: 814
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c29e2045cbfc47460000000000000000
+      internalID: 7238638908861507884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Attack_040
+      rect:
+        serializedVersion: 2
+        x: 1028
+        y: 814
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7351733ff5012fa70000000000000000
+      internalID: 8859161421279597879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Attack_041
+      rect:
+        serializedVersion: 2
+        x: 1285
+        y: 814
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1e39339941d98b70000000000000000
+      internalID: 8901876252407315996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Attack_042
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 740
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31a223f4833cc0740000000000000000
+      internalID: 5119681523027683859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Attack_043
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 740
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1943b96f9f76de330000000000000000
+      internalID: 3741761188696634513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Attack_044
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 740
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cd64a145df7bb660000000000000000
+      internalID: 7402650966419598787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Attack_045
+      rect:
+        serializedVersion: 2
+        x: 771
+        y: 740
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e334864f51a107c30000000000000000
+      internalID: 4355009521264378686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Attack_046
+      rect:
+        serializedVersion: 2
+        x: 1028
+        y: 740
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a3df6f5b2087e250000000000000000
+      internalID: 5973884354503365536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Attack_047
+      rect:
+        serializedVersion: 2
+        x: 1285
+        y: 740
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb0bac78494737d60000000000000000
+      internalID: 7886775553738059967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Attack_048
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 666
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 648ef98475d946c10000000000000000
+      internalID: 2045933128939202630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Attack_049
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 666
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65f5fb25565f03f60000000000000000
+      internalID: 8012173552620887894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Attack_050
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 666
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8712bce3cba283c10000000000000000
+      internalID: 2033422219753496952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Attack_051
+      rect:
+        serializedVersion: 2
+        x: 771
+        y: 666
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f998e44d206467360000000000000000
+      internalID: 7166992834972518815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Attack_052
+      rect:
+        serializedVersion: 2
+        x: 1028
+        y: 666
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8238a2d90e843f50000000000000000
+      internalID: 6860264305232196236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Attack_053
+      rect:
+        serializedVersion: 2
+        x: 1285
+        y: 666
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cefb295b6be238a30000000000000000
+      internalID: 4216265038414135276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Attack_054
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 592
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8cdb52161dd4ac30000000000000000
+      internalID: 4369860625323252875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Attack_055
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 592
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecc0e3008ed05f530000000000000000
+      internalID: 3888029143391931598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Attack_056
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 592
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 252301ff19c9bd840000000000000000
+      internalID: 5249961941493887570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Attack_057
+      rect:
+        serializedVersion: 2
+        x: 771
+        y: 592
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66b82fd4ce8f7a260000000000000000
+      internalID: 7108924230631328614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Attack_058
+      rect:
+        serializedVersion: 2
+        x: 1028
+        y: 592
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59ca856b129018820000000000000000
+      internalID: 2918624073910627477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Attack_059
+      rect:
+        serializedVersion: 2
+        x: 1285
+        y: 592
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f103f3c76b031500000000000000000
+      internalID: 365648535044162033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Attack_060
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 518
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0adb68f3138a22b30000000000000000
+      internalID: 4261153126918569376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Attack_061
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 518
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 600788374e9359110000000000000000
+      internalID: 1266982523528310790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Attack_062
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 518
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf2a037ce6b5b7070000000000000000
+      internalID: 8105172485729723132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Attack_063
+      rect:
+        serializedVersion: 2
+        x: 771
+        y: 518
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c477a784644d9eb70000000000000000
+      internalID: 8928901134567503692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Attack_064
+      rect:
+        serializedVersion: 2
+        x: 1028
+        y: 518
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 303dadd84f7a12550000000000000000
+      internalID: 6134368836249113347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Attack_065
+      rect:
+        serializedVersion: 2
+        x: 1285
+        y: 518
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 668e166ce1f42b300000000000000000
+      internalID: 266362321564199014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Attack_066
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 444
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01e553bd0613e5530000000000000000
+      internalID: 3845565423885311504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Attack_067
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 444
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35bb3bff3c8218b40000000000000000
+      internalID: 5440674647113972563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Attack_068
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 444
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4a6b0dc0098c0950000000000000000
+      internalID: 6416654205629196876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Attack_069
+      rect:
+        serializedVersion: 2
+        x: 771
+        y: 444
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a4410458066a8270000000000000000
+      internalID: 8253521453064996004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Attack_070
+      rect:
+        serializedVersion: 2
+        x: 1028
+        y: 444
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f9ba21ee2ae88460000000000000000
+      internalID: 7244297487692511734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Attack_071
+      rect:
+        serializedVersion: 2
+        x: 1285
+        y: 444
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4617f5d6de4bbfe00000000000000000
+      internalID: 1079655467520586084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Attack_072
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 370
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2e7c9bb938eb0610000000000000000
+      internalID: 1588618628236607020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Attack_073
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 370
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e339582010b88310000000000000000
+      internalID: 1407568466996179936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Attack_074
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 370
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b107b4fc278b0720000000000000000
+      internalID: 2813491019376951737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Attack_075
+      rect:
+        serializedVersion: 2
+        x: 771
+        y: 370
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e3aef6dba721b710000000000000000
+      internalID: 1707189352750031844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Attack_076
+      rect:
+        serializedVersion: 2
+        x: 1028
+        y: 370
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2223a8c3670017540000000000000000
+      internalID: 5003781168807162402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Attack_077
+      rect:
+        serializedVersion: 2
+        x: 1285
+        y: 370
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0aea7bffc0683060000000000000000
+      internalID: 6933398072730511882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Attack_078
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 296
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66b5838f4a1659530000000000000000
+      internalID: 3861099616707042150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Attack_079
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 296
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 456810ac1eb003640000000000000000
+      internalID: 5057555445921711700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Attack_080
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 296
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6640dc0ef9226e220000000000000000
+      internalID: 2514735511999677542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Attack_081
+      rect:
+        serializedVersion: 2
+        x: 771
+        y: 296
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 716d031cf52e75170000000000000000
+      internalID: 8167245350150657559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Attack_082
+      rect:
+        serializedVersion: 2
+        x: 1028
+        y: 296
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2641a501f5349f50000000000000000
+      internalID: 6887189039454176813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Attack_083
+      rect:
+        serializedVersion: 2
+        x: 1285
+        y: 296
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 237746540146fc540000000000000000
+      internalID: 5030349329842599730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Attack_084
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 222
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e3c9566034a87440000000000000000
+      internalID: 4933873919566922727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Attack_085
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 222
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 063d9bbcdfecfe110000000000000000
+      internalID: 1292479207518622560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Attack_086
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 222
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bd4a8a27c0173a60000000000000000
+      internalID: 7653604539337690551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Attack_087
+      rect:
+        serializedVersion: 2
+        x: 771
+        y: 222
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ee2e9c7d42ea9a30000000000000000
+      internalID: 4222936423044361957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Attack_088
+      rect:
+        serializedVersion: 2
+        x: 1028
+        y: 222
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85cb55ece6d43da70000000000000000
+      internalID: 8850502831016623192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Attack_089
+      rect:
+        serializedVersion: 2
+        x: 1285
+        y: 222
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4732b1480d398f30000000000000000
+      internalID: 4578257601870051146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Attack_091
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 148
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2efa1473410102610000000000000000
+      internalID: 1594291947101597666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Attack_092
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 148
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9bf1b5c92a7b5400000000000000000
+      internalID: 313978918861405084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Attack_093
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 148
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2d74bb157df1a910000000000000000
+      internalID: 1847036001616428335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Attack_094
+      rect:
+        serializedVersion: 2
+        x: 771
+        y: 148
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb5f00ac153d29c60000000000000000
+      internalID: 7823547850930845116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Attack_095
+      rect:
+        serializedVersion: 2
+        x: 1028
+        y: 148
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86c97e72ced60c700000000000000000
+      internalID: 558567214843141224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Attack_096
+      rect:
+        serializedVersion: 2
+        x: 1285
+        y: 148
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4450d2a79779e5470000000000000000
+      internalID: 8385306104207050052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Attack_097
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 74
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb996509b2900a110000000000000000
+      internalID: 1270025177628318139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Attack_098
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 74
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 348ef4ef07d7ad270000000000000000
+      internalID: 8276065189503166531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Attack_099
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 74
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 110aa05a3d98f2700000000000000000
+      internalID: 517784024270938129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Attack_100
+      rect:
+        serializedVersion: 2
+        x: 771
+        y: 74
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 058d51af559dec530000000000000000
+      internalID: 3877275292503758928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Attack_101
+      rect:
+        serializedVersion: 2
+        x: 1028
+        y: 74
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8421558350b14d900000000000000000
+      internalID: 708220750637896264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Attack_102
+      rect:
+        serializedVersion: 2
+        x: 1285
+        y: 74
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7edb8179125092a40000000000000000
+      internalID: 5343808074678844903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Attack_103
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc1b34694b3909e10000000000000000
+      internalID: 2202422621608587723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Attack_104
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 0
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe1af74a607f8f350000000000000000
+      internalID: 6050857707273953775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Attack_105
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 0
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84355a6cef8d5e470000000000000000
+      internalID: 8423377266832397128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Attack_106
+      rect:
+        serializedVersion: 2
+        x: 771
+        y: 0
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12059f58ba82c5430000000000000000
+      internalID: 3772935304981860385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Attack_107
+      rect:
+        serializedVersion: 2
+        x: 1028
+        y: 0
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e03c689beab881b30000000000000000
+      internalID: 4258307030231991054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Attack_108
+      rect:
+        serializedVersion: 2
+        x: 1285
+        y: 0
+        width: 257
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c643b4377b651810000000000000000
+      internalID: 1735411391150638790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: d3a4603a9806578fa93c4eb3d7ca05c8
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      SpiderSolitaire_Attack_000: 7451975018354050946
+      SpiderSolitaire_Attack_001: 4309061221099184097
+      SpiderSolitaire_Attack_002: 1611073933146312424
+      SpiderSolitaire_Attack_003: 1418045267014563573
+      SpiderSolitaire_Attack_004: 711429535683533418
+      SpiderSolitaire_Attack_005: 338082338158335526
+      SpiderSolitaire_Attack_006: 8752532770542051492
+      SpiderSolitaire_Attack_007: 4542165130090197496
+      SpiderSolitaire_Attack_008: 2932759266408802131
+      SpiderSolitaire_Attack_009: 5596400647778460873
+      SpiderSolitaire_Attack_010: 6289098172423469543
+      SpiderSolitaire_Attack_011: 2541798884385844281
+      SpiderSolitaire_Attack_012: 2231246278084458113
+      SpiderSolitaire_Attack_013: 3640745667697751612
+      SpiderSolitaire_Attack_014: 5759856352634065731
+      SpiderSolitaire_Attack_015: 8536630874844118498
+      SpiderSolitaire_Attack_016: 6230953443593037911
+      SpiderSolitaire_Attack_017: 5770210529154828740
+      SpiderSolitaire_Attack_018: 147310804933860780
+      SpiderSolitaire_Attack_019: 8973440995433892198
+      SpiderSolitaire_Attack_020: 1084479080512480406
+      SpiderSolitaire_Attack_021: 6288277576899711086
+      SpiderSolitaire_Attack_022: 2158134158501940777
+      SpiderSolitaire_Attack_023: 5408206689839020337
+      SpiderSolitaire_Attack_024: 8996963077136483370
+      SpiderSolitaire_Attack_025: 3754476890960429564
+      SpiderSolitaire_Attack_026: 7409386433148618469
+      SpiderSolitaire_Attack_027: 2641168895749480533
+      SpiderSolitaire_Attack_028: 2799491747092166937
+      SpiderSolitaire_Attack_029: 5628136880396655237
+      SpiderSolitaire_Attack_030: 8864623916307046667
+      SpiderSolitaire_Attack_031: 8874607829353613489
+      SpiderSolitaire_Attack_032: 7199387455318990989
+      SpiderSolitaire_Attack_033: 3426548771711382564
+      SpiderSolitaire_Attack_034: 4643661029219663314
+      SpiderSolitaire_Attack_035: 3643562698613688036
+      SpiderSolitaire_Attack_036: 340551922001371699
+      SpiderSolitaire_Attack_037: 5384953621933782657
+      SpiderSolitaire_Attack_038: 9001035329303946059
+      SpiderSolitaire_Attack_039: 7238638908861507884
+      SpiderSolitaire_Attack_040: 8859161421279597879
+      SpiderSolitaire_Attack_041: 8901876252407315996
+      SpiderSolitaire_Attack_042: 5119681523027683859
+      SpiderSolitaire_Attack_043: 3741761188696634513
+      SpiderSolitaire_Attack_044: 7402650966419598787
+      SpiderSolitaire_Attack_045: 4355009521264378686
+      SpiderSolitaire_Attack_046: 5973884354503365536
+      SpiderSolitaire_Attack_047: 7886775553738059967
+      SpiderSolitaire_Attack_048: 2045933128939202630
+      SpiderSolitaire_Attack_049: 8012173552620887894
+      SpiderSolitaire_Attack_050: 2033422219753496952
+      SpiderSolitaire_Attack_051: 7166992834972518815
+      SpiderSolitaire_Attack_052: 6860264305232196236
+      SpiderSolitaire_Attack_053: 4216265038414135276
+      SpiderSolitaire_Attack_054: 4369860625323252875
+      SpiderSolitaire_Attack_055: 3888029143391931598
+      SpiderSolitaire_Attack_056: 5249961941493887570
+      SpiderSolitaire_Attack_057: 7108924230631328614
+      SpiderSolitaire_Attack_058: 2918624073910627477
+      SpiderSolitaire_Attack_059: 365648535044162033
+      SpiderSolitaire_Attack_060: 4261153126918569376
+      SpiderSolitaire_Attack_061: 1266982523528310790
+      SpiderSolitaire_Attack_062: 8105172485729723132
+      SpiderSolitaire_Attack_063: 8928901134567503692
+      SpiderSolitaire_Attack_064: 6134368836249113347
+      SpiderSolitaire_Attack_065: 266362321564199014
+      SpiderSolitaire_Attack_066: 3845565423885311504
+      SpiderSolitaire_Attack_067: 5440674647113972563
+      SpiderSolitaire_Attack_068: 6416654205629196876
+      SpiderSolitaire_Attack_069: 8253521453064996004
+      SpiderSolitaire_Attack_070: 7244297487692511734
+      SpiderSolitaire_Attack_071: 1079655467520586084
+      SpiderSolitaire_Attack_072: 1588618628236607020
+      SpiderSolitaire_Attack_073: 1407568466996179936
+      SpiderSolitaire_Attack_074: 2813491019376951737
+      SpiderSolitaire_Attack_075: 1707189352750031844
+      SpiderSolitaire_Attack_076: 5003781168807162402
+      SpiderSolitaire_Attack_077: 6933398072730511882
+      SpiderSolitaire_Attack_078: 3861099616707042150
+      SpiderSolitaire_Attack_079: 5057555445921711700
+      SpiderSolitaire_Attack_080: 2514735511999677542
+      SpiderSolitaire_Attack_081: 8167245350150657559
+      SpiderSolitaire_Attack_082: 6887189039454176813
+      SpiderSolitaire_Attack_083: 5030349329842599730
+      SpiderSolitaire_Attack_084: 4933873919566922727
+      SpiderSolitaire_Attack_085: 1292479207518622560
+      SpiderSolitaire_Attack_086: 7653604539337690551
+      SpiderSolitaire_Attack_087: 4222936423044361957
+      SpiderSolitaire_Attack_088: 8850502831016623192
+      SpiderSolitaire_Attack_089: 4578257601870051146
+      SpiderSolitaire_Attack_091: 1594291947101597666
+      SpiderSolitaire_Attack_092: 313978918861405084
+      SpiderSolitaire_Attack_093: 1847036001616428335
+      SpiderSolitaire_Attack_094: 7823547850930845116
+      SpiderSolitaire_Attack_095: 558567214843141224
+      SpiderSolitaire_Attack_096: 8385306104207050052
+      SpiderSolitaire_Attack_097: 1270025177628318139
+      SpiderSolitaire_Attack_098: 8276065189503166531
+      SpiderSolitaire_Attack_099: 517784024270938129
+      SpiderSolitaire_Attack_100: 3877275292503758928
+      SpiderSolitaire_Attack_101: 708220750637896264
+      SpiderSolitaire_Attack_102: 5343808074678844903
+      SpiderSolitaire_Attack_103: 2202422621608587723
+      SpiderSolitaire_Attack_104: 6050857707273953775
+      SpiderSolitaire_Attack_105: 8423377266832397128
+      SpiderSolitaire_Attack_106: 3772935304981860385
+      SpiderSolitaire_Attack_107: 4258307030231991054
+      SpiderSolitaire_Attack_108: 1735411391150638790
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

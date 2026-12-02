@@ -4,7 +4,6 @@ using UnityEngine;
 
 namespace RYU.Script.UI
 {
-    //PJW 튜토리얼을 게임 흐름에 연결: 첫 실행 설명, 첫 보상 후 바탕화면 고정, 첫 패배 후 뽑기
     public class TutorialFlow : MonoBehaviour
     {
         [SerializeField] private TutorialManger tutorial;

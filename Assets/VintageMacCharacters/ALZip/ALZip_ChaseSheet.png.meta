@@ -124,8 +124,8 @@ TextureImporter:
   spriteMode: 2
   spriteExtrude: 1
   spriteMeshType: 0
-  alignment: 9
-  spritePivot: {x: 0.3, y: 0.0625}
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
   spritePixelsToUnits: 32
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 0
@@ -192,11 +192,11 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 0
-        y: 576
-        width: 160
-        height: 96
-      alignment: 9
-      pivot: {x: 0.3, y: 0.0625}
+        y: 512
+        width: 185
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -213,12 +213,12 @@ TextureImporter:
       name: ALZip_Chase_001
       rect:
         serializedVersion: 2
-        x: 160
-        y: 576
-        width: 160
-        height: 96
-      alignment: 9
-      pivot: {x: 0.3, y: 0.0625}
+        x: 185
+        y: 512
+        width: 185
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -235,12 +235,12 @@ TextureImporter:
       name: ALZip_Chase_002
       rect:
         serializedVersion: 2
-        x: 320
-        y: 576
-        width: 160
-        height: 96
-      alignment: 9
-      pivot: {x: 0.3, y: 0.0625}
+        x: 370
+        y: 512
+        width: 185
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -257,12 +257,12 @@ TextureImporter:
       name: ALZip_Chase_003
       rect:
         serializedVersion: 2
-        x: 480
-        y: 576
-        width: 160
-        height: 96
-      alignment: 9
-      pivot: {x: 0.3, y: 0.0625}
+        x: 0
+        y: 448
+        width: 185
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -279,12 +279,12 @@ TextureImporter:
       name: ALZip_Chase_004
       rect:
         serializedVersion: 2
-        x: 0
-        y: 480
-        width: 160
-        height: 96
-      alignment: 9
-      pivot: {x: 0.3, y: 0.0625}
+        x: 185
+        y: 448
+        width: 185
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -301,12 +301,12 @@ TextureImporter:
       name: ALZip_Chase_005
       rect:
         serializedVersion: 2
-        x: 160
-        y: 480
-        width: 160
-        height: 96
-      alignment: 9
-      pivot: {x: 0.3, y: 0.0625}
+        x: 370
+        y: 448
+        width: 185
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -323,12 +323,12 @@ TextureImporter:
       name: ALZip_Chase_006
       rect:
         serializedVersion: 2
-        x: 320
-        y: 480
-        width: 160
-        height: 96
-      alignment: 9
-      pivot: {x: 0.3, y: 0.0625}
+        x: 0
+        y: 384
+        width: 185
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -345,12 +345,12 @@ TextureImporter:
       name: ALZip_Chase_007
       rect:
         serializedVersion: 2
-        x: 480
-        y: 480
-        width: 160
-        height: 96
-      alignment: 9
-      pivot: {x: 0.3, y: 0.0625}
+        x: 185
+        y: 384
+        width: 185
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -367,12 +367,12 @@ TextureImporter:
       name: ALZip_Chase_008
       rect:
         serializedVersion: 2
-        x: 0
+        x: 370
         y: 384
-        width: 160
-        height: 96
-      alignment: 9
-      pivot: {x: 0.3, y: 0.0625}
+        width: 185
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -389,12 +389,12 @@ TextureImporter:
       name: ALZip_Chase_009
       rect:
         serializedVersion: 2
-        x: 160
-        y: 384
-        width: 160
-        height: 96
-      alignment: 9
-      pivot: {x: 0.3, y: 0.0625}
+        x: 0
+        y: 320
+        width: 185
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -411,12 +411,12 @@ TextureImporter:
       name: ALZip_Chase_010
       rect:
         serializedVersion: 2
-        x: 320
-        y: 384
-        width: 160
-        height: 96
-      alignment: 9
-      pivot: {x: 0.3, y: 0.0625}
+        x: 185
+        y: 320
+        width: 185
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -433,12 +433,12 @@ TextureImporter:
       name: ALZip_Chase_011
       rect:
         serializedVersion: 2
-        x: 480
-        y: 384
-        width: 160
-        height: 96
-      alignment: 9
-      pivot: {x: 0.3, y: 0.0625}
+        x: 370
+        y: 320
+        width: 185
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -456,11 +456,11 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 0
-        y: 288
-        width: 160
-        height: 96
-      alignment: 9
-      pivot: {x: 0.3, y: 0.0625}
+        y: 256
+        width: 185
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -477,12 +477,12 @@ TextureImporter:
       name: ALZip_Chase_013
       rect:
         serializedVersion: 2
-        x: 160
-        y: 288
-        width: 160
-        height: 96
-      alignment: 9
-      pivot: {x: 0.3, y: 0.0625}
+        x: 185
+        y: 256
+        width: 185
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -499,12 +499,12 @@ TextureImporter:
       name: ALZip_Chase_014
       rect:
         serializedVersion: 2
-        x: 320
-        y: 288
-        width: 160
-        height: 96
-      alignment: 9
-      pivot: {x: 0.3, y: 0.0625}
+        x: 370
+        y: 256
+        width: 185
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -521,12 +521,12 @@ TextureImporter:
       name: ALZip_Chase_015
       rect:
         serializedVersion: 2
-        x: 480
-        y: 288
-        width: 160
-        height: 96
-      alignment: 9
-      pivot: {x: 0.3, y: 0.0625}
+        x: 0
+        y: 192
+        width: 185
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -543,12 +543,12 @@ TextureImporter:
       name: ALZip_Chase_016
       rect:
         serializedVersion: 2
-        x: 0
+        x: 185
         y: 192
-        width: 160
-        height: 96
-      alignment: 9
-      pivot: {x: 0.3, y: 0.0625}
+        width: 185
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -565,12 +565,12 @@ TextureImporter:
       name: ALZip_Chase_017
       rect:
         serializedVersion: 2
-        x: 160
+        x: 370
         y: 192
-        width: 160
-        height: 96
-      alignment: 9
-      pivot: {x: 0.3, y: 0.0625}
+        width: 185
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -587,12 +587,12 @@ TextureImporter:
       name: ALZip_Chase_018
       rect:
         serializedVersion: 2
-        x: 320
-        y: 192
-        width: 160
-        height: 96
-      alignment: 9
-      pivot: {x: 0.3, y: 0.0625}
+        x: 0
+        y: 128
+        width: 185
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -609,12 +609,12 @@ TextureImporter:
       name: ALZip_Chase_019
       rect:
         serializedVersion: 2
-        x: 480
-        y: 192
-        width: 160
-        height: 96
-      alignment: 9
-      pivot: {x: 0.3, y: 0.0625}
+        x: 185
+        y: 128
+        width: 185
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -631,12 +631,12 @@ TextureImporter:
       name: ALZip_Chase_020
       rect:
         serializedVersion: 2
-        x: 0
-        y: 96
-        width: 160
-        height: 96
-      alignment: 9
-      pivot: {x: 0.3, y: 0.0625}
+        x: 370
+        y: 128
+        width: 185
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -653,12 +653,12 @@ TextureImporter:
       name: ALZip_Chase_021
       rect:
         serializedVersion: 2
-        x: 160
-        y: 96
-        width: 160
-        height: 96
-      alignment: 9
-      pivot: {x: 0.3, y: 0.0625}
+        x: 0
+        y: 64
+        width: 185
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -675,12 +675,12 @@ TextureImporter:
       name: ALZip_Chase_022
       rect:
         serializedVersion: 2
-        x: 320
-        y: 96
-        width: 160
-        height: 96
-      alignment: 9
-      pivot: {x: 0.3, y: 0.0625}
+        x: 185
+        y: 64
+        width: 185
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -697,12 +697,12 @@ TextureImporter:
       name: ALZip_Chase_023
       rect:
         serializedVersion: 2
-        x: 480
-        y: 96
-        width: 160
-        height: 96
-      alignment: 9
-      pivot: {x: 0.3, y: 0.0625}
+        x: 370
+        y: 64
+        width: 185
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -721,10 +721,10 @@ TextureImporter:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 160
-        height: 96
-      alignment: 9
-      pivot: {x: 0.3, y: 0.0625}
+        width: 185
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -741,12 +741,12 @@ TextureImporter:
       name: ALZip_Chase_025
       rect:
         serializedVersion: 2
-        x: 160
+        x: 185
         y: 0
-        width: 160
-        height: 96
-      alignment: 9
-      pivot: {x: 0.3, y: 0.0625}
+        width: 185
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []

@@ -5,6 +5,7 @@ namespace RYU.Script.Charcter
 {
     public enum CharcterRank
     {
+        TRASH,
         NORMAL,
         RARE,
         HIDDEN

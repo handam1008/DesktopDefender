@@ -83,8 +83,10 @@ namespace RYU.Script.UI
 
         public void OnBeginDrag(PointerEventData eventData)
         {
+            if (eventData.button != PointerEventData.InputButton.Left) return;
             if (!_canSpawn || _spawn == null || !GameLoopManager.Instance.IsBattling || _spawn.GetRemainingCooldown(_data) > 0f) return;
-            _ghost = (RectTransform)Instantiate(image, GetComponentInParent<Canvas>().rootCanvas.transform).transform;
+            if (_ghost != null) Destroy(_ghost.gameObject);
+            _ghost =(RectTransform)Instantiate(image, GetComponentInParent<Canvas>().rootCanvas.transform).transform;
             _ghost.GetComponent<Image>().raycastTarget = false;
             _ghost.GetComponent<Image>().color = new Color(1f, 1f, 1f, 0.7f);
             OnDrag(eventData);
@@ -92,6 +94,7 @@ namespace RYU.Script.UI
 
         public void OnDrag(PointerEventData eventData)
         {
+            if (eventData.button != PointerEventData.InputButton.Left) return;
             if (_ghost != null && RectTransformUtility.ScreenPointToWorldPointInRectangle(
                     (RectTransform)_ghost.parent, eventData.position, eventData.pressEventCamera, out Vector3 point))
                 _ghost.position = point;
@@ -99,7 +102,7 @@ namespace RYU.Script.UI
 
         public void OnEndDrag(PointerEventData eventData)
         {
-            if (_ghost == null) return;
+            if (eventData.button != PointerEventData.InputButton.Left || _ghost == null) return;
             Destroy(_ghost.gameObject);
             _ghost = null;
             if (!_canSpawn || !GameLoopManager.Instance.IsBattling) return;
