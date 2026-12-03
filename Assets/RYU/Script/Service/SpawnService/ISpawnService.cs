@@ -7,5 +7,6 @@ namespace RYU.Script.Service.SpawnService
         event System.Action<CharacterDataSO, float> Spawned;
         bool TrySpawn(CharacterDataSO data);
         float GetRemainingCooldown(CharacterDataSO data);
+        bool CanSpawn(CharacterDataSO data);
     }
 }
