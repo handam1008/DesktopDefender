@@ -32,7 +32,7 @@ public class SupportEffect : ScriptableObject
 
     public CharacterDataSoList currentDeck;
 
-    Dictionary<SupportType, ISupportAction> SupportDic = new Dictionary<SupportType, ISupportAction>()
+   private readonly Dictionary<SupportType, ISupportAction> SupportDic = new Dictionary<SupportType, ISupportAction>()
     {
         {SupportType.HpUp, new HpSupport() },
         {SupportType.AttackUp, new DamageSupport()},

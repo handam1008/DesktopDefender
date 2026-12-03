@@ -6,11 +6,8 @@ namespace RYU.Script.Tower
 {
     public class PlayerTower : AbstractUnit
     {
-        [SerializeField] private float overflowGrace = 5f;
-
         private IStorageService _storage;
         private bool _defeated;
-        private float _overflowTime;
 
         protected override void Awake()
         {
@@ -27,18 +24,22 @@ namespace RYU.Script.Tower
         private void TowerDead()
         {
             _defeated = true;
+            //부서지는 연출이 끝난 뒤 패배 처리
+            if (TryGetComponent(out TowerBreakEffect effect))
+                effect.PlayBreak(Lose);
+            else
+                Lose();
+        }
+
+        private void Lose()
+        {
             GameLoopManager.Instance.ChangeState(CurrentGameType.Defeat);
         }
 
+        //패배는 체력으로만 정한다. 저장공간은 소환만 막는다 (CharacterSpawnService.CanSpawn)
         protected override void Update()
         {
-            if (_defeated || !GameLoopManager.Instance.IsBattling) return;
-            
             _storage ??= ServiceLocator.Get<IStorageService>();
-            
-            float used = 1f - HpCompo.GetPercentage() / 100f + (float)_storage.CurrentStorage / _storage.MaxStorage;
-            _overflowTime = used >= 1f ? _overflowTime + Time.deltaTime : 0f;
-            if (_overflowTime >= overflowGrace) TowerDead();
         }
 
         private void OnDisable()
@@ -46,7 +47,6 @@ namespace RYU.Script.Tower
             HpCompo.Init(UnitSo.maxHp, UnitSo);
             StateMachine.ChangeState(State.Chase);
             _defeated = false;
-            _overflowTime = 0f;
             _storage?.MinusStorage(_storage.CurrentStorage);
         }
     }

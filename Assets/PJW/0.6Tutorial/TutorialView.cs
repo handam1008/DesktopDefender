@@ -29,19 +29,29 @@ public class TutorialView : MonoBehaviour
 
     [SerializeField] private Febucci.UI.TypewriterByCharacter typewriter;
 
-    private int parameters = Animator.StringToHash("Talking");
+    public bool isTextCompleted;
+    public bool isStepCompleted;
 
+    private int parameters = Animator.StringToHash("Talking");  
     public void SetContent(TutorialData data)
     {
+        isTextCompleted = false;
         //TutorialData데이터를 받아서 제목과 내용 설정하기
         titleText.text = data.Title;
 
-        descriptionText.text = data.Description;
+        typewriter.ShowText(data.Description);
+        //descriptionText.text = data.Description;
     }
 
-    public void SkipDescription()
+    public void SkipDescrition()
     {
-        typewriter.SkipTypewriter();
+        typewriter.SkipTypewriter();    
+    }
+
+    public void SkipChcker()
+    {
+        Debug.Log("텍스트 출력 완료");
+        isTextCompleted = true;
     }
 
     public void SetArrow(ArrowTarget target)
@@ -133,6 +143,9 @@ public class TutorialView : MonoBehaviour
 
     public void Show(TutorialData data)
     {
+        SetNotice(true);
+        //안내판 활성화
+
         SetContent(data);
         //현제 단계의 데이터 전달한다.
 
@@ -146,9 +159,6 @@ public class TutorialView : MonoBehaviour
         //OK 및 뽑기 안내 버튼 설정
 
         //=> 왜이렇게 썼는가 조건 연산자를 사용해서 클릭할수있는 경우와 OK,Gacha인 경우만을 잡고싶어서 이렇게 썼다.  
-
-        SetNotice(true);
-        //안내판 활성화
 
         openFeedback.PlayFeedbacks();
         //mmf_player확대 연출

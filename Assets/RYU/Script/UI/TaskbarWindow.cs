@@ -35,6 +35,22 @@ namespace RYU.Script.UI
             BringToFront();
         }
 
+        //작업 표시줄 버튼: 맨 앞에 떠 있으면 최소화, 아니면 띄운다 (Windows와 같은 동작)
+        public void Toggle()
+        {
+            if (gameObject.activeSelf && IsFront())
+                Minimize();
+            else
+                Show();
+        }
+
+        private bool IsFront()
+        {
+            if (taskbar == null || transform.parent != taskbar.parent)
+                return true;
+            return transform.GetSiblingIndex() == taskbar.GetSiblingIndex() - 1;
+        }
+
         private void BringToFront()
         {
             if (taskbar == null || transform.parent != taskbar.parent)

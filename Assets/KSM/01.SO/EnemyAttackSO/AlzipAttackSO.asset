@@ -12,4 +12,4 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 273c63517707408aa811a2bc3ea09f53, type: 3}
   m_Name: AlzipAttackSO
   m_EditorClassIdentifier: Assembly-CSharp::KSM._00.Scripts.EnemyAttackSO.MacWriteAttack
-  attackRange: {x: 3, y: 2}
+  attackRange: {x: 3.8, y: 2}

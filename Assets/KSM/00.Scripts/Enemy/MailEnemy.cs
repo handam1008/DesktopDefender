@@ -8,7 +8,7 @@ namespace KSM._00.Scripts.Enemy
     {
         [SerializeField] private int count;
 
-        private static readonly Vector2 SlamSize = new Vector2(2f, 2f);
+        private static readonly Vector2 SlamSize = new Vector2(3f, 3f);
 
         private Vector2 SlamCenter =>
             (Vector2)transform.position + Vector2.right * (Dir * UnitSo.attackRange);
@@ -31,19 +31,16 @@ namespace KSM._00.Scripts.Enemy
 
             if (count == 4)
             {
-                Slam();
+                StrongSlam();
                 return;
             }
 
             if (count > 3 || target == null) return;
 
-            if (target.TryGetComponent(out AbstractUnit v))
-            {
-                v.HpCompo.Damage(UnitSo.attackDmg, this);
-            }
+          Slam();
         }
 
-        private void Slam()
+        private void StrongSlam()
         {
             Collider2D[] hits = Physics2D.OverlapBoxAll(
                 SlamCenter, SlamSize, 0f, UnitSo.whatIsDetect);
@@ -52,6 +49,17 @@ namespace KSM._00.Scripts.Enemy
             {
                 if (hit.TryGetComponent(out AbstractUnit v))
                     v.HpCompo.Damage(UnitSo.attackDmg * 2, this);
+            }
+        }                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                
+        private void Slam()
+        {
+            Collider2D[] hits = Physics2D.OverlapBoxAll(
+                SlamCenter, SlamSize, 0f, UnitSo.whatIsDetect);
+
+            foreach (Collider2D hit in hits)
+            {
+                if (hit.TryGetComponent(out AbstractUnit v))
+                    v.HpCompo.Damage(UnitSo.attackDmg, this);
             }
         }
 

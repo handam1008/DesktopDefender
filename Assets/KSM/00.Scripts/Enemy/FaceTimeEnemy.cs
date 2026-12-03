@@ -32,7 +32,11 @@ namespace KSM._00.Scripts.Enemy
         private void HandleAnimEnd()
         {
             count = 0;
-            Destroy(v.gameObject);
+            if (v != null)
+            {
+                Destroy(v.gameObject);
+                v = null;
+            }
         }
         
 

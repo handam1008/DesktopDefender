@@ -233,9 +233,9 @@ GameObject:
   - component: {fileID: 5791394798999659284}
   - component: {fileID: 6702085803102996084}
   - component: {fileID: 8432356058434437471}
-  - component: {fileID: 6047774803488749579}
   - component: {fileID: 8297106797523917422}
   - component: {fileID: 7910017058237246202}
+  - component: {fileID: 6266661967989285830}
   m_Layer: 6
   m_Name: Photoshop
   m_TagString: Character
@@ -312,8 +312,39 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MoveSystem
   SpeedMultiplier: 1
---- !u!58 &6047774803488749579
-CircleCollider2D:
+--- !u!114 &8297106797523917422
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8636948739007706110}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e15926357c8ed2548bde113d001f356b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RYU.Script.Charcter.Photoshop.PhotoshopCharacter
+  <UnitSo>k__BackingField: {fileID: 11400000, guid: 3f0258252c104024ea332980a4eab2d0, type: 2}
+  <Attack>k__BackingField: {fileID: 11400000, guid: 1719dc63547d13b49b49f9e42e9ec47a, type: 2}
+  target: {fileID: 0}
+  lastAttackTime: 0
+  unit: {fileID: 0}
+--- !u!114 &7910017058237246202
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8636948739007706110}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e480b4a6e8cc37d448ccef142d102c35, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RYU.Script.Feedback.HitGlitch
+  hitMaterial: {fileID: 2100000, guid: 8b5c794e39c61e44fa8f701fede8c80e, type: 2}
+  duration: 0.5
+--- !u!61 &6266661967989285830
+BoxCollider2D:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -346,35 +377,15 @@ CircleCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0.00012779236, y: 0}
-  m_Radius: 0.24919176
---- !u!114 &8297106797523917422
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8636948739007706110}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: e15926357c8ed2548bde113d001f356b, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::RYU.Script.Charcter.Photoshop.PhotoshopCharacter
-  <UnitSo>k__BackingField: {fileID: 11400000, guid: 3f0258252c104024ea332980a4eab2d0, type: 2}
-  <Attack>k__BackingField: {fileID: 11400000, guid: 1719dc63547d13b49b49f9e42e9ec47a, type: 2}
-  target: {fileID: 0}
-  lastAttackTime: 0
---- !u!114 &7910017058237246202
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8636948739007706110}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: e480b4a6e8cc37d448ccef142d102c35, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::RYU.Script.Feedback.HitGlitch
-  hitMaterial: {fileID: 2100000, guid: 8b5c794e39c61e44fa8f701fede8c80e, type: 2}
-  duration: 0.5
+  m_Offset: {x: 0, y: -0.032044187}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0, y: 0}
+    oldSize: {x: 0, y: 0}
+    newSize: {x: 0, y: 0}
+    adaptiveTilingThreshold: 0
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Size: {x: 1, y: 1.0640883}
+  m_EdgeRadius: 0

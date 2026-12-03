@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1134c1333cd94407954cd5600c1f082d, type: 3}
+  m_Name: BudyBudySO
+  m_EditorClassIdentifier: Assembly-CSharp::RYU.Script.Charcter.CharacterDataSO
+  Name: "\uBC84\uB514\uBC84\uB514"
+  sprite: {fileID: 21300000, guid: cee69e7188134530bd41e0f8e0996b96, type: 3}
+  prefab: {fileID: 3672153941080809494, guid: 2a1796dbe06a51744853d62bb6ca7b7a, type: 3}
+  animatorController: {fileID: 9100000, guid: b5c71bcd36cf17f4da7c1a2568e16b13, type: 2}
+  moveSpeed: 8
+  maxHp: 50
+  whatIsDetect:
+    serializedVersion: 2
+    m_Bits: 128
+  unitType: 1
+  knockbackList: []
+  attackRange: 5
+  attackCoolTime: 0
+  attackDmg: 6
+  charcterRank: 0
+  number: 0
+  level: 1
+  spawnStorage: 5
+  attackStorage: 10
+  <Weight>k__BackingField: 0
+  spawnCoolTime: 0

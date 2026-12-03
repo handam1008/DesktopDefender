@@ -25,6 +25,7 @@ public class NameInput : MonoBehaviour
    [SerializeField] private TextMeshProUGUI waringText;
    [SerializeField] private Button enterButton;   // 이름이 한 글자라도 있어야 눌리는 Enter 버튼
     string userName;
+    private bool submitted;
 
     private List<string> badWords = new List<string>();  // 금지어 목록 저장
     private Coroutine warningRoutine;  
@@ -70,6 +71,11 @@ public class NameInput : MonoBehaviour
             ShowWarning();
             return;          // 씬 안 넘어감
         }
+        // Enter 한 번에 onSubmit과 On End Edit가 둘 다 불려 MainScene이 두 번 로드되면
+        // 첫 번째 MainScene이 튜토리얼 기록만 남기고 사라지므로 한 번만 넘긴다
+        if (submitted) return;
+        submitted = true;
+
         PlayerPrefs.SetString("PlayerName", userName);
         SaveName(userName);
         SceneChange();

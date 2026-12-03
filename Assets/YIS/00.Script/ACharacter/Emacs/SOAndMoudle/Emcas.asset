@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a04a298b0dda448c84284a06bd2318cc, type: 3}
+  m_Name: Emcas
+  m_EditorClassIdentifier: Assembly-CSharp::KSM._00.Scripts.EnemySO
+  Name: Emcas
+  sprite: {fileID: -997612344, guid: 997e363ea8d2e1948968249e0aacb257, type: 3}
+  prefab: {fileID: 2006873342967784626, guid: 7bb05023d78f325409288aea68b6d71c, type: 3}
+  animatorController: {fileID: 9100000, guid: d3c20dc5e72015646a32e8b9000e7a60, type: 2}
+  moveSpeed: 5
+  maxHp: 300
+  whatIsDetect:
+    serializedVersion: 2
+    m_Bits: 64
+  unitType: 0
+  knockbackList:
+  - 0.8
+  attackRange: 1
+  attackCoolTime: 0
+  attackDmg: 75
+  vaccinegauge: 12
+  charaterType: 0

@@ -14,28 +14,28 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RYU.Script.Stage.StageSO
   stageDates:
   - enemy: {fileID: 11400000, guid: a3be4cfb2ee2d1d45b411e0c39050806, type: 2}
-    nextWaitTime: 8
+    nextWaitTime: 3
     count: 1
     countInterval: 1
     percent: 100
     once: 1
     isSpawn: 1
   - enemy: {fileID: 11400000, guid: c2d1cb39d4fe2a049b15f93926857240, type: 2}
-    nextWaitTime: 7
-    count: 1
+    nextWaitTime: 6
+    count: 2
     countInterval: 1
     percent: 100
     once: 0
     isSpawn: 0
   - enemy: {fileID: 11400000, guid: 4083a834f69fb8445977392e9ff5a3c6, type: 2}
-    nextWaitTime: 7
-    count: 1
+    nextWaitTime: 6
+    count: 2
     countInterval: 1
     percent: 100
     once: 0
     isSpawn: 0
   - enemy: {fileID: 11400000, guid: 7f1b2d0f1b2b0f44bbac265a7cef6898, type: 2}
-    nextWaitTime: 7
+    nextWaitTime: 5
     count: 1
     countInterval: 1
     percent: 100

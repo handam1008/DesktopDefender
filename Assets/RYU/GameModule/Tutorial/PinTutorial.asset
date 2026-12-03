@@ -18,7 +18,7 @@ MonoBehaviour:
       [\uBA54\uBAA8\uC7A5]\uC744 \uC5BB\uC5C8\uC5B4\uC694!"
     arrowTarget: 0
     completionType: 0
-    seconds: 3
+    seconds: 6
     clickTarget: 0
   - title: "\uBC14\uD0D5\uD654\uBA74\uC5D0 \uACE0\uC815"
     description: "\uBC18\uC9DD\uC774\uB294 [\uCE90\uB9AD\uD130] \uD3F4\uB354\uB97C
@@ -27,5 +27,5 @@ MonoBehaviour:
       \uC804\uD22C\uC5D0 \uB098\uAC00\uC694."
     arrowTarget: 0
     completionType: 0
-    seconds: 3
+    seconds: 9
     clickTarget: 0
