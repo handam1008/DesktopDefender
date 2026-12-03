@@ -138,11 +138,11 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2914850742384502858}
-  - component: {fileID: 4433092802409864179}
   - component: {fileID: 4231029130915550071}
   - component: {fileID: 5695448373054272143}
   - component: {fileID: 2296123503213925902}
   - component: {fileID: 3785844500768781335}
+  - component: {fileID: 7919360495468712285}
   m_Layer: 7
   m_Name: Nero
   m_TagString: Untagged
@@ -166,23 +166,6 @@ Transform:
   - {fileID: 3751653245137766118}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &4433092802409864179
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6043266772044319355}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: c80f2689d8ab4c3790005f84a1e6ea9a, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::BugEnemy
-  <UnitSo>k__BackingField: {fileID: 11400000, guid: 93619fda98f1d194a83eb80fdf09a4e2, type: 2}
-  <Attack>k__BackingField: {fileID: 11400000, guid: 99f814eebb1fd9b4dabe9cca7b87d5e5, type: 2}
-  target: {fileID: 0}
-  lastAttackTime: 0
-  unit: {fileID: 0}
 --- !u!114 &4231029130915550071
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -282,6 +265,24 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HealthSystem
   <Health>k__BackingField: 0
+--- !u!114 &7919360495468712285
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6043266772044319355}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2596128c3e9f41d6b206bf299bae9fbb, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::KSM._00.Scripts.Enemy.MailEnemy
+  <UnitSo>k__BackingField: {fileID: 11400000, guid: 3cee7dbc3f0aaf74396c469458e210a8, type: 2}
+  <Attack>k__BackingField: {fileID: 11400000, guid: 8e8d7865ae0ba2349bc985218b67a3fe, type: 2}
+  target: {fileID: 0}
+  lastAttackTime: 0
+  unit: {fileID: 0}
+  count: 0
 --- !u!1001 &6712456553693009744
 PrefabInstance:
   m_ObjectHideFlags: 0

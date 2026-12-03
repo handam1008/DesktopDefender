@@ -13,9 +13,9 @@ MonoBehaviour:
   m_Name: Nero
   m_EditorClassIdentifier: Assembly-CSharp::RYU.Script.Charcter.CharacterDataSO
   Name: "\uB124\uB85C"
-  sprite: {fileID: 7451975018354050946, guid: b872bd47629c592bac709af34da5c290, type: 3}
-  prefab: {fileID: 6043266772044319355, guid: 77d6cf09a7157c840a382be41165238f, type: 3}
-  animatorController: {fileID: 9100000, guid: b317270884d657f987c61306d4302c72, type: 2}
+  sprite: {fileID: 1032042909314878450, guid: ae2d4a8e419d5cad8cee8eebadd882e2, type: 3}
+  prefab: {fileID: 6043266772044319355, guid: 6546e0e4e01bc08439e6f60e2250f9e3, type: 3}
+  animatorController: {fileID: 9100000, guid: ea15d89654a5554784179f015b3f9854, type: 2}
   moveSpeed: 3
   maxHp: 150
   whatIsDetect:
@@ -23,9 +23,9 @@ MonoBehaviour:
     m_Bits: 128
   unitType: 1
   knockbackList: []
-  attackRange: 4
-  attackCoolTime: 5
-  attackDmg: 3
+  attackRange: 5
+  attackCoolTime: 7
+  attackDmg: 500
   charcterRank: 0
   number: 0
   <WhatIsStrong>k__BackingField: []
