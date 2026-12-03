@@ -2046,7 +2046,7 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 1904081890}
         m_TargetAssemblyTypeName: TutorialManger, Assembly-CSharp
-        m_MethodName: PlayBasicTutorial
+        m_MethodName: PlayPinTutorial
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
