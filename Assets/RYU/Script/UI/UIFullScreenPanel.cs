@@ -15,15 +15,16 @@ public class UIFullScreenPanel : MonoBehaviour
     {
        if(_panel == null)
            _panel=  GetComponentInParent<Panel>();
-       
-       RectTransform window = _panel.RectTransform;
+
+       //DynamicPanels 창이 아니면(뽑기 창 등) 자기 자신을 부모 크기로 키운다
+       RectTransform window = _panel != null ? _panel.RectTransform : (RectTransform)transform;
 
        if (!_isFull)
        {
            _beforePosition = window.anchoredPosition;
            _beforeSize = window.sizeDelta;
 
-           window.sizeDelta = _panel.Canvas.RectTransform.rect.size;
+           window.sizeDelta = _panel != null ? _panel.Canvas.RectTransform.rect.size : ((RectTransform)window.parent).rect.size;
            window.anchoredPosition = Vector2.zero;
            _isFull = true;
        }

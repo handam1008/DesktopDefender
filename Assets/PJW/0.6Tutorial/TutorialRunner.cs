@@ -57,7 +57,9 @@ public class TutorialRunner
         {
             delayCts.Dispose();
             delayCts = null;
-            view.Hide();
+            //기다리는 동안 씬이 바뀌거나 플레이가 끝나면 UI가 이미 파괴되어 있다
+            if (view != null)
+                view.Hide();
         }
     }
 
@@ -74,6 +76,9 @@ public class TutorialRunner
             foreach(TutorialData data in tutorial.steps)
             //위에 만들어진 메서드에 넣어서 실행하는 메서드이며 정해져있는 리스트 순서에 맞게 실행이 하나하나 실행되며 Task를 사용하여 메서드가 한 코드가 실행되는 동안 다음 코드는 실행되지 않는다.
             {
+                if (view == null)
+                    break;
+                //UI가 파괴됐으면 남은 단계를 진행하지 않는다
                 await ExecuteStepAsync(data);
             }
         }

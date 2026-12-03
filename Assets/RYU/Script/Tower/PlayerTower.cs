@@ -24,6 +24,15 @@ namespace RYU.Script.Tower
         private void TowerDead()
         {
             _defeated = true;
+            //부서지는 연출이 끝난 뒤 패배 처리
+            if (TryGetComponent(out TowerBreakEffect effect))
+                effect.PlayBreak(Lose);
+            else
+                Lose();
+        }
+
+        private void Lose()
+        {
             GameLoopManager.Instance.ChangeState(CurrentGameType.Defeat);
         }
 

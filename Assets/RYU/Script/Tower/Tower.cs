@@ -36,6 +36,15 @@ namespace RYU.Script.Tower
 
         private void TowerDead()
         {
+            //부서지는 연출이 끝난 뒤 승리 처리
+            if (TryGetComponent(out TowerBreakEffect effect))
+                effect.PlayBreak(Win);
+            else
+                Win();
+        }
+
+        private void Win()
+        {
             GameLoopManager.Instance.ChangeState(CurrentGameType.Victory);
             trigger.End(stage.getGold);
         }
