@@ -31,7 +31,6 @@ public class JuggernautAttack : AbstractAttackSO
         Emcas emcas = unit as Emcas;
 
         ++emcas.killcount;
-        Debug.Log($"{emcas.killcount} Ä«¿îÆ® ¤¡¤¡");
 
         if (emcas.killcount >= 10)
         {
