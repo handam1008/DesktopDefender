@@ -98,4 +98,9 @@ public class TutorialManger : MonoBehaviour
             Debug.LogException(e);
         }
     }
+
+    public void SKip()
+    {
+        runner.Skip();
+    }
 }
