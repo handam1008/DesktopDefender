@@ -31,7 +31,7 @@ public class Surge : MonoBehaviour
         if (other.TryGetComponent(out AbstractUnit healthSystem))
         {
             healthSystem.HpCompo.Damage(_random, healthSystem);
-        }
+        }   
     }
 
     public void AfterShoot()

@@ -12,4 +12,4 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a073f3cc9063bb040a85e2db0b53b2c9, type: 3}
   m_Name: FerrisAttack
   m_EditorClassIdentifier: Assembly-CSharp::FerrisAttack
-  appWindow: {fileID: 0}
+  appWindow: {fileID: 2783573546103892663, guid: 61697586aaf58f041af360e976c431ba, type: 3}
