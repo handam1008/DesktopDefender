@@ -31,7 +31,6 @@ public class Surge : MonoBehaviour
         if (other.TryGetComponent(out AbstractUnit healthSystem))
         {
             healthSystem.HpCompo.Damage(_random, healthSystem);
-            Debug.Log($"{healthSystem.name}이 {_random}만큼의 데미지 입음");
         }
     }
 
