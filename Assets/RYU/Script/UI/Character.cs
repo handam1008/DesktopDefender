@@ -62,9 +62,9 @@ namespace RYU.Script.UI
                     window, pointer.position, pointer.enterEventCamera, out var position))
                 yield break;
 
+            //크기는 씬의 레이아웃 그룹 + ContentSizeFitter가 글자에 맞춘다
             itemTooltipText.text = $"{data.Name}\n종류: 캐릭터\n크기: {data.spawnStorage} KB";
-            Vector2 size = itemTooltipText.GetPreferredValues();
-            _itemTooltip.sizeDelta = new Vector2(Mathf.Ceil(size.x) + 12f, Mathf.Ceil(size.y) + 8f);
+            LayoutRebuilder.ForceRebuildLayoutImmediate(_itemTooltip);
 
             Rect bounds = window.rect;
             if (position.x + 12f + _itemTooltip.rect.width > bounds.xMax)
@@ -77,17 +77,18 @@ namespace RYU.Script.UI
         }
 
         private const int MaxDeck = 5;
-        private GameObject _menuBlocker;
-        private RectTransform _menu;
-        private Button _powerUpItem;
-        private Button _pinItem;
-        private GameObject _pinCheck;
+
+        //우클릭 메뉴는 씬에 만들어 둔 오브젝트를 쓴다 (Context Menu > Menu > 강화 / 바탕화면에 고정)
+        [SerializeField] private GameObject _menuBlocker;
+        [SerializeField] private RectTransform _menu;
+        [SerializeField] private Button _powerUpItem;
+        [SerializeField] private Button _pinItem;
+        [SerializeField] private GameObject _pinCheck;
 
         //우클릭 메뉴: 강화, 바탕화면에 고정(덱 추가)
         public void ShowContextMenu(CharacterDataSO data, CharacterDataSoList list, PointerEventData pointer)
         {
             HideTooltip();
-            if (_menu == null) BuildContextMenu();
 
             _powerUpItem.onClick.RemoveAllListeners();
             _powerUpItem.onClick.AddListener(() =>
@@ -128,84 +129,9 @@ namespace RYU.Script.UI
             _menu.localPosition = position;
         }
 
-        private void HideContextMenu()
+        public void HideContextMenu()
         {
             if (_menuBlocker != null) _menuBlocker.SetActive(false);
-        }
-
-        private void BuildContextMenu()
-        {
-            var area = _itemTooltip != null ? (RectTransform)_itemTooltip.parent : (RectTransform)transform;
-
-            //메뉴 밖을 누르면 닫는 투명 판
-            _menuBlocker = new GameObject("Context Menu", typeof(RectTransform), typeof(Image), typeof(Button));
-            var blocker = (RectTransform)_menuBlocker.transform;
-            blocker.SetParent(area, false);
-            blocker.anchorMin = Vector2.zero;
-            blocker.anchorMax = Vector2.one;
-            blocker.offsetMin = blocker.offsetMax = Vector2.zero;
-            _menuBlocker.GetComponent<Image>().color = Color.clear;
-            _menuBlocker.GetComponent<Button>().onClick.AddListener(HideContextMenu);
-
-            //회색 테두리 + 흰 바탕
-            var menuGo = new GameObject("Menu", typeof(RectTransform), typeof(Image), typeof(VerticalLayoutGroup), typeof(ContentSizeFitter));
-            _menu = (RectTransform)menuGo.transform;
-            _menu.SetParent(blocker, false);
-            _menu.anchorMin = _menu.anchorMax = new Vector2(0.5f, 0.5f);
-            _menu.pivot = new Vector2(0f, 1f);
-            menuGo.GetComponent<Image>().color = new Color(0.5f, 0.5f, 0.5f);
-            var layout = menuGo.GetComponent<VerticalLayoutGroup>();
-            layout.padding = new RectOffset(2, 2, 2, 2);
-            layout.childControlWidth = layout.childControlHeight = true;
-            layout.childForceExpandWidth = true;
-            layout.childForceExpandHeight = false;
-            var fitter = menuGo.GetComponent<ContentSizeFitter>();
-            fitter.horizontalFit = fitter.verticalFit = ContentSizeFitter.FitMode.PreferredSize;
-
-            _powerUpItem = CreateMenuItem("강화");
-            _pinItem = CreateMenuItem("바탕화면에 고정");
-
-            //왼쪽 여백에 체크 표시
-            var check = Instantiate(_pinItem.GetComponentInChildren<TextMeshProUGUI>(), _pinItem.transform);
-            check.name = "Check";
-            check.text = "√";
-            check.alignment = TextAlignmentOptions.Left;
-            check.gameObject.AddComponent<LayoutElement>().ignoreLayout = true;
-            var checkRect = check.rectTransform;
-            checkRect.anchorMin = new Vector2(0f, 0f);
-            checkRect.anchorMax = new Vector2(0f, 1f);
-            checkRect.pivot = new Vector2(0f, 0.5f);
-            checkRect.sizeDelta = new Vector2(28f, 0f);
-            checkRect.anchoredPosition = new Vector2(6f, 0f);
-            _pinCheck = check.gameObject;
-            _menuBlocker.SetActive(false);
-        }
-
-        private Button CreateMenuItem(string label)
-        {
-            var item = new GameObject(label, typeof(RectTransform), typeof(Image), typeof(Button), typeof(HorizontalLayoutGroup));
-            item.transform.SetParent(_menu, false);
-            item.GetComponent<Image>().color = Color.white;
-            var itemLayout = item.GetComponent<HorizontalLayoutGroup>();
-            itemLayout.padding = new RectOffset(28, 36, 6, 6);
-            itemLayout.childControlWidth = itemLayout.childControlHeight = true;
-
-            var button = item.GetComponent<Button>();
-            var colors = button.colors;
-            colors.highlightedColor = new Color(0.75f, 0.84f, 1f);
-            colors.pressedColor = new Color(0.6f, 0.73f, 0.95f);
-            colors.disabledColor = Color.white;
-            button.colors = colors;
-
-            var text = new GameObject("Text", typeof(RectTransform), typeof(TextMeshProUGUI)).GetComponent<TextMeshProUGUI>();
-            text.transform.SetParent(item.transform, false);
-            if (itemTooltipText != null) text.font = itemTooltipText.font;
-            text.fontSize = 20; //창 툴바 글씨와 같은 크기
-            text.color = Color.black;
-            text.raycastTarget = false;
-            text.text = label;
-            button.targetGraphic = item.GetComponent<Image>();
-            return button;
         }
 
         private void HideTooltip()

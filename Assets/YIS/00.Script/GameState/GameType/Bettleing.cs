@@ -20,6 +20,9 @@ public class Bettleing : GameState
         {
             panel.SetWindowPanelActive();
         }
+
+        //전투 중에 남은 저장공간을 볼 수 있게 내 PC 창을 띄운다
+        panel.SetMyComputerPanelActive(true);
     }
 
     public override void StateUpdate()

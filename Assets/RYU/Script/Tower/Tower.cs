@@ -19,8 +19,12 @@ namespace RYU.Script.Tower
             HpCompo.OnDeath += TowerDead;
         }
 
+        //스테이지(적 타워)가 켜질 때 알린다. Mac 독이 이 스테이지의 적 아이콘으로 바뀐다
+        public static event System.Action<StageSO> StageStarted;
+
         private void OnEnable()
         {
+            StageStarted?.Invoke(stage);
             HpCompo.Init(stage.towerHp, UnitSo);
             ServiceLocator.Get<IStorageService>()?.SetMaxStorage(stage.maxStorage);
             _canCreate = true;
@@ -35,6 +39,15 @@ namespace RYU.Script.Tower
         
 
         private void TowerDead()
+        {
+            //부서지는 연출이 끝난 뒤 승리 처리
+            if (TryGetComponent(out TowerBreakEffect effect))
+                effect.PlayBreak(Win);
+            else
+                Win();
+        }
+
+        private void Win()
         {
             GameLoopManager.Instance.ChangeState(CurrentGameType.Victory);
             trigger.End(stage.getGold);

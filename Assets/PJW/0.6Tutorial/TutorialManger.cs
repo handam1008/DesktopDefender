@@ -1,5 +1,6 @@
 using System;
 using System.Threading.Tasks;
+using Unity.VisualScripting;
 using UnityEngine;
 
 public class TutorialManger : MonoBehaviour
@@ -99,9 +100,13 @@ public class TutorialManger : MonoBehaviour
         }
     }
 
-    public async void SKip()
+    public void SKip()
     {
-        await view.SkipDescription();
-        runner.Skip();
+        if (!view.isTextCompleted) 
+        {
+            view.SkipDescrition();//        typewriter.SkipTypewriter();    
+            return;
+        }
+        runner.Skip();//        delayCts.Cancel();
     }
 }
