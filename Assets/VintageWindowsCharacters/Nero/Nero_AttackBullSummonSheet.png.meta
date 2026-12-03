@@ -1,0 +1,910 @@
+fileFormatVersion: 2
+guid: 934c9e6970eb5131bd289ead44b5a897
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 47907141043490792
+    second: Nero_AttackBull_000
+  - first:
+      213: 6579400972359756290
+    second: Nero_AttackBull_002
+  - first:
+      213: 738370512447454773
+    second: Nero_AttackBull_003
+  - first:
+      213: 5293705991263094711
+    second: Nero_AttackBull_004
+  - first:
+      213: 8321889274619765222
+    second: Nero_AttackBull_005
+  - first:
+      213: 1053265422603329139
+    second: Nero_AttackBull_006
+  - first:
+      213: 8971267476588444507
+    second: Nero_AttackBull_007
+  - first:
+      213: 2301203533765074453
+    second: Nero_AttackBull_008
+  - first:
+      213: 8590998654273695501
+    second: Nero_AttackBull_009
+  - first:
+      213: 3476584901857814293
+    second: Nero_AttackBull_010
+  - first:
+      213: 3954492102582888500
+    second: Nero_AttackBull_011
+  - first:
+      213: 2972544850490534112
+    second: Nero_AttackBull_012
+  - first:
+      213: 3848749740286573966
+    second: Nero_AttackBull_013
+  - first:
+      213: 6382146877807914538
+    second: Nero_AttackBull_014
+  - first:
+      213: 1591133692945050476
+    second: Nero_AttackBull_015
+  - first:
+      213: 4297591714149606758
+    second: Nero_AttackBull_016
+  - first:
+      213: 994525497101365278
+    second: Nero_AttackBull_017
+  - first:
+      213: 8013458669953071698
+    second: Nero_AttackBull_018
+  - first:
+      213: 1309669893124660342
+    second: Nero_AttackBull_019
+  - first:
+      213: 6819911215979153081
+    second: Nero_AttackBull_020
+  - first:
+      213: 3918256164942210042
+    second: Nero_AttackBull_021
+  - first:
+      213: 5345733128828194792
+    second: Nero_AttackBull_022
+  - first:
+      213: 7605462438009478553
+    second: Nero_AttackBull_023
+  - first:
+      213: 3511976435073471550
+    second: Nero_AttackBull_024
+  - first:
+      213: 4160132675957576423
+    second: Nero_AttackBull_025
+  - first:
+      213: 2725990896088633867
+    second: Nero_AttackBull_026
+  - first:
+      213: 4025147813297570144
+    second: Nero_AttackBull_027
+  - first:
+      213: 7218997337202389520
+    second: Nero_AttackBull_028
+  - first:
+      213: 1423619022064562909
+    second: Nero_AttackBull_029
+  - first:
+      213: 8574210874143068576
+    second: Nero_AttackBull_030
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 4096
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 64
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Nero_AttackBull_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2000
+        width: 720
+        height: 400
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ef0a1c7a433aa000000000000000000
+      internalID: 47907141043490792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nero_AttackBull_002
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 2000
+        width: 720
+        height: 400
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20aec50435abe4b50000000000000000
+      internalID: 6579400972359756290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nero_AttackBull_003
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 2000
+        width: 720
+        height: 400
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53ebd0ba1183f3a00000000000000000
+      internalID: 738370512447454773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nero_AttackBull_004
+      rect:
+        serializedVersion: 2
+        x: 2160
+        y: 2000
+        width: 720
+        height: 400
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b708924d85077940000000000000000
+      internalID: 5293705991263094711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nero_AttackBull_005
+      rect:
+        serializedVersion: 2
+        x: 2880
+        y: 2000
+        width: 720
+        height: 400
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e128d9343a4d7370000000000000000
+      internalID: 8321889274619765222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nero_AttackBull_006
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1600
+        width: 720
+        height: 400
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37e19784253fd9e00000000000000000
+      internalID: 1053265422603329139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nero_AttackBull_007
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 1600
+        width: 720
+        height: 400
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5bb117fc38508c70000000000000000
+      internalID: 8971267476588444507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nero_AttackBull_008
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 1600
+        width: 720
+        height: 400
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51ed0f1fb648fef10000000000000000
+      internalID: 2301203533765074453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nero_AttackBull_009
+      rect:
+        serializedVersion: 2
+        x: 2160
+        y: 1600
+        width: 720
+        height: 400
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0fa7dd42cb593770000000000000000
+      internalID: 8590998654273695501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nero_AttackBull_010
+      rect:
+        serializedVersion: 2
+        x: 2880
+        y: 1600
+        width: 720
+        height: 400
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 517a8ba6c8f4f3030000000000000000
+      internalID: 3476584901857814293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nero_AttackBull_011
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1200
+        width: 720
+        height: 400
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4386a819d9d21e630000000000000000
+      internalID: 3954492102582888500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nero_AttackBull_012
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 1200
+        width: 720
+        height: 400
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e8a764dac9904920000000000000000
+      internalID: 2972544850490534112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nero_AttackBull_013
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 1200
+        width: 720
+        height: 400
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8d782b4f71896530000000000000000
+      internalID: 3848749740286573966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nero_AttackBull_014
+      rect:
+        serializedVersion: 2
+        x: 2160
+        y: 1200
+        width: 720
+        height: 400
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2eeb1475c0f19850000000000000000
+      internalID: 6382146877807914538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nero_AttackBull_015
+      rect:
+        serializedVersion: 2
+        x: 2880
+        y: 1200
+        width: 720
+        height: 400
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6b252ed9a7d41610000000000000000
+      internalID: 1591133692945050476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nero_AttackBull_016
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 800
+        width: 720
+        height: 400
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 665ac87f4ec14ab30000000000000000
+      internalID: 4297591714149606758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nero_AttackBull_017
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 800
+        width: 720
+        height: 400
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e10bbce9ba34dcd00000000000000000
+      internalID: 994525497101365278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nero_AttackBull_018
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 800
+        width: 720
+        height: 400
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25ab3d40436853f60000000000000000
+      internalID: 8013458669953071698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nero_AttackBull_019
+      rect:
+        serializedVersion: 2
+        x: 2160
+        y: 800
+        width: 720
+        height: 400
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67c18b034d1ec2210000000000000000
+      internalID: 1309669893124660342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nero_AttackBull_020
+      rect:
+        serializedVersion: 2
+        x: 2880
+        y: 800
+        width: 720
+        height: 400
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b6c3241e1135ae50000000000000000
+      internalID: 6819911215979153081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nero_AttackBull_021
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 400
+        width: 720
+        height: 400
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af36d52e831706630000000000000000
+      internalID: 3918256164942210042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nero_AttackBull_022
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 400
+        width: 720
+        height: 400
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ef87df25fbdf2a40000000000000000
+      internalID: 5345733128828194792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nero_AttackBull_023
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 400
+        width: 720
+        height: 400
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99d912abac70c8960000000000000000
+      internalID: 7605462438009478553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nero_AttackBull_024
+      rect:
+        serializedVersion: 2
+        x: 2160
+        y: 400
+        width: 720
+        height: 400
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e34d810e5fb0db030000000000000000
+      internalID: 3511976435073471550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nero_AttackBull_025
+      rect:
+        serializedVersion: 2
+        x: 2880
+        y: 400
+        width: 720
+        height: 400
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e252f0a0a2cbb930000000000000000
+      internalID: 4160132675957576423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nero_AttackBull_026
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 720
+        height: 400
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b02df4ee64aa4d520000000000000000
+      internalID: 2725990896088633867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nero_AttackBull_027
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 0
+        width: 720
+        height: 400
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 061ca0c2c923cd730000000000000000
+      internalID: 4025147813297570144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nero_AttackBull_028
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 0
+        width: 720
+        height: 400
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 012707e84d70f2460000000000000000
+      internalID: 7218997337202389520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nero_AttackBull_029
+      rect:
+        serializedVersion: 2
+        x: 2160
+        y: 0
+        width: 720
+        height: 400
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd2b5a935f5b1c310000000000000000
+      internalID: 1423619022064562909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nero_AttackBull_030
+      rect:
+        serializedVersion: 2
+        x: 2880
+        y: 0
+        width: 720
+        height: 400
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a1d696ac57bdf670000000000000000
+      internalID: 8574210874143068576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e0c05e845525126b4a9b1ec8e46f99e
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Nero_AttackBull_000: 47907141043490792
+      Nero_AttackBull_002: 6579400972359756290
+      Nero_AttackBull_003: 738370512447454773
+      Nero_AttackBull_004: 5293705991263094711
+      Nero_AttackBull_005: 8321889274619765222
+      Nero_AttackBull_006: 1053265422603329139
+      Nero_AttackBull_007: 8971267476588444507
+      Nero_AttackBull_008: 2301203533765074453
+      Nero_AttackBull_009: 8590998654273695501
+      Nero_AttackBull_010: 3476584901857814293
+      Nero_AttackBull_011: 3954492102582888500
+      Nero_AttackBull_012: 2972544850490534112
+      Nero_AttackBull_013: 3848749740286573966
+      Nero_AttackBull_014: 6382146877807914538
+      Nero_AttackBull_015: 1591133692945050476
+      Nero_AttackBull_016: 4297591714149606758
+      Nero_AttackBull_017: 994525497101365278
+      Nero_AttackBull_018: 8013458669953071698
+      Nero_AttackBull_019: 1309669893124660342
+      Nero_AttackBull_020: 6819911215979153081
+      Nero_AttackBull_021: 3918256164942210042
+      Nero_AttackBull_022: 5345733128828194792
+      Nero_AttackBull_023: 7605462438009478553
+      Nero_AttackBull_024: 3511976435073471550
+      Nero_AttackBull_025: 4160132675957576423
+      Nero_AttackBull_026: 2725990896088633867
+      Nero_AttackBull_027: 4025147813297570144
+      Nero_AttackBull_028: 7218997337202389520
+      Nero_AttackBull_029: 1423619022064562909
+      Nero_AttackBull_030: 8574210874143068576
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

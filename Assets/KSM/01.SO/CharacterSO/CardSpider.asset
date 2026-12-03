@@ -16,8 +16,8 @@ MonoBehaviour:
   sprite: {fileID: 7451975018354050946, guid: b872bd47629c592bac709af34da5c290, type: 3}
   prefab: {fileID: 6043266772044319355, guid: 77d6cf09a7157c840a382be41165238f, type: 3}
   animatorController: {fileID: 9100000, guid: b317270884d657f987c61306d4302c72, type: 2}
-  moveSpeed: 3
-  maxHp: 150
+  moveSpeed: 50
+  maxHp: 1000
   whatIsDetect:
     serializedVersion: 2
     m_Bits: 128
