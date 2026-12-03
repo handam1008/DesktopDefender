@@ -514,6 +514,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: CardSpider
       objectReference: {fileID: 0}
+    - target: {fileID: 6671827862350485642, guid: 77d6cf09a7157c840a382be41165238f, type: 3}
+      propertyPath: <Attack>k__BackingField
+      value: 
+      objectReference: {fileID: 11400000, guid: 8e8d7865ae0ba2349bc985218b67a3fe, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
