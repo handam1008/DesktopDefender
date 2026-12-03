@@ -52,7 +52,7 @@ public class TutorialRunner
         catch(OperationCanceledException)
         when(delayCts.IsCancellationRequested)
         {
-
+            view.SkipDescription();
         }
         finally
         {
