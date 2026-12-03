@@ -37,7 +37,7 @@ namespace RYU.Script.UI
         private void Update()
         {
             if (_canSpawn && _createBtn != null && _spawn != null)
-                _createBtn.interactable = GameLoopManager.Instance.IsBattling && _spawn.GetRemainingCooldown(_data) <= 0f;
+                _createBtn.interactable = GameLoopManager.Instance.IsBattling && _spawn.CanSpawn(_data);
         }
 
 
@@ -84,7 +84,7 @@ namespace RYU.Script.UI
         public void OnBeginDrag(PointerEventData eventData)
         {
             if (eventData.button != PointerEventData.InputButton.Left) return;
-            if (!_canSpawn || _spawn == null || !GameLoopManager.Instance.IsBattling || _spawn.GetRemainingCooldown(_data) > 0f) return;
+            if (!_canSpawn || _spawn == null || !GameLoopManager.Instance.IsBattling || !_spawn.CanSpawn(_data)) return;
             if (_ghost != null) Destroy(_ghost.gameObject);
             _ghost =(RectTransform)Instantiate(image, GetComponentInParent<Canvas>().rootCanvas.transform).transform;
             _ghost.GetComponent<Image>().raycastTarget = false;

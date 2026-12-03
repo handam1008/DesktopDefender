@@ -24,11 +24,19 @@ namespace RYU.Script.Service.SpawnService
             ServiceLocator.Register<ISpawnService>(this);
         }
         
+        //쿨타임이 끝났고 남은 저장공간이 생산 저장공간 이상일 때만 소환할 수 있다
+        public bool CanSpawn(CharacterDataSO data)
+        {
+            IStorageService storage = ServiceLocator.Get<IStorageService>();
+            return GetRemainingCooldown(data) <= 0f
+                   && storage.CurrentStorage + data.spawnStorage <= storage.MaxStorage;
+        }
+
         public bool TrySpawn(CharacterDataSO data)
         {
-            if (_nextSpawnTime.TryGetValue(data, out float next) && Time.time < next) return false;
+            if (!CanSpawn(data)) return false;
 
-            IStorageService storage = ServiceLocator.Get<IStorageService>();    
+            IStorageService storage = ServiceLocator.Get<IStorageService>();
             GameObject character = Instantiate(data.prefab, baseSpawnPoint.position, Quaternion.identity);
             int used = data.spawnStorage;
             storage.AddStorage(data.spawnStorage);

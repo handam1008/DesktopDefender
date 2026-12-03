@@ -1952,6 +1952,7 @@ MonoBehaviour:
   <Attack>k__BackingField: {fileID: 11400000, guid: d2cc302880ba0d141b32777ab5c40136, type: 2}
   target: {fileID: 0}
   lastAttackTime: 0
+  unit: {fileID: 0}
   overflowGrace: 5
 --- !u!1 &66456882
 GameObject:
@@ -18858,6 +18859,18 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+      - m_Target: {fileID: 1904081890}
+        m_TargetAssemblyTypeName: TutorialManger, Assembly-CSharp
+        m_MethodName: SKip
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!1 &577833951
 GameObject:
   m_ObjectHideFlags: 0
@@ -19558,6 +19571,7 @@ MonoBehaviour:
   <Attack>k__BackingField: {fileID: 11400000, guid: d2cc302880ba0d141b32777ab5c40136, type: 2}
   target: {fileID: 0}
   lastAttackTime: 0
+  unit: {fileID: 0}
   stage: {fileID: 11400000, guid: 461f391c91d74b0880a7a7aee8b824ec, type: 2}
   trigger: {fileID: 2003154580}
 --- !u!1 &596471706
@@ -20936,6 +20950,7 @@ MonoBehaviour:
   <Attack>k__BackingField: {fileID: 11400000, guid: d2cc302880ba0d141b32777ab5c40136, type: 2}
   target: {fileID: 0}
   lastAttackTime: 0
+  unit: {fileID: 0}
   overflowGrace: 5
 --- !u!1 &618591096
 GameObject:
@@ -21665,6 +21680,7 @@ MonoBehaviour:
   <Attack>k__BackingField: {fileID: 11400000, guid: d2cc302880ba0d141b32777ab5c40136, type: 2}
   target: {fileID: 0}
   lastAttackTime: 0
+  unit: {fileID: 0}
   stage: {fileID: 11400000, guid: da62449476066ea48bc92846bd4a9409, type: 2}
   trigger: {fileID: 2003154580}
 --- !u!1 &642127719
@@ -23439,19 +23455,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 689083638}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 891321453}
-        m_TargetAssemblyTypeName: RYU.Script.UI.SetCharcterSlot, Assembly-CSharp
-        m_MethodName: SetHaveCharacter
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!114 &689083638
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -24422,6 +24426,7 @@ MonoBehaviour:
   <Attack>k__BackingField: {fileID: 11400000, guid: d2cc302880ba0d141b32777ab5c40136, type: 2}
   target: {fileID: 0}
   lastAttackTime: 0
+  unit: {fileID: 0}
   overflowGrace: 5
 --- !u!1 &704915649
 GameObject:
@@ -26885,6 +26890,7 @@ MonoBehaviour:
   <Attack>k__BackingField: {fileID: 11400000, guid: d2cc302880ba0d141b32777ab5c40136, type: 2}
   target: {fileID: 0}
   lastAttackTime: 0
+  unit: {fileID: 0}
   stage: {fileID: 11400000, guid: 9fb85e27652f0a742a08ef78e225790d, type: 2}
   trigger: {fileID: 2003154580}
 --- !u!1 &768823212
@@ -30410,7 +30416,7 @@ MonoBehaviour:
   m_StartAxis: 0
   m_CellSize: {x: 200, y: 200}
   m_Spacing: {x: 12, y: 0}
-  m_Constraint: 1
+  m_Constraint: 0
   m_ConstraintCount: 8
 --- !u!114 &891321453
 MonoBehaviour:
@@ -36469,6 +36475,7 @@ MonoBehaviour:
   <Attack>k__BackingField: {fileID: 11400000, guid: d2cc302880ba0d141b32777ab5c40136, type: 2}
   target: {fileID: 0}
   lastAttackTime: 0
+  unit: {fileID: 0}
   overflowGrace: 5
 --- !u!1 &1103927215
 GameObject:
@@ -45870,6 +45877,7 @@ MonoBehaviour:
   <Attack>k__BackingField: {fileID: 11400000, guid: d2cc302880ba0d141b32777ab5c40136, type: 2}
   target: {fileID: 0}
   lastAttackTime: 0
+  unit: {fileID: 0}
   overflowGrace: 5
 --- !u!1 &1479091636
 GameObject:
@@ -54072,6 +54080,7 @@ MonoBehaviour:
   <Attack>k__BackingField: {fileID: 11400000, guid: d2cc302880ba0d141b32777ab5c40136, type: 2}
   target: {fileID: 0}
   lastAttackTime: 0
+  unit: {fileID: 0}
   stage: {fileID: 11400000, guid: ee768157bb277074e9e8b8c69538b73e, type: 2}
   trigger: {fileID: 2003154580}
 --- !u!1 &1717943411
@@ -68225,6 +68234,7 @@ MonoBehaviour:
   <Attack>k__BackingField: {fileID: 11400000, guid: d2cc302880ba0d141b32777ab5c40136, type: 2}
   target: {fileID: 0}
   lastAttackTime: 0
+  unit: {fileID: 0}
   stage: {fileID: 11400000, guid: ab3bb13c8d62c1445b54bb7007549fce, type: 2}
   trigger: {fileID: 2003154580}
 --- !u!1 &10671107073
