@@ -39,7 +39,7 @@ public class TutorialView : MonoBehaviour
         descriptionText.text = data.Description;
     }
 
-    public void SkipDescription()
+    public async Task SkipDescription()
     {
         typewriter.SkipTypewriter();
     }

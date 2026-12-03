@@ -99,8 +99,9 @@ public class TutorialManger : MonoBehaviour
         }
     }
 
-    public void SKip()
+    public async void SKip()
     {
+        await view.SkipDescription();
         runner.Skip();
     }
 }
