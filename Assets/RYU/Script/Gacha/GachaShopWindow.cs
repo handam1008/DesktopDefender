@@ -5,6 +5,7 @@ using RYU.Script.Service.GoldService;
 using TMPro;
 using UnityEngine;
 using UnityEngine.SceneManagement;
+using UnityEngine.UI;
 
 namespace RYU.Script.Gacha
 {
@@ -13,6 +14,8 @@ namespace RYU.Script.Gacha
         [SerializeField] private TextMeshProUGUI _balanceText;
         [SerializeField] private int _drawOncePrice = 1000;
         [SerializeField] private TextMeshProUGUI _drawOncePriceText;
+        [SerializeField] private Button[] _drawButtons;
+        [SerializeField] private TextMeshProUGUI _statusText;
 
         //첫 1회 뽑기는 무료
         private const string FirstDrawKey = "FirstGachaUsed";
@@ -43,9 +46,17 @@ namespace RYU.Script.Gacha
                 _drawOncePriceText.SetText(FirstDrawFree ? "무료" : $"{_drawOncePrice:N0} G");
         }
 
+        //전투 중에는 뽑기 버튼을 막는다
+        private void Update()
+        {
+            bool canDraw = !GameLoopManager.Instance.IsBattling;
+            foreach (Button button in _drawButtons) button.interactable = canDraw;
+            if (_statusText != null) _statusText.SetText(canDraw ? "완료" : "전투 중에는 뽑기를 할 수 없습니다");
+        }
+
         public void DrawOnce()
         {
-            if (_gold == null) return;
+            if (_gold == null || GameLoopManager.Instance.IsBattling) return;
             if (FirstDrawFree)
             {
                 PlayerPrefs.SetInt(FirstDrawKey, 1);

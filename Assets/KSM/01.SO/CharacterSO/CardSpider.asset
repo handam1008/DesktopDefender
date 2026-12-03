@@ -25,7 +25,7 @@ MonoBehaviour:
   knockbackList: []
   attackRange: 4
   attackCoolTime: 5
-  attackDmg: 0
+  attackDmg: 3
   charcterRank: 0
   number: 0
   <WhatIsStrong>k__BackingField: []

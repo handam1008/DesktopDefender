@@ -267,7 +267,7 @@ Material:
     - _GaussianBlurFade: 1
     - _GaussianBlurOffset: 0.5
     - _GlitchBrightness: 4
-    - _GlitchFade: 0
+    - _GlitchFade: 1
     - _GlitchHueSpeed: 4.46
     - _GlitchMaskMin: 0.4
     - _HalftoneFade: 1

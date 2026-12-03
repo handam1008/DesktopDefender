@@ -17,7 +17,7 @@ MonoBehaviour:
   prefab: {fileID: 8041922734601300301, guid: 2370199dd3fe741489d6a74a48bd1194, type: 3}
   animatorController: {fileID: 9100000, guid: 95fff8809aa81c64cb5b76860138da99, type: 2}
   moveSpeed: 4
-  maxHp: 40
+  maxHp: 150
   whatIsDetect:
     serializedVersion: 2
     m_Bits: 128
@@ -25,11 +25,11 @@ MonoBehaviour:
   knockbackList: []
   attackRange: 0.85
   attackCoolTime: 1
-  attackDmg: 40
+  attackDmg: 50
   charcterRank: 0
   number: 1
   <WhatIsStrong>k__BackingField: []
-  level: 1
+  level: 2
   spawnStorage: 50
   attackStorage: 0
   <Weight>k__BackingField: 12.5

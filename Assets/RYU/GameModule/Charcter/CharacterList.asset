@@ -22,6 +22,9 @@ MonoBehaviour:
   - {fileID: 11400000, guid: b7e27a0a1feb8694a952fa0e0d74fef1, type: 2}
   - {fileID: 11400000, guid: 574fda8e87a6db441b68cb631c89ecc0, type: 2}
   - {fileID: 11400000, guid: 3f0258252c104024ea332980a4eab2d0, type: 2}
+  - {fileID: 11400000, guid: 93619fda98f1d194a83eb80fdf09a4e2, type: 2}
+  - {fileID: 11400000, guid: f89e0f14f1334f246a4b06fa64887264, type: 2}
+  - {fileID: 11400000, guid: b82ab53980061c1489216ff66b800505, type: 2}
   currentCharacter:
   - {fileID: 11400000, guid: 05eff76fb4c0ee0449607b37bfef54ca, type: 2}
   InDeckDatas:

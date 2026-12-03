@@ -14,6 +14,7 @@ GameObject:
   - component: {fileID: 133254502355280677}
   - component: {fileID: 209519063314137962}
   - component: {fileID: 8470896079847023924}
+  - component: {fileID: 5289833823801031921}
   m_Layer: 7
   m_Name: Tower
   m_TagString: Enemy
@@ -53,6 +54,7 @@ MonoBehaviour:
   <Attack>k__BackingField: {fileID: 11400000, guid: d2cc302880ba0d141b32777ab5c40136, type: 2}
   target: {fileID: 0}
   lastAttackTime: 0
+  unit: {fileID: 0}
   stage: {fileID: 11400000, guid: 30a94e8175ba29445b2660403be71902, type: 2}
   trigger: {fileID: 0}
 --- !u!114 &3811024987237724140
@@ -154,6 +156,31 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 4
+--- !u!114 &5289833823801031921
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2301906674928791468}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ab32d16a2ff97a243b94c30e915ff87c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RYU.Script.Tower.TowerBreakEffect
+  hitColor: {r: 1, g: 0.45, b: 0.45, a: 1}
+  hitTime: 0.12
+  hitShake: 0.05
+  zoomSize: 3.5
+  zoomTime: 0.5
+  shakeTime: 0.9
+  shakePower: 0.12
+  pieceGrid: 6
+  pieceSpeed: 4
+  pieceGravity: 15
+  pieceTime: 1.2
+  cameraShake: 0.15
+  endDelay: 0.8
 --- !u!1 &5334252537322637617
 GameObject:
   m_ObjectHideFlags: 0

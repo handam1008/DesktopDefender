@@ -11,6 +11,7 @@ namespace RYU.Script.UI
         [SerializeField] private SpawnDownloadWindow windowTemplate;
         private readonly Dictionary<CharacterDataSO, SpawnDownloadWindow> _windows = new();
         private readonly List<SpawnDownloadWindow> _shown = new();
+        private readonly Dictionary<SpawnDownloadWindow, int> _slots = new();
         private ISpawnService _spawn;
 
         private void Start()
@@ -31,8 +32,16 @@ namespace RYU.Script.UI
                 window = Instantiate(windowTemplate, windowTemplate.transform.parent);
                 _windows.Add(data, window);
             }
-            _shown.Remove(window);
-            _shown.Add(window);
+            //새로 뜨는 창만 빈 칸에 한 번 놓는다. 이후 위치는 플레이어가 끌어서 옮길 수 있다
+            if (!_shown.Contains(window))
+            {
+                int slot = 0;
+                while (_shown.Exists(shown => _slots[shown] == slot)) slot++;
+                _slots[window] = slot;
+                _shown.Add(window);
+                Vector2 start = ((RectTransform)windowTemplate.transform).anchoredPosition;
+                ((RectTransform)window.transform).anchoredPosition = start - new Vector2(slot / 5 * 548f, slot % 5 * 136f);
+            }
             window.Begin(data, endTime);
         }
 
@@ -40,10 +49,6 @@ namespace RYU.Script.UI
         {
             foreach (SpawnDownloadWindow window in _shown) window.Refresh();
             _shown.RemoveAll(window => !window.gameObject.activeSelf);
-
-            Vector2 start = ((RectTransform)windowTemplate.transform).anchoredPosition;
-            for (int i = 0; i < _shown.Count; i++)
-                ((RectTransform)_shown[i].transform).anchoredPosition = start - new Vector2(i / 5 * 548f, i % 5 * 136f);
         }
     }
 }
