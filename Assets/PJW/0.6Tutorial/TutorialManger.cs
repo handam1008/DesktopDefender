@@ -98,4 +98,10 @@ public class TutorialManger : MonoBehaviour
             Debug.LogException(e);
         }
     }
+
+    public async void SKip()
+    {
+        await view.SkipDescription();
+        runner.Skip();
+    }
 }

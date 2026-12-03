@@ -62,42 +62,13 @@ public class Gacha_probability_Manger : MonoBehaviour
                 if(!CharacterData.currentCharacter.Contains(fristCharacter))
                 {
                     CharacterDataSO = fristCharacter;
+                    ApplyRankMaterial(CharacterDataSO.charcterRank);
                     CharacterData.currentCharacter = CharacterData.currentCharacter.Append(CharacterDataSO).Distinct().ToArray();
                     return fristCharacter;
                 }
                 CharacterDataSO = CharacterData.charcterDatas[pair.Key];
-                CharcterRank charcterRank = CharacterDataSO.charcterRank;
-                if (charcterRank == CharcterRank.NORMAL)
-                {
-                    bridMaterail.SetFloat("_HologramFade", 0f);
-                    bridMaterail.SetFloat("_OuterOutlineFade", 0f);
-                    bridMaterail.SetFloat("_GlitchFade", 0f);
-                    
-                    filematerial.SetFloat("_HologramFade", 0f);
-                    filematerial.SetFloat("_OuterOutlineFade", 0f);
-                    filematerial.SetFloat("_GlitchFade", 0f);
-                }
-                else if (charcterRank == CharcterRank.RARE)
-                {
-                    bridMaterail.SetFloat("_HologramFade", 0f);
-                    bridMaterail.SetFloat("_OuterOutlineFade", 0f);
-                    bridMaterail.SetFloat("_GlitchFade", 1f);
+                ApplyRankMaterial(CharacterDataSO.charcterRank);
 
-                    filematerial.SetFloat("_HologramFade", 0f);
-                    filematerial.SetFloat("_OuterOutlineFade", 0f);
-                    filematerial.SetFloat("_GlitchFade", 1f);
-                }
-                else if (charcterRank == CharcterRank.HIDDEN)
-                {
-                    bridMaterail.SetFloat("_HologramFade", 0.86f);
-                    bridMaterail.SetFloat("_OuterOutlineFade", 0.98f);
-                    bridMaterail.SetFloat("_GlitchFade", 0f);
-
-                    filematerial.SetFloat("_HologramFade", 0.86f);
-                    filematerial.SetFloat("_OuterOutlineFade", 0.98f);
-                    filematerial.SetFloat("_GlitchFade", 0f);
-                }
-                
                 if (CharacterData.currentCharacter.Contains(CharacterData.charcterDatas[pair.Key]))
                 {   
                     PowerUpManger.instance.ChageNumberCharacter(pair.Key);
@@ -115,5 +86,20 @@ public class Gacha_probability_Manger : MonoBehaviour
         }
 
         return null;
+    }
+
+    // 등급마다 세 값을 모두 정해서 이전 뽑기 효과가 남지 않게 한다 (TRASH·NORMAL은 효과 없음)
+    private void ApplyRankMaterial(CharcterRank rank)
+    {
+        float hologram = rank == CharcterRank.HIDDEN ? 0.86f : 0f;
+        float outline = rank == CharcterRank.HIDDEN ? 0.98f : 0f;
+        float glitch = rank == CharcterRank.RARE ? 1f : 0f;
+
+        foreach (var mat in new[] { bridMaterail, filematerial })
+        {
+            mat.SetFloat("_HologramFade", hologram);
+            mat.SetFloat("_OuterOutlineFade", outline);
+            mat.SetFloat("_GlitchFade", glitch);
+        }
     }
 }

@@ -16,7 +16,7 @@ GameObject:
   - component: {fileID: 8970061114148126120}
   m_Layer: 7
   m_Name: Tux
-  m_TagString: Untagged
+  m_TagString: Enemy
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -53,6 +53,7 @@ MonoBehaviour:
   <Attack>k__BackingField: {fileID: 11400000, guid: b7481786b97c4484580ab29ff7998888, type: 2}
   target: {fileID: 0}
   lastAttackTime: 0
+  unit: {fileID: 0}
 --- !u!114 &8159146379692077924
 MonoBehaviour:
   m_ObjectHideFlags: 0

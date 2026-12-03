@@ -14,7 +14,6 @@ namespace KSM._00.Scripts
         public override void Enter()
         {
             base.Enter();
-            Debug.Log("Wait");
         }
 
         public override void UpdateState()
@@ -29,13 +28,19 @@ namespace KSM._00.Scripts
 
             _abstractUnit.target = target.transform;
 
+            if (_abstractUnit.Attack is Tanking) return;
+
             if ((target != null && _abstractUnit.lastAttackTime + _abstractUnit.UnitSo.attackCoolTime < Time.time) 
                 || _firstAttack)
             {
+                if (_abstractUnit is BudybudyCharacter) return;
+
                 _stateMachine.ChangeState(State.Attack);
                 _firstAttack = false;
                 return;
             }
+
+
             
         }
 

@@ -1,8 +1,7 @@
+using System;
+using System.Collections;
 using KSM._00.Scripts;
 using UnityEngine;
-using System.Collections;
-using KSM._00.Scripts.EnemyAttackSO;
-
 public enum UnitType
 {
     Enemy,
@@ -22,12 +21,24 @@ public abstract class AbstractUnit : MonoBehaviour
     public float lastAttackTime;
     public StateMachine StateMachine { get; private set; }
     public Collider2D ColliderCompo { get; private set; }
-    
+    public AbstractUnit unit;
+
+    public event Action<Transform> OnAttackStarted;
+
     [Header("슬로우관련")]
     
     public float SpeedRate { get; private set; } = 1f;
     private Coroutine _slowRoutine;
     private AbstractUnit _note;
+    
+    public void NotifyAttack()
+    {
+        if (target == null) return;
+
+        OnAttackStarted?.Invoke(target);
+         
+    }
+
     
 
     protected virtual void Awake()
@@ -159,12 +170,5 @@ public abstract class AbstractUnit : MonoBehaviour
         if(UnitSo == null) return;
         Gizmos.color = Color.red;
         Gizmos.DrawWireSphere(transform.position, UnitSo.attackRange);
-
-        if (Attack is MacWriteAttack so)
-        {
-            Gizmos.color = Color.blue;
-            Gizmos.DrawCube(so.GetAttackCenter(this),so.attackRange);
-        }
-        
     }
 }

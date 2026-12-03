@@ -6,6 +6,9 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
+    path: Assets/YIS/99.Scene/InsikIntoroScene.unity
+    guid: 41639fed1db77f6459da5bc84b774cab
+  - enabled: 1
     path: Assets/RYU/Scene/MainScene.unity
     guid: 6cad24f5fd8a4e849aca5eb9e9a108e7
   - enabled: 1

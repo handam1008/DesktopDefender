@@ -152,7 +152,8 @@ namespace DynamicPanels
 				draggedPanel = null;
 
 			panels.Remove( panel );
-			panel.Group.Internal.SetDirty();
+			if( panel.Group != null )
+				panel.Group.Internal.SetDirty();
 		}
 
 		public void AnchorPanel( IPanelGroupElement source, DynamicPanelsCanvas canvas, Direction anchorDirection )

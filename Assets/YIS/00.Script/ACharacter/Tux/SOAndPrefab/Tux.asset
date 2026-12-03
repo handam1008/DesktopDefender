@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a04a298b0dda448c84284a06bd2318cc, type: 3}
+  m_Name: Tux
+  m_EditorClassIdentifier: Assembly-CSharp::KSM._00.Scripts.EnemySO
+  Name: Tux
+  sprite: {fileID: -863704727, guid: d6f510ea08917d743ba38562886bb810, type: 3}
+  prefab: {fileID: 5463226076990399940, guid: 16d6cba24411d0f449b60128d9b2f9c9, type: 3}
+  animatorController: {fileID: 9100000, guid: 99732edccb3e0eb4c81afdc7e8ed7f49, type: 2}
+  moveSpeed: 3
+  maxHp: 105
+  whatIsDetect:
+    serializedVersion: 2
+    m_Bits: 64
+  unitType: 0
+  knockbackList:
+  - 0.8
+  attackRange: 2
+  attackCoolTime: 1
+  attackDmg: 15
+  vaccinegauge: 12
+  charaterType: 0
