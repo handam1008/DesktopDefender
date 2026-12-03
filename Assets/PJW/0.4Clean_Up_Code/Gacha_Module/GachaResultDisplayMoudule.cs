@@ -16,12 +16,18 @@ public class GachaResultDisplayMoudule : MonoBehaviour, IGachaEnterModule, IGach
         cutfileui.SetActive(false);
     }
 
-    public void Enter()
+    public async void Enter()
     {
 
         if(this == null || vfx0030 == null) return;
         fileui.SetActive(true);
-        vfx0030?.PlayFeedbacks();
+
+        //파일이 왼쪽에서 날아와서 자리 잡은 뒤에 흔들거리기 시작
+        if (vfx0030.transform is RectTransform fileRect)
+            await GachaPresentationFx.Instance.PlayFileFlyIn(fileRect);
+
+        if (this == null || vfx0030 == null) return;
+        vfx0030.PlayFeedbacks();
     }
 
     public void Exit()
