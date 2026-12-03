@@ -10,6 +10,8 @@ namespace RYU.Script.UI
     public class MyPcDrive : MonoBehaviour
     {
         [SerializeField] private Image usedFill;
+        //아직 확보되지 않은 공간 (막대 오른쪽 회색). 전투 중 디스크 정리가 진행되며 줄어든다
+        [SerializeField] private Image lockedFill;
         [SerializeField] private TextMeshProUGUI freeText;
         [SerializeField] private TextMeshProUGUI statusText;
         [SerializeField] private Color normalColor = new Color32(0x26, 0xA0, 0xDA, 0xFF);
@@ -24,13 +26,19 @@ namespace RYU.Script.UI
             if (_storage == null || _storage.MaxStorage <= 0) return;
 
             int max = _storage.MaxStorage;
-            int free = Mathf.Max(0, max - _storage.CurrentStorage);
+            int ready = Mathf.Min(_storage.ReadyStorage, max);
+            int free = Mathf.Max(0, ready - _storage.CurrentStorage);
             float used = Mathf.Clamp01((float)_storage.CurrentStorage / max);
 
             usedFill.rectTransform.anchorMax = new Vector2(used, 1f);
             usedFill.color = used >= fullRatio ? fullColor : normalColor;
+            lockedFill.rectTransform.anchorMin = new Vector2((float)ready / max, 0f);
+            lockedFill.gameObject.SetActive(ready < max);
             freeText.SetText("{0}KB 중 {1}KB 사용 가능", max, free);
-            statusText.SetText("사용 가능: {0} KB    전체 크기: {1} KB", free, max);
+            if (ready < max)
+                statusText.SetText("디스크 정리 중... {0} / {1} KB 확보", ready, max);
+            else
+                statusText.SetText("사용 가능: {0} KB    전체 크기: {1} KB", free, max);
         }
     }
 }

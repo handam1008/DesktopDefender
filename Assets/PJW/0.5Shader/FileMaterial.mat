@@ -268,7 +268,7 @@ Material:
     - _GaussianBlurFade: 1
     - _GaussianBlurOffset: 0.5
     - _GlitchBrightness: 4
-    - _GlitchFade: 1
+    - _GlitchFade: 0
     - _GlitchHueSpeed: 4.46
     - _GlitchMaskMin: 0.4
     - _HalftoneFade: 1
@@ -280,7 +280,7 @@ Material:
     - _HologramDistortionOffset: -0.06
     - _HologramDistortionScale: 10
     - _HologramDistortionSpeed: 2
-    - _HologramFade: 0
+    - _HologramFade: 0.86
     - _HologramLineFrequency: 500
     - _HologramLineGap: 0.29
     - _HologramLineSpeed: 0.01
@@ -305,7 +305,7 @@ Material:
     - _MetalMaskToggle: 0
     - _NegativeFade: 1
     - _OuterOutlineDistortionToggle: 0
-    - _OuterOutlineFade: 0
+    - _OuterOutlineFade: 0.98
     - _OuterOutlineOutlineOnlyToggle: 0
     - _OuterOutlineTextureToggle: 0
     - _OuterOutlineWidth: 0.01

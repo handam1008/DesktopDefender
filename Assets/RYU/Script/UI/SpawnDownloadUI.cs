@@ -9,6 +9,8 @@ namespace RYU.Script.UI
     public class SpawnDownloadUI : MonoBehaviour
     {
         [SerializeField] private SpawnDownloadWindow windowTemplate;
+        //창이 처음 뜨는 자리. 씬의 Download Slots 아래 빈 오브젝트 위치를 쓴다
+        [SerializeField] private RectTransform[] slots;
         private readonly Dictionary<CharacterDataSO, SpawnDownloadWindow> _windows = new();
         private readonly List<SpawnDownloadWindow> _shown = new();
         private readonly Dictionary<SpawnDownloadWindow, int> _slots = new();
@@ -39,8 +41,7 @@ namespace RYU.Script.UI
                 while (_shown.Exists(shown => _slots[shown] == slot)) slot++;
                 _slots[window] = slot;
                 _shown.Add(window);
-                Vector2 start = ((RectTransform)windowTemplate.transform).anchoredPosition;
-                ((RectTransform)window.transform).anchoredPosition = start - new Vector2(slot / 5 * 548f, slot % 5 * 136f);
+                window.transform.position = slots[slot % slots.Length].position;
             }
             window.Begin(data, endTime);
         }

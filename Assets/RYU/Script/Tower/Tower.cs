@@ -19,8 +19,12 @@ namespace RYU.Script.Tower
             HpCompo.OnDeath += TowerDead;
         }
 
+        //스테이지(적 타워)가 켜질 때 알린다. Mac 독이 이 스테이지의 적 아이콘으로 바뀐다
+        public static event System.Action<StageSO> StageStarted;
+
         private void OnEnable()
         {
+            StageStarted?.Invoke(stage);
             HpCompo.Init(stage.towerHp, UnitSo);
             ServiceLocator.Get<IStorageService>()?.SetMaxStorage(stage.maxStorage);
             _canCreate = true;
