@@ -1,4 +1,5 @@
 using JetBrains.Annotations;
+using System;
 using System.Threading;
 using System.Threading.Tasks;
 using Unity.VisualScripting;
@@ -48,8 +49,15 @@ public class TutorialRunner
                     //클릭해서 종료하는 경우 클릭을 할떄까지 입력을 기다린후에 다음 코드를 실행한다.
             }
         }
+        catch(OperationCanceledException)
+        when(delayCts.IsCancellationRequested)
+        {
+
+        }
         finally
         {
+            delayCts.Dispose();
+            delayCts = null;
             view.Hide();
         }
     }
