@@ -62,6 +62,7 @@ public class GachaFileSelectionMoudule : MonoBehaviour, IGachaEnterModule, IGach
 
     public void Exit()
     {
-        _unzipWindow.SetActive(false);
+        //압축해제창이 살짝 커졌다가 튕기듯 작아지고 꺼짐 (끝나면 알아서 SetActive(false))
+        _ = GachaPresentationFx.Instance.PlayWindowBounceOut(_unzipWindow.transform);
     }
 }

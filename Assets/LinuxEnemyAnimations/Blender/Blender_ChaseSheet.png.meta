@@ -1,0 +1,754 @@
+fileFormatVersion: 2
+guid: c5c8e09f95f352b680a7f03d047de550
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3483250708243356906
+    second: Blender_Chase_000
+  - first:
+      213: 7843982277615975517
+    second: Blender_Chase_001
+  - first:
+      213: 5383824054864281613
+    second: Blender_Chase_002
+  - first:
+      213: 5009962334901781756
+    second: Blender_Chase_003
+  - first:
+      213: 1667412111462586612
+    second: Blender_Chase_004
+  - first:
+      213: 5535075518193745114
+    second: Blender_Chase_005
+  - first:
+      213: 4755745621307325194
+    second: Blender_Chase_006
+  - first:
+      213: 5118445865583250146
+    second: Blender_Chase_007
+  - first:
+      213: 9089870614329625292
+    second: Blender_Chase_008
+  - first:
+      213: 7213226057421832475
+    second: Blender_Chase_009
+  - first:
+      213: 6746437818475031710
+    second: Blender_Chase_010
+  - first:
+      213: 6609084417321528159
+    second: Blender_Chase_011
+  - first:
+      213: 145431352642015733
+    second: Blender_Chase_012
+  - first:
+      213: 1380560139629535043
+    second: Blender_Chase_013
+  - first:
+      213: 8248530326776813715
+    second: Blender_Chase_014
+  - first:
+      213: 5911657181780257751
+    second: Blender_Chase_015
+  - first:
+      213: 4078768491329736209
+    second: Blender_Chase_016
+  - first:
+      213: 8033795519489906453
+    second: Blender_Chase_017
+  - first:
+      213: 8468362853150966147
+    second: Blender_Chase_018
+  - first:
+      213: 2254922780250824639
+    second: Blender_Chase_019
+  - first:
+      213: 5248777139886726591
+    second: Blender_Chase_020
+  - first:
+      213: 4002100065873903237
+    second: Blender_Chase_021
+  - first:
+      213: 8853894037705667065
+    second: Blender_Chase_022
+  - first:
+      213: 6349587065076487091
+    second: Blender_Chase_023
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 56
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Blender_Chase_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 525
+        width: 278
+        height: 75
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aec1978601ef65030000000000000000
+      internalID: 3483250708243356906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blender_Chase_001
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 525
+        width: 278
+        height: 75
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5c72c1825c6bdc60000000000000000
+      internalID: 7843982277615975517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blender_Chase_002
+      rect:
+        serializedVersion: 2
+        x: 556
+        y: 525
+        width: 278
+        height: 75
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d008363047f27ba40000000000000000
+      internalID: 5383824054864281613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blender_Chase_003
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 450
+        width: 278
+        height: 75
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf448ed1336f68540000000000000000
+      internalID: 5009962334901781756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blender_Chase_004
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 450
+        width: 278
+        height: 75
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f859e52b76d32710000000000000000
+      internalID: 1667412111462586612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blender_Chase_005
+      rect:
+        serializedVersion: 2
+        x: 556
+        y: 450
+        width: 278
+        height: 75
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adc36e29bd980dc40000000000000000
+      internalID: 5535075518193745114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blender_Chase_006
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 375
+        width: 278
+        height: 75
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0b7420127dcff140000000000000000
+      internalID: 4755745621307325194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blender_Chase_007
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 375
+        width: 278
+        height: 75
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ea0824656f580740000000000000000
+      internalID: 5118445865583250146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blender_Chase_008
+      rect:
+        serializedVersion: 2
+        x: 556
+        y: 375
+        width: 278
+        height: 75
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cca016dd925b52e70000000000000000
+      internalID: 9089870614329625292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blender_Chase_009
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 300
+        width: 278
+        height: 75
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b114835c1e68a1460000000000000000
+      internalID: 7213226057421832475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blender_Chase_010
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 300
+        width: 278
+        height: 75
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9c2775a37920ad50000000000000000
+      internalID: 6746437818475031710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blender_Chase_011
+      rect:
+        serializedVersion: 2
+        x: 556
+        y: 300
+        width: 278
+        height: 75
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5be409d24f28bb50000000000000000
+      internalID: 6609084417321528159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blender_Chase_012
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 225
+        width: 278
+        height: 75
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f19e617b0da40200000000000000000
+      internalID: 145431352642015733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blender_Chase_013
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 225
+        width: 278
+        height: 75
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34f9ea9e12cb82310000000000000000
+      internalID: 1380560139629535043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blender_Chase_014
+      rect:
+        serializedVersion: 2
+        x: 556
+        y: 225
+        width: 278
+        height: 75
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 398919e21aaa87270000000000000000
+      internalID: 8248530326776813715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blender_Chase_015
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 150
+        width: 278
+        height: 75
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7db26e1b2ec6a0250000000000000000
+      internalID: 5911657181780257751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blender_Chase_016
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 150
+        width: 278
+        height: 75
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11ec3c62552ba9830000000000000000
+      internalID: 4078768491329736209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blender_Chase_017
+      rect:
+        serializedVersion: 2
+        x: 556
+        y: 150
+        width: 278
+        height: 75
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5171259c576cd7f60000000000000000
+      internalID: 8033795519489906453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blender_Chase_018
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 75
+        width: 278
+        height: 75
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3814d2bc52ba58570000000000000000
+      internalID: 8468362853150966147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blender_Chase_019
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 75
+        width: 278
+        height: 75
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbf59c052581b4f10000000000000000
+      internalID: 2254922780250824639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blender_Chase_020
+      rect:
+        serializedVersion: 2
+        x: 556
+        y: 75
+        width: 278
+        height: 75
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbd9320eff667d840000000000000000
+      internalID: 5248777139886726591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blender_Chase_021
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 278
+        height: 75
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58e3bfd4ec05a8730000000000000000
+      internalID: 4002100065873903237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blender_Chase_022
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 0
+        width: 278
+        height: 75
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f13564a7b95fda70000000000000000
+      internalID: 8853894037705667065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blender_Chase_023
+      rect:
+        serializedVersion: 2
+        x: 556
+        y: 0
+        width: 278
+        height: 75
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b39c4c4bc34e1850000000000000000
+      internalID: 6349587065076487091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: b9cdb4cd3ea754d38721ce7b31b13758
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Blender_Chase_000: 3483250708243356906
+      Blender_Chase_001: 7843982277615975517
+      Blender_Chase_002: 5383824054864281613
+      Blender_Chase_003: 5009962334901781756
+      Blender_Chase_004: 1667412111462586612
+      Blender_Chase_005: 5535075518193745114
+      Blender_Chase_006: 4755745621307325194
+      Blender_Chase_007: 5118445865583250146
+      Blender_Chase_008: 9089870614329625292
+      Blender_Chase_009: 7213226057421832475
+      Blender_Chase_010: 6746437818475031710
+      Blender_Chase_011: 6609084417321528159
+      Blender_Chase_012: 145431352642015733
+      Blender_Chase_013: 1380560139629535043
+      Blender_Chase_014: 8248530326776813715
+      Blender_Chase_015: 5911657181780257751
+      Blender_Chase_016: 4078768491329736209
+      Blender_Chase_017: 8033795519489906453
+      Blender_Chase_018: 8468362853150966147
+      Blender_Chase_019: 2254922780250824639
+      Blender_Chase_020: 5248777139886726591
+      Blender_Chase_021: 4002100065873903237
+      Blender_Chase_022: 8853894037705667065
+      Blender_Chase_023: 6349587065076487091
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
