@@ -143,9 +143,9 @@ GameObject:
   - component: {fileID: 5695448373054272143}
   - component: {fileID: 2296123503213925902}
   - component: {fileID: 3785844500768781335}
-  m_Layer: 7
+  m_Layer: 6
   m_Name: Eggzip
-  m_TagString: Untagged
+  m_TagString: Character
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
