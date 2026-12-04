@@ -1,14 +1,32 @@
+using System;
 using UnityEngine;
 
 public class FerrisUnit : AbstractUnit
 {
-    protected override void Awake()
+    [NonSerialized] public bool nowholding;
+    public GameObject windowSpawnRange;
+    private float timer;
+
+    private void FixedUpdate()
     {
-        base.Awake();
+        if (target == null) nowholding = false;
+
+
+        if(nowholding && target != null)
+        {
+            timer += 0.2f;
+            target.transform.position = new Vector2(transform.position.x, transform.position.y + 4);
+            if(timer >= 0.8f)
+            {
+                UnitSo.moveSpeed *= 1;
+            }
+        }
     }
 
-    protected override void Update()
+    private void OnDisable()
     {
-        base.Update();
+        UnitSo.moveSpeed = Mathf.Abs(UnitSo.moveSpeed);
     }
 }
+
+

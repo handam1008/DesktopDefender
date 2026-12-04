@@ -1,0 +1,2548 @@
+fileFormatVersion: 2
+guid: 25ba7f456a0a552f84e9260c2b4756e3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 404903011808651537
+    second: Ferris_Attack_000
+  - first:
+      213: 2117635192055201803
+    second: Ferris_Attack_001
+  - first:
+      213: 5023484607349321822
+    second: Ferris_Attack_002
+  - first:
+      213: 7532544964595605707
+    second: Ferris_Attack_003
+  - first:
+      213: 4672222193242051745
+    second: Ferris_Attack_004
+  - first:
+      213: 2318686776616628375
+    second: Ferris_Attack_005
+  - first:
+      213: 2164374862720255471
+    second: Ferris_Attack_006
+  - first:
+      213: 7050367498105735813
+    second: Ferris_Attack_007
+  - first:
+      213: 5905469275589411552
+    second: Ferris_Attack_008
+  - first:
+      213: 7803694420128780455
+    second: Ferris_Attack_009
+  - first:
+      213: 7037427947935855768
+    second: Ferris_Attack_010
+  - first:
+      213: 5805811840756733010
+    second: Ferris_Attack_011
+  - first:
+      213: 1965421853464527398
+    second: Ferris_Attack_012
+  - first:
+      213: 1582243194014007995
+    second: Ferris_Attack_013
+  - first:
+      213: 2856868142365507935
+    second: Ferris_Attack_014
+  - first:
+      213: 3284084299915768871
+    second: Ferris_Attack_015
+  - first:
+      213: 4828928857823035293
+    second: Ferris_Attack_016
+  - first:
+      213: 4730086127621344461
+    second: Ferris_Attack_017
+  - first:
+      213: 4197041603392897885
+    second: Ferris_Attack_018
+  - first:
+      213: 941248774012756671
+    second: Ferris_Attack_019
+  - first:
+      213: 5527747363595528317
+    second: Ferris_Attack_020
+  - first:
+      213: 130521024344191374
+    second: Ferris_Attack_021
+  - first:
+      213: 6998323348268145271
+    second: Ferris_Attack_022
+  - first:
+      213: 1969057275021901906
+    second: Ferris_Attack_023
+  - first:
+      213: 8225685314396860101
+    second: Ferris_Attack_024
+  - first:
+      213: 2608121710193509905
+    second: Ferris_Attack_025
+  - first:
+      213: 2252683897680942237
+    second: Ferris_Attack_026
+  - first:
+      213: 1704956909816598487
+    second: Ferris_Attack_027
+  - first:
+      213: 660171737980959240
+    second: Ferris_Attack_028
+  - first:
+      213: 1076569573731572073
+    second: Ferris_Attack_029
+  - first:
+      213: 7474573153804337673
+    second: Ferris_Attack_030
+  - first:
+      213: 117391083982150194
+    second: Ferris_Attack_031
+  - first:
+      213: 8765016579771501345
+    second: Ferris_Attack_032
+  - first:
+      213: 5010311175485567731
+    second: Ferris_Attack_033
+  - first:
+      213: 6193097674465256680
+    second: Ferris_Attack_034
+  - first:
+      213: 6446418298284899728
+    second: Ferris_Attack_035
+  - first:
+      213: 2213935594777870873
+    second: Ferris_Attack_036
+  - first:
+      213: 1237940468318279555
+    second: Ferris_Attack_037
+  - first:
+      213: 3710298222436553714
+    second: Ferris_Attack_038
+  - first:
+      213: 1550223430013835730
+    second: Ferris_Attack_039
+  - first:
+      213: 4842038384398375455
+    second: Ferris_Attack_040
+  - first:
+      213: 3223408381588690129
+    second: Ferris_Attack_041
+  - first:
+      213: 8829337784419723159
+    second: Ferris_Attack_042
+  - first:
+      213: 587905396586074949
+    second: Ferris_Attack_043
+  - first:
+      213: 1884816033023432059
+    second: Ferris_Attack_044
+  - first:
+      213: 2512444660859972780
+    second: Ferris_Attack_045
+  - first:
+      213: 814057305466047161
+    second: Ferris_Attack_046
+  - first:
+      213: 8580696428360938266
+    second: Ferris_Attack_047
+  - first:
+      213: 1442875445596882649
+    second: Ferris_Attack_048
+  - first:
+      213: 2361748522410331971
+    second: Ferris_Attack_049
+  - first:
+      213: 3507708020627480789
+    second: Ferris_Attack_050
+  - first:
+      213: 487634000741226751
+    second: Ferris_Attack_051
+  - first:
+      213: 5673854971060369347
+    second: Ferris_Attack_052
+  - first:
+      213: 3843194197582558645
+    second: Ferris_Attack_053
+  - first:
+      213: 5168095484193976068
+    second: Ferris_Attack_054
+  - first:
+      213: 1122382018763619494
+    second: Ferris_Attack_055
+  - first:
+      213: 5861857585547630062
+    second: Ferris_Attack_056
+  - first:
+      213: 2264631763597963573
+    second: Ferris_Attack_057
+  - first:
+      213: 7471988582477954395
+    second: Ferris_Attack_058
+  - first:
+      213: 8052910092674878270
+    second: Ferris_Attack_059
+  - first:
+      213: 8248394003609279455
+    second: Ferris_Attack_060
+  - first:
+      213: 2685820266881788041
+    second: Ferris_Attack_061
+  - first:
+      213: 3367820098762114988
+    second: Ferris_Attack_062
+  - first:
+      213: 8043800607942089322
+    second: Ferris_Attack_063
+  - first:
+      213: 1377733175821923713
+    second: Ferris_Attack_064
+  - first:
+      213: 4867619546025114101
+    second: Ferris_Attack_065
+  - first:
+      213: 6516186939615387821
+    second: Ferris_Attack_066
+  - first:
+      213: 714141434000566704
+    second: Ferris_Attack_067
+  - first:
+      213: 5842746089135091880
+    second: Ferris_Attack_068
+  - first:
+      213: 7005166295124473936
+    second: Ferris_Attack_069
+  - first:
+      213: 5977188461732473572
+    second: Ferris_Attack_070
+  - first:
+      213: 7203176159991827488
+    second: Ferris_Attack_071
+  - first:
+      213: 1790248942099693325
+    second: Ferris_Attack_072
+  - first:
+      213: 4737169346377259197
+    second: Ferris_Attack_073
+  - first:
+      213: 6614871393959932587
+    second: Ferris_Attack_074
+  - first:
+      213: 6375500997196982728
+    second: Ferris_Attack_075
+  - first:
+      213: 1139705386411216625
+    second: Ferris_Attack_076
+  - first:
+      213: 5442377546447891399
+    second: Ferris_Attack_077
+  - first:
+      213: 3339927073685156768
+    second: Ferris_Attack_078
+  - first:
+      213: 475123417576428042
+    second: Ferris_Attack_079
+  - first:
+      213: 8158092677870932381
+    second: Ferris_Attack_080
+  - first:
+      213: 4766406085776085363
+    second: Ferris_Attack_081
+  - first:
+      213: 4884243957702430928
+    second: Ferris_Attack_082
+  - first:
+      213: 7346775800165167829
+    second: Ferris_Attack_083
+  - first:
+      213: 4693059067464758356
+    second: Ferris_Attack_084
+  - first:
+      213: 4848815926939986929
+    second: Ferris_Attack_085
+  - first:
+      213: 8092471250574602683
+    second: Ferris_Attack_086
+  - first:
+      213: 3440993428006734305
+    second: Ferris_Attack_087
+  - first:
+      213: 2780310714480084354
+    second: Ferris_Attack_088
+  - first:
+      213: 6702482976958154715
+    second: Ferris_Attack_089
+  - first:
+      213: 5271844253001687143
+    second: Ferris_Attack_090
+  - first:
+      213: 1538983689348415893
+    second: Ferris_Attack_091
+  - first:
+      213: 4206763206078759440
+    second: Ferris_Attack_092
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 56
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Ferris_Attack_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1140
+        width: 208
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 119275bd4218e9500000000000000000
+      internalID: 404903011808651537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ferris_Attack_001
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 1140
+        width: 208
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b00015accf9536d10000000000000000
+      internalID: 2117635192055201803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ferris_Attack_002
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 1140
+        width: 208
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e50f2b382a007b540000000000000000
+      internalID: 5023484607349321822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ferris_Attack_003
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 1140
+        width: 208
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc0e0657cb9f88860000000000000000
+      internalID: 7532544964595605707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ferris_Attack_004
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 1140
+        width: 208
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a493eb845117d040000000000000000
+      internalID: 4672222193242051745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ferris_Attack_005
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 1140
+        width: 208
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79031a1a651ad2020000000000000000
+      internalID: 2318686776616628375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ferris_Attack_006
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1064
+        width: 208
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe5c9356877690e10000000000000000
+      internalID: 2164374862720255471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ferris_Attack_007
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 1064
+        width: 208
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58a4d8492efe7d160000000000000000
+      internalID: 7050367498105735813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ferris_Attack_008
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 1064
+        width: 208
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e28d73840174f150000000000000000
+      internalID: 5905469275589411552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ferris_Attack_009
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 1064
+        width: 208
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a05977baba4c4c60000000000000000
+      internalID: 7803694420128780455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ferris_Attack_010
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 1064
+        width: 208
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8947f19ce67f9a160000000000000000
+      internalID: 7037427947935855768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ferris_Attack_011
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 1064
+        width: 208
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 254df01db13629050000000000000000
+      internalID: 5805811840756733010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ferris_Attack_012
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 988
+        width: 208
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6220b8133c4964b10000000000000000
+      internalID: 1965421853464527398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ferris_Attack_013
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 988
+        width: 208
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb20c774dc145f510000000000000000
+      internalID: 1582243194014007995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ferris_Attack_014
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 988
+        width: 208
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5183db6072a5a720000000000000000
+      internalID: 2856868142365507935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ferris_Attack_015
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 988
+        width: 208
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 724baec5549639d20000000000000000
+      internalID: 3284084299915768871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ferris_Attack_016
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 988
+        width: 208
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9fbc20263dc30340000000000000000
+      internalID: 4828928857823035293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ferris_Attack_017
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 988
+        width: 208
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcc8fd1a544a4a140000000000000000
+      internalID: 4730086127621344461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ferris_Attack_018
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 912
+        width: 208
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5305c5f913ee3a30000000000000000
+      internalID: 4197041603392897885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ferris_Attack_019
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 912
+        width: 208
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb26d44e5ccff0d00000000000000000
+      internalID: 941248774012756671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ferris_Attack_020
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 912
+        width: 208
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d78a63f90f086bc40000000000000000
+      internalID: 5527747363595528317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ferris_Attack_021
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 912
+        width: 208
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8171cb1e24bfc100000000000000000
+      internalID: 130521024344191374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ferris_Attack_022
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 912
+        width: 208
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77a58dca10a0f1160000000000000000
+      internalID: 6998323348268145271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ferris_Attack_023
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 912
+        width: 208
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 250441cb82f735b10000000000000000
+      internalID: 1969057275021901906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ferris_Attack_024
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 836
+        width: 208
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cea5ce3631872270000000000000000
+      internalID: 8225685314396860101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ferris_Attack_025
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 836
+        width: 208
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 116811380e8e13420000000000000000
+      internalID: 2608121710193509905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ferris_Attack_026
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 836
+        width: 208
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d94d388d114234f10000000000000000
+      internalID: 2252683897680942237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ferris_Attack_027
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 836
+        width: 208
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7df47f6b64939a710000000000000000
+      internalID: 1704956909816598487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ferris_Attack_028
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 836
+        width: 208
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80a7b1da2b6692900000000000000000
+      internalID: 660171737980959240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ferris_Attack_029
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 836
+        width: 208
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 969934ac25eb0fe00000000000000000
+      internalID: 1076569573731572073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ferris_Attack_030
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 760
+        width: 208
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 902cd207ea40bb760000000000000000
+      internalID: 7474573153804337673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ferris_Attack_031
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 760
+        width: 208
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23add84a19e01a100000000000000000
+      internalID: 117391083982150194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ferris_Attack_032
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 760
+        width: 208
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12b80b7e32893a970000000000000000
+      internalID: 8765016579771501345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ferris_Attack_033
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 760
+        width: 208
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f2bcf4e773388540000000000000000
+      internalID: 5010311175485567731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ferris_Attack_034
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 760
+        width: 208
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e4acc1c58d42f550000000000000000
+      internalID: 6193097674465256680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ferris_Attack_035
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 760
+        width: 208
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09d79d6a947467950000000000000000
+      internalID: 6446418298284899728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ferris_Attack_036
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 684
+        width: 208
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 912045a81ba79be10000000000000000
+      internalID: 2213935594777870873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ferris_Attack_037
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 684
+        width: 208
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 387113b0c4c0e2110000000000000000
+      internalID: 1237940468318279555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ferris_Attack_038
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 684
+        width: 208
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f318174390ad7330000000000000000
+      internalID: 3710298222436553714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ferris_Attack_039
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 684
+        width: 208
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d956740fff738510000000000000000
+      internalID: 1550223430013835730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ferris_Attack_040
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 684
+        width: 208
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1a1fd2a140623340000000000000000
+      internalID: 4842038384398375455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ferris_Attack_041
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 684
+        width: 208
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d45c9e38d8dbbc20000000000000000
+      internalID: 3223408381588690129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ferris_Attack_042
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 608
+        width: 208
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 797a5426feb188a70000000000000000
+      internalID: 8829337784419723159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ferris_Attack_043
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 608
+        width: 208
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5435c05e7d8a82800000000000000000
+      internalID: 587905396586074949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ferris_Attack_044
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 608
+        width: 208
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7592532236382a10000000000000000
+      internalID: 1884816033023432059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ferris_Attack_045
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 608
+        width: 208
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caca2688b1ffdd220000000000000000
+      internalID: 2512444660859972780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ferris_Attack_046
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 608
+        width: 208
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ba8d176ecc1c4b00000000000000000
+      internalID: 814057305466047161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ferris_Attack_047
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 608
+        width: 208
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a13bae960f1c41770000000000000000
+      internalID: 8580696428360938266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ferris_Attack_048
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 532
+        width: 208
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d68fe5b29f160410000000000000000
+      internalID: 1442875445596882649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ferris_Attack_049
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 532
+        width: 208
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34f421f94cd96c020000000000000000
+      internalID: 2361748522410331971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ferris_Attack_050
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 532
+        width: 208
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d02a413cd1eda030000000000000000
+      internalID: 3507708020627480789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ferris_Attack_051
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 532
+        width: 208
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff855924a8c64c600000000000000000
+      internalID: 487634000741226751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ferris_Attack_052
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 532
+        width: 208
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c73329e8059dbe40000000000000000
+      internalID: 5673854971060369347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ferris_Attack_053
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 532
+        width: 208
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b530c5b2c4c55530000000000000000
+      internalID: 3843194197582558645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ferris_Attack_054
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 456
+        width: 208
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40faeac0673c8b740000000000000000
+      internalID: 5168095484193976068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ferris_Attack_055
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 456
+        width: 208
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6acf0badf70839f00000000000000000
+      internalID: 1122382018763619494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ferris_Attack_056
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 456
+        width: 208
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee5de76aa60895150000000000000000
+      internalID: 5861857585547630062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ferris_Attack_057
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 456
+        width: 208
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 531b25827969d6f10000000000000000
+      internalID: 2264631763597963573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ferris_Attack_058
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 456
+        width: 208
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5d7f580706d1b760000000000000000
+      internalID: 7471988582477954395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ferris_Attack_059
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 456
+        width: 208
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3b4b0a201fa1cf60000000000000000
+      internalID: 8052910092674878270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ferris_Attack_060
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 380
+        width: 208
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdbd798f4ae287270000000000000000
+      internalID: 8248394003609279455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ferris_Attack_061
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 380
+        width: 208
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 988a80a7d43f54520000000000000000
+      internalID: 2685820266881788041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ferris_Attack_062
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 380
+        width: 208
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca7032e4986ecbe20000000000000000
+      internalID: 3367820098762114988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ferris_Attack_063
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 380
+        width: 208
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6a9578f80251af60000000000000000
+      internalID: 8043800607942089322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ferris_Attack_064
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 380
+        width: 208
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 185f22c1601be1310000000000000000
+      internalID: 1377733175821923713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ferris_Attack_065
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 380
+        width: 208
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f93396ff224d8340000000000000000
+      internalID: 4867619546025114101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ferris_Attack_066
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 304
+        width: 208
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da0a0d15f752e6a50000000000000000
+      internalID: 6516186939615387821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ferris_Attack_067
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 304
+        width: 208
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b9edfcb9d329e900000000000000000
+      internalID: 714141434000566704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ferris_Attack_068
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 304
+        width: 208
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a033b3ac9a951150000000000000000
+      internalID: 5842746089135091880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ferris_Attack_069
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 304
+        width: 208
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 058fe6561a9573160000000000000000
+      internalID: 7005166295124473936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ferris_Attack_070
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 304
+        width: 208
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4eaa029cc3d33f250000000000000000
+      internalID: 5977188461732473572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ferris_Attack_071
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 304
+        width: 208
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02c00eead82d6f360000000000000000
+      internalID: 7203176159991827488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ferris_Attack_072
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 228
+        width: 208
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0ffe5d7ded38d810000000000000000
+      internalID: 1790248942099693325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ferris_Attack_073
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 228
+        width: 208
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db89fa30c6ecdb140000000000000000
+      internalID: 4737169346377259197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ferris_Attack_074
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 228
+        width: 208
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba2ffd75c7ebccb50000000000000000
+      internalID: 6614871393959932587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ferris_Attack_075
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 228
+        width: 208
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c9231bc0645a7850000000000000000
+      internalID: 6375500997196982728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ferris_Attack_076
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 228
+        width: 208
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fec3a1b20c01df00000000000000000
+      internalID: 1139705386411216625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ferris_Attack_077
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 228
+        width: 208
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cba6952b85378b40000000000000000
+      internalID: 5442377546447891399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ferris_Attack_078
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 152
+        width: 208
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a3b6b25afdc95e20000000000000000
+      internalID: 3339927073685156768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ferris_Attack_079
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 152
+        width: 208
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a02dc112b3af79600000000000000000
+      internalID: 475123417576428042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ferris_Attack_080
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 152
+        width: 208
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d91563d211e573170000000000000000
+      internalID: 8158092677870932381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ferris_Attack_081
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 152
+        width: 208
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37191fdd41da52240000000000000000
+      internalID: 4766406085776085363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ferris_Attack_082
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 152
+        width: 208
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d0933f600258c340000000000000000
+      internalID: 4884243957702430928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ferris_Attack_083
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 152
+        width: 208
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d2f7455aadf4f560000000000000000
+      internalID: 7346775800165167829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ferris_Attack_084
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 76
+        width: 208
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 454b9226b58112140000000000000000
+      internalID: 4693059067464758356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ferris_Attack_085
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 76
+        width: 208
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fba38a35647a4340000000000000000
+      internalID: 4848815926939986929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ferris_Attack_086
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 76
+        width: 208
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb17f850abb3e4070000000000000000
+      internalID: 8092471250574602683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ferris_Attack_087
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 76
+        width: 208
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e98bc6aa4dd0cf20000000000000000
+      internalID: 3440993428006734305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ferris_Attack_088
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 76
+        width: 208
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2854cc53dd5a59620000000000000000
+      internalID: 2780310714480084354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ferris_Attack_089
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 76
+        width: 208
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd781ba91c0040d50000000000000000
+      internalID: 6702482976958154715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ferris_Attack_090
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 208
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 760a95baa6a592940000000000000000
+      internalID: 5271844253001687143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ferris_Attack_091
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 0
+        width: 208
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5918bb6f2819b5510000000000000000
+      internalID: 1538983689348415893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ferris_Attack_092
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 0
+        width: 208
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0120288f8dc616a30000000000000000
+      internalID: 4206763206078759440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 4620022fc544564ca65a39dc2ba4d90c
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Ferris_Attack_000: 404903011808651537
+      Ferris_Attack_001: 2117635192055201803
+      Ferris_Attack_002: 5023484607349321822
+      Ferris_Attack_003: 7532544964595605707
+      Ferris_Attack_004: 4672222193242051745
+      Ferris_Attack_005: 2318686776616628375
+      Ferris_Attack_006: 2164374862720255471
+      Ferris_Attack_007: 7050367498105735813
+      Ferris_Attack_008: 5905469275589411552
+      Ferris_Attack_009: 7803694420128780455
+      Ferris_Attack_010: 7037427947935855768
+      Ferris_Attack_011: 5805811840756733010
+      Ferris_Attack_012: 1965421853464527398
+      Ferris_Attack_013: 1582243194014007995
+      Ferris_Attack_014: 2856868142365507935
+      Ferris_Attack_015: 3284084299915768871
+      Ferris_Attack_016: 4828928857823035293
+      Ferris_Attack_017: 4730086127621344461
+      Ferris_Attack_018: 4197041603392897885
+      Ferris_Attack_019: 941248774012756671
+      Ferris_Attack_020: 5527747363595528317
+      Ferris_Attack_021: 130521024344191374
+      Ferris_Attack_022: 6998323348268145271
+      Ferris_Attack_023: 1969057275021901906
+      Ferris_Attack_024: 8225685314396860101
+      Ferris_Attack_025: 2608121710193509905
+      Ferris_Attack_026: 2252683897680942237
+      Ferris_Attack_027: 1704956909816598487
+      Ferris_Attack_028: 660171737980959240
+      Ferris_Attack_029: 1076569573731572073
+      Ferris_Attack_030: 7474573153804337673
+      Ferris_Attack_031: 117391083982150194
+      Ferris_Attack_032: 8765016579771501345
+      Ferris_Attack_033: 5010311175485567731
+      Ferris_Attack_034: 6193097674465256680
+      Ferris_Attack_035: 6446418298284899728
+      Ferris_Attack_036: 2213935594777870873
+      Ferris_Attack_037: 1237940468318279555
+      Ferris_Attack_038: 3710298222436553714
+      Ferris_Attack_039: 1550223430013835730
+      Ferris_Attack_040: 4842038384398375455
+      Ferris_Attack_041: 3223408381588690129
+      Ferris_Attack_042: 8829337784419723159
+      Ferris_Attack_043: 587905396586074949
+      Ferris_Attack_044: 1884816033023432059
+      Ferris_Attack_045: 2512444660859972780
+      Ferris_Attack_046: 814057305466047161
+      Ferris_Attack_047: 8580696428360938266
+      Ferris_Attack_048: 1442875445596882649
+      Ferris_Attack_049: 2361748522410331971
+      Ferris_Attack_050: 3507708020627480789
+      Ferris_Attack_051: 487634000741226751
+      Ferris_Attack_052: 5673854971060369347
+      Ferris_Attack_053: 3843194197582558645
+      Ferris_Attack_054: 5168095484193976068
+      Ferris_Attack_055: 1122382018763619494
+      Ferris_Attack_056: 5861857585547630062
+      Ferris_Attack_057: 2264631763597963573
+      Ferris_Attack_058: 7471988582477954395
+      Ferris_Attack_059: 8052910092674878270
+      Ferris_Attack_060: 8248394003609279455
+      Ferris_Attack_061: 2685820266881788041
+      Ferris_Attack_062: 3367820098762114988
+      Ferris_Attack_063: 8043800607942089322
+      Ferris_Attack_064: 1377733175821923713
+      Ferris_Attack_065: 4867619546025114101
+      Ferris_Attack_066: 6516186939615387821
+      Ferris_Attack_067: 714141434000566704
+      Ferris_Attack_068: 5842746089135091880
+      Ferris_Attack_069: 7005166295124473936
+      Ferris_Attack_070: 5977188461732473572
+      Ferris_Attack_071: 7203176159991827488
+      Ferris_Attack_072: 1790248942099693325
+      Ferris_Attack_073: 4737169346377259197
+      Ferris_Attack_074: 6614871393959932587
+      Ferris_Attack_075: 6375500997196982728
+      Ferris_Attack_076: 1139705386411216625
+      Ferris_Attack_077: 5442377546447891399
+      Ferris_Attack_078: 3339927073685156768
+      Ferris_Attack_079: 475123417576428042
+      Ferris_Attack_080: 8158092677870932381
+      Ferris_Attack_081: 4766406085776085363
+      Ferris_Attack_082: 4884243957702430928
+      Ferris_Attack_083: 7346775800165167829
+      Ferris_Attack_084: 4693059067464758356
+      Ferris_Attack_085: 4848815926939986929
+      Ferris_Attack_086: 8092471250574602683
+      Ferris_Attack_087: 3440993428006734305
+      Ferris_Attack_088: 2780310714480084354
+      Ferris_Attack_089: 6702482976958154715
+      Ferris_Attack_090: 5271844253001687143
+      Ferris_Attack_091: 1538983689348415893
+      Ferris_Attack_092: 4206763206078759440
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
