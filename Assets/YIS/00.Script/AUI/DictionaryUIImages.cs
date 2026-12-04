@@ -39,7 +39,8 @@ public class DictionaryUIImages : MonoBehaviour
             if(Isowned)
             {
                 images[i].TryGetComponent<ToolTipTriiger>(out ToolTipTriiger trigger);
-                trigger.TitleText = allCharacter[i].name;
+                trigger.TitleText = allCharacter[i].Name;
+                trigger.DiscriptionText = allCharacter[i].Description;
             }
         }
 
