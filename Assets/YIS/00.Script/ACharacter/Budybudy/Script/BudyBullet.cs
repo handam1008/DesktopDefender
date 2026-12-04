@@ -9,6 +9,7 @@ public class BudyBullet : MonoBehaviour
     public event Action<BudyBullet> GetReadyToFire;
 
     private int _attackDamage;
+    private AbstractUnit _owner;
     private int _random;
     private Rigidbody2D _rigidbody2D;
 
@@ -21,8 +22,9 @@ public class BudyBullet : MonoBehaviour
 
     
 
-    public void Init(int attackdamage)
+    public void Init(int attackdamage, AbstractUnit owner)
     {
+        _owner = owner;
         _attackDamage = attackdamage;
         _random = UnityEngine.Random.Range(attackdamage - 3, attackdamage);
     }
@@ -38,13 +40,18 @@ public class BudyBullet : MonoBehaviour
         if (other.CompareTag("Character")) return;
         if (other.TryGetComponent(out AbstractUnit healthSystem))
         {
-            healthSystem.HpCompo.Damage(_random, healthSystem);
+            healthSystem.HpCompo.Damage(_random, _owner);
             Destroy(gameObject);
         }
     }
 
     public void Shoot(Transform target)
     {
+        if (target == null)
+        {
+            Destroy(gameObject);
+            return;
+        }
         Vector2 launchDir = (target.position - transform.position);
 
         _rigidbody2D.linearVelocity = launchDir * speed;

@@ -16,21 +16,22 @@ MonoBehaviour:
   sprite: {fileID: 7451975018354050946, guid: b872bd47629c592bac709af34da5c290, type: 3}
   prefab: {fileID: 6043266772044319355, guid: 77d6cf09a7157c840a382be41165238f, type: 3}
   animatorController: {fileID: 9100000, guid: b317270884d657f987c61306d4302c72, type: 2}
-  moveSpeed: 50
-  maxHp: 1000
+  moveSpeed: 2
+  maxHp: 180
   whatIsDetect:
     serializedVersion: 2
     m_Bits: 128
   unitType: 1
-  knockbackList: []
+  knockbackList:
+  - 0.5
   attackRange: 4
-  attackCoolTime: 5
+  attackCoolTime: 3.5
   attackDmg: 3
-  charcterRank: 0
+  charcterRank: 2
   number: 0
   <WhatIsStrong>k__BackingField: []
   level: 1
-  spawnStorage: 0
+  spawnStorage: 240
   attackStorage: 0
-  <Weight>k__BackingField: 0
-  spawnCoolTime: 0
+  <Weight>k__BackingField: 3.75
+  spawnCoolTime: 16

@@ -32,5 +32,5 @@ MonoBehaviour:
   level: 2
   spawnStorage: 80
   attackStorage: 1
-  <Weight>k__BackingField: 13.75
+  <Weight>k__BackingField: 11
   spawnCoolTime: 6
