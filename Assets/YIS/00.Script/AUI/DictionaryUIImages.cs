@@ -35,6 +35,12 @@ public class DictionaryUIImages : MonoBehaviour
             bool Isowned = Array.IndexOf(curCharacters, allCharacter[i]) >= 0;
 
             images[i].color = Isowned ? Color.white : Color.black;
+
+            if(Isowned)
+            {
+                images[i].TryGetComponent<ToolTipTriiger>(out ToolTipTriiger trigger);
+                trigger.TitleText = allCharacter[i].name;
+            }
         }
 
     }
