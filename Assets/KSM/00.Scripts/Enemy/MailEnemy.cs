@@ -7,12 +7,11 @@ namespace KSM._00.Scripts.Enemy
     public class MailEnemy : AbstractUnit
     {
         [SerializeField] private int count;
-
-        //x: 자기 위치부터 앞으로 닿는 거리, y: 높이 (프리팹마다 조절)
+        
         [SerializeField]private Vector2 SlamSize = new Vector2(3f, 10f);
 
         private Vector2 SlamCenter =>
-            (Vector2)transform.position + Vector2.right * (Dir * SlamSize.x * 0.5f);
+            (Vector2)transform.position + Vector2.right * (Dir * UnitSo.attackRange);
 
         protected override void Awake()
         {
