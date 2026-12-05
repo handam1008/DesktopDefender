@@ -39,9 +39,14 @@ public class GachaOwner : MonoBehaviour
 
     [SerializeField] private GameObject cutfilevfxvisual;
 
+    private const int ClicksToBreak = 4;
+
     private void Awake()
     {
         Init();
+
+        //연출(흔들림, 빛, 흰 화면 등)을 깔 캔버스 연결
+        GachaPresentationFx.Instance.Bind(cutfilevfxvisual != null ? cutfilevfxvisual.transform : null);
     }
     private void Start()
     {
@@ -171,6 +176,8 @@ public class GachaOwner : MonoBehaviour
     {
         //클릭을 입력을때까지 대기
         await finshThevfx0030.Task;
+        //화면이 완전히 하얘진 다음에 결과 화면으로 교체 (흰색이 걷히는 건 결과 모듈에서)
+        await GachaPresentationFx.Instance.FadeWhiteIn();
         //현제 모듈을 결과표시 모듈로 교체
         ChangeModule<GachaRealResultDisplayMoudule>();
     }
@@ -216,14 +223,20 @@ public class GachaOwner : MonoBehaviour
         if (isLastClick) return;
         clickcount++;
         material.SetFloat("_VibrateOffset",clickcount*5);
-        if(clickcount == 4)
+        if(clickcount == ClicksToBreak)
         {
             clickcount = 0;
             cutfilevfxvisual.SetActive(true);
             vfx0040.PlayFeedbacks();
             isLastClick = true;
             material.SetFloat("_VibrateOffset", 0);
+
+            //깨질 때: 강한 흔들림 + 파일 위치에서 빛 + 어두워진 가장자리 풀림
+            GachaPresentationFx.Instance.PlayBreak(cutfilevfxvisual.transform);
+            return;
         }
 
+        //클릭마다: 화면 흔들림 + 가장자리 조금씩 더 어두워짐
+        GachaPresentationFx.Instance.PlayClickHit(clickcount, ClicksToBreak);
     }
 }

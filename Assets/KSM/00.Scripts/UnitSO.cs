@@ -8,6 +8,7 @@ using UnityEngine;
     {
         [Header("Default Enemy Setting")]
         public string Name;
+        [TextArea]public string Description;
         public Sprite sprite;
         public GameObject prefab;   
         public RuntimeAnimatorController animatorController;

@@ -95,11 +95,15 @@ public class Gacha_probability_Manger : MonoBehaviour
         float outline = rank == CharcterRank.HIDDEN ? 0.98f : 0f;
         float glitch = rank == CharcterRank.RARE ? 1f : 0f;
 
-        foreach (var mat in new[] { bridMaterail, filematerial })
-        {
-            mat.SetFloat("_HologramFade", hologram);
-            mat.SetFloat("_OuterOutlineFade", outline);
-            mat.SetFloat("_GlitchFade", glitch);
-        }
+        SetRankEffect(filematerial, hologram, outline, glitch);
+        //압축 해제 창의 종이새는 작아서 효과가 걸리면 잘려 마우스 포인터처럼 보인다. 항상 효과 없이 둔다
+        SetRankEffect(bridMaterail, 0f, 0f, 0f);
+    }
+
+    private static void SetRankEffect(Material mat, float hologram, float outline, float glitch)
+    {
+        mat.SetFloat("_HologramFade", hologram);
+        mat.SetFloat("_OuterOutlineFade", outline);
+        mat.SetFloat("_GlitchFade", glitch);
     }
 }

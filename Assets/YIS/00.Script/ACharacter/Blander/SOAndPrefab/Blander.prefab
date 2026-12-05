@@ -142,9 +142,9 @@ GameObject:
   - component: {fileID: 7614467974538882968}
   - component: {fileID: -1662094629793049632}
   - component: {fileID: 2068248797467143538}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Blander
-  m_TagString: Untagged
+  m_TagString: Enemy
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
