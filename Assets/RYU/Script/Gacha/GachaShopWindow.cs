@@ -12,7 +12,7 @@ namespace RYU.Script.Gacha
     public class GachaShopWindow : MonoBehaviour
     {
         [SerializeField] private TextMeshProUGUI _balanceText;
-        [SerializeField] private int _drawOncePrice = 1000;
+        [SerializeField] private int _drawOncePrice = 2000;
         [SerializeField] private TextMeshProUGUI _drawOncePriceText;
         [SerializeField] private Button[] _drawButtons;
         [SerializeField] private TextMeshProUGUI _statusText;

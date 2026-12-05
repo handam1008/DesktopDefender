@@ -13,11 +13,12 @@ MonoBehaviour:
   m_Name: Dashboard
   m_EditorClassIdentifier: Assembly-CSharp::KSM._00.Scripts.EnemySO
   Name: "\uB300\uC2DC\uBCF4\uB4DC"
+  Description: 
   sprite: {fileID: 21300000, guid: d4855b9341bfc505981a2401505b13c5, type: 3}
   prefab: {fileID: 6043266772044319355, guid: f4cb728e4a3c37e4582810bee5f334d9, type: 3}
   animatorController: {fileID: 9100000, guid: abd3d067fe7605e5e038cfcb6e45b8ce, type: 2}
   moveSpeed: 8
-  maxHp: 70
+  maxHp: 250
   whatIsDetect:
     serializedVersion: 2
     m_Bits: 64
@@ -28,6 +29,7 @@ MonoBehaviour:
   - 0.2
   attackRange: 2
   attackCoolTime: 0.8
-  attackDmg: 8
+  attackDmg: 300
+  attackSound: {fileID: 11400000, guid: 6e56555a8123ab74d8bb072e3e5236e4, type: 2}
   vaccinegauge: 12
   charaterType: 0

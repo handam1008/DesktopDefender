@@ -13,11 +13,12 @@ MonoBehaviour:
   m_Name: Stickies
   m_EditorClassIdentifier: Assembly-CSharp::KSM._00.Scripts.EnemySO
   Name: "\uC2A4\uD2F0\uCEE4"
+  Description: 
   sprite: {fileID: 21300000, guid: b51fe1ca7c4c0397d721ffd87770cc4d, type: 3}
   prefab: {fileID: 6043266772044319355, guid: c6ca7ea72b321594baa0e90bfe508a00, type: 3}
   animatorController: {fileID: 9100000, guid: 9eb57660b816596d5a8194f3887b41ad, type: 2}
   moveSpeed: 2
-  maxHp: 90
+  maxHp: 150
   whatIsDetect:
     serializedVersion: 2
     m_Bits: 64
@@ -25,6 +26,7 @@ MonoBehaviour:
   knockbackList: []
   attackRange: 2
   attackCoolTime: 1.5
-  attackDmg: 30
+  attackDmg: 120
+  attackSound: {fileID: 11400000, guid: 1ba9c7b57df659c47b2e94752e51f1bc, type: 2}
   vaccinegauge: 15
   charaterType: 0

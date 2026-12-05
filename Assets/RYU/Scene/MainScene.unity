@@ -2529,7 +2529,6 @@ MonoBehaviour:
   <Attack>k__BackingField: {fileID: 11400000, guid: d2cc302880ba0d141b32777ab5c40136, type: 2}
   target: {fileID: 0}
   lastAttackTime: 0
-  unit: {fileID: 0}
 --- !u!114 &65389049
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4787,10 +4786,10 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 579289286}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 1}
-  m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 1, y: -30}
-  m_SizeDelta: {x: 2, y: 38}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &119504171
 MonoBehaviour:
@@ -5642,10 +5641,10 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 579289286}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 1}
-  m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 14, y: -30}
-  m_SizeDelta: {x: 0, y: 32}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &148278459
 MonoBehaviour:
@@ -6332,6 +6331,7 @@ GameObject:
   - component: {fileID: 177848256}
   - component: {fileID: 177848255}
   - component: {fileID: 177848254}
+  - component: {fileID: 177848257}
   m_Layer: 5
   m_Name: Close
   m_TagString: Untagged
@@ -6456,6 +6456,18 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 177848252}
   m_CullTransparentMesh: 1
+--- !u!114 &177848257
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 177848252}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d365f4c1df902284382eec46ff853145, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RYU.Script.Sound.CloseSound
 --- !u!1 &178041323
 GameObject:
   m_ObjectHideFlags: 0
@@ -7516,10 +7528,10 @@ RectTransform:
   - {fileID: 415420749}
   m_Father: {fileID: 800279859}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 1}
-  m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 52, y: -142.72}
-  m_SizeDelta: {x: 80, y: 80}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &204420033
 MonoBehaviour:
@@ -9301,6 +9313,7 @@ GameObject:
   - component: {fileID: 251005969}
   - component: {fileID: 251005968}
   - component: {fileID: 251005967}
+  - component: {fileID: 251005970}
   m_Layer: 5
   m_Name: Close
   m_TagString: Untagged
@@ -9422,6 +9435,18 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 251005965}
   m_CullTransparentMesh: 1
+--- !u!114 &251005970
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 251005965}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d365f4c1df902284382eec46ff853145, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RYU.Script.Sound.CloseSound
 --- !u!1 &254075731
 GameObject:
   m_ObjectHideFlags: 0
@@ -10718,7 +10743,7 @@ RectTransform:
   m_AnchorMin: {x: 0.5, y: 0}
   m_AnchorMax: {x: 0.5, y: 0}
   m_AnchoredPosition: {x: 0, y: 64}
-  m_SizeDelta: {x: 32, y: 88}
+  m_SizeDelta: {x: 0, y: 88}
   m_Pivot: {x: 0.5, y: 0}
 --- !u!114 &264002909
 MonoBehaviour:
@@ -11674,7 +11699,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f5b6c569dd191c445add0ab9e8902601, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RYU.Script.Apps.BgmPlayer
-  playlist: []
+  playlist:
+  - {fileID: 8300000, guid: ea8aec316db3bcc4499a7347d9c279ef, type: 3}
   playOnStart: 1
 --- !u!82 &296642000
 AudioSource:
@@ -11685,7 +11711,7 @@ AudioSource:
   m_GameObject: {fileID: 296641998}
   m_Enabled: 1
   serializedVersion: 4
-  OutputAudioMixerGroup: {fileID: 0}
+  OutputAudioMixerGroup: {fileID: -2401813935190570181, guid: 5f607a05173cfc4419f8b2595b77b5ff, type: 2}
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 0}
   m_PlayOnAwake: 1
@@ -13822,6 +13848,7 @@ GameObject:
   - component: {fileID: 354078461}
   - component: {fileID: 354078460}
   - component: {fileID: 354078459}
+  - component: {fileID: 354078462}
   m_Layer: 0
   m_Name: Close
   m_TagString: Untagged
@@ -13943,6 +13970,18 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 354078457}
   m_CullTransparentMesh: 1
+--- !u!114 &354078462
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 354078457}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d365f4c1df902284382eec46ff853145, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RYU.Script.Sound.CloseSound
 --- !u!1 &359050641
 GameObject:
   m_ObjectHideFlags: 0
@@ -14735,10 +14774,10 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 579289286}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 1}
-  m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 27, y: -30}
-  m_SizeDelta: {x: 2, y: 38}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &376649380
 MonoBehaviour:
@@ -15510,6 +15549,7 @@ GameObject:
   - component: {fileID: 396825348}
   - component: {fileID: 396825347}
   - component: {fileID: 396825346}
+  - component: {fileID: 396825349}
   m_Layer: 5
   m_Name: Close
   m_TagString: Untagged
@@ -15631,6 +15671,18 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 396825344}
   m_CullTransparentMesh: 1
+--- !u!114 &396825349
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 396825344}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d365f4c1df902284382eec46ff853145, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RYU.Script.Sound.CloseSound
 --- !u!1 &402072714
 GameObject:
   m_ObjectHideFlags: 0
@@ -22564,7 +22616,6 @@ MonoBehaviour:
   <Attack>k__BackingField: {fileID: 11400000, guid: d2cc302880ba0d141b32777ab5c40136, type: 2}
   target: {fileID: 0}
   lastAttackTime: 0
-  unit: {fileID: 0}
   stage: {fileID: 11400000, guid: 461f391c91d74b0880a7a7aee8b824ec, type: 2}
   trigger: {fileID: 2003154580}
 --- !u!114 &593800177
@@ -23811,6 +23862,7 @@ GameObject:
   - component: {fileID: 616359955}
   - component: {fileID: 616359954}
   - component: {fileID: 616359953}
+  - component: {fileID: 616359956}
   m_Layer: 5
   m_Name: Close
   m_TagString: Untagged
@@ -23932,6 +23984,18 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 616359951}
   m_CullTransparentMesh: 1
+--- !u!114 &616359956
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 616359951}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d365f4c1df902284382eec46ff853145, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RYU.Script.Sound.CloseSound
 --- !u!1 &618061752
 GameObject:
   m_ObjectHideFlags: 0
@@ -24086,7 +24150,6 @@ MonoBehaviour:
   <Attack>k__BackingField: {fileID: 11400000, guid: d2cc302880ba0d141b32777ab5c40136, type: 2}
   target: {fileID: 0}
   lastAttackTime: 0
-  unit: {fileID: 0}
 --- !u!114 &618061760
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -25273,7 +25336,6 @@ MonoBehaviour:
   <Attack>k__BackingField: {fileID: 11400000, guid: d2cc302880ba0d141b32777ab5c40136, type: 2}
   target: {fileID: 0}
   lastAttackTime: 0
-  unit: {fileID: 0}
   stage: {fileID: 11400000, guid: da62449476066ea48bc92846bd4a9409, type: 2}
   trigger: {fileID: 2003154580}
 --- !u!114 &641041342
@@ -25480,7 +25542,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -739.43896, y: -120.74048}
+  m_AnchoredPosition: {x: -739.4389, y: -120.74048}
   m_SizeDelta: {x: -1478.8776, y: -377.481}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &642865704
@@ -26202,10 +26264,10 @@ RectTransform:
   - {fileID: 1951390776}
   m_Father: {fileID: 800279859}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 1}
-  m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 52, y: -348.16}
-  m_SizeDelta: {x: 80, y: 80}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!95 &658951035
 Animator:
@@ -27708,10 +27770,10 @@ RectTransform:
   - {fileID: 2039507655}
   m_Father: {fileID: 800279859}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 1}
-  m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 52, y: -40}
-  m_SizeDelta: {x: 80, y: 80}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &689083637
 MonoBehaviour:
@@ -27994,6 +28056,7 @@ GameObject:
   - component: {fileID: 691163687}
   - component: {fileID: 691163686}
   - component: {fileID: 691163685}
+  - component: {fileID: 691163689}
   m_Layer: 5
   m_Name: Close
   m_TagString: Untagged
@@ -28131,6 +28194,18 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 691163683}
   m_CullTransparentMesh: 1
+--- !u!114 &691163689
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 691163683}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d365f4c1df902284382eec46ff853145, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RYU.Script.Sound.CloseSound
 --- !u!1 &693140654
 GameObject:
   m_ObjectHideFlags: 0
@@ -28709,7 +28784,6 @@ MonoBehaviour:
   <Attack>k__BackingField: {fileID: 11400000, guid: d2cc302880ba0d141b32777ab5c40136, type: 2}
   target: {fileID: 0}
   lastAttackTime: 0
-  unit: {fileID: 0}
 --- !u!114 &704804704
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -30322,6 +30396,7 @@ GameObject:
   - component: {fileID: 740071111}
   - component: {fileID: 740071110}
   - component: {fileID: 740071109}
+  - component: {fileID: 740071112}
   m_Layer: 5
   m_Name: Close
   m_TagString: Untagged
@@ -30443,6 +30518,18 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 740071107}
   m_CullTransparentMesh: 1
+--- !u!114 &740071112
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 740071107}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d365f4c1df902284382eec46ff853145, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RYU.Script.Sound.CloseSound
 --- !u!1 &745931708
 GameObject:
   m_ObjectHideFlags: 0
@@ -31684,7 +31771,6 @@ MonoBehaviour:
   <Attack>k__BackingField: {fileID: 11400000, guid: d2cc302880ba0d141b32777ab5c40136, type: 2}
   target: {fileID: 0}
   lastAttackTime: 0
-  unit: {fileID: 0}
   stage: {fileID: 11400000, guid: 9fb85e27652f0a742a08ef78e225790d, type: 2}
   trigger: {fileID: 2003154580}
 --- !u!114 &764392543
@@ -37597,6 +37683,7 @@ GameObject:
   - component: {fileID: 920210579}
   - component: {fileID: 920210578}
   - component: {fileID: 920210577}
+  - component: {fileID: 920210580}
   m_Layer: 5
   m_Name: Button - Close
   m_TagString: Untagged
@@ -37717,6 +37804,18 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 920210575}
   m_CullTransparentMesh: 1
+--- !u!114 &920210580
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 920210575}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d365f4c1df902284382eec46ff853145, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RYU.Script.Sound.CloseSound
 --- !u!1 &923293236
 GameObject:
   m_ObjectHideFlags: 0
@@ -42539,10 +42638,10 @@ RectTransform:
   - {fileID: 1144906710}
   m_Father: {fileID: 800279859}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 1}
-  m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 52, y: -245.44}
-  m_SizeDelta: {x: 80, y: 80}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1083443840
 MonoBehaviour:
@@ -43096,7 +43195,6 @@ MonoBehaviour:
   <Attack>k__BackingField: {fileID: 11400000, guid: d2cc302880ba0d141b32777ab5c40136, type: 2}
   target: {fileID: 0}
   lastAttackTime: 0
-  unit: {fileID: 0}
 --- !u!114 &1102080984
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -49783,7 +49881,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 962570287}
   m_HandleRect: {fileID: 962570285}
   m_Direction: 2
-  m_Value: 1
+  m_Value: 0
   m_Size: 1
   m_NumberOfSteps: 0
   m_OnValueChanged:
@@ -54729,7 +54827,6 @@ MonoBehaviour:
   <Attack>k__BackingField: {fileID: 11400000, guid: d2cc302880ba0d141b32777ab5c40136, type: 2}
   target: {fileID: 0}
   lastAttackTime: 0
-  unit: {fileID: 0}
 --- !u!114 &1478080729
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -56660,6 +56757,7 @@ GameObject:
   - component: {fileID: 1528492745}
   - component: {fileID: 1528492744}
   - component: {fileID: 1528492743}
+  - component: {fileID: 1528492746}
   m_Layer: 5
   m_Name: Close
   m_TagString: Untagged
@@ -56784,6 +56882,18 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1528492741}
   m_CullTransparentMesh: 1
+--- !u!114 &1528492746
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1528492741}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d365f4c1df902284382eec46ff853145, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RYU.Script.Sound.CloseSound
 --- !u!1 &1536004036
 GameObject:
   m_ObjectHideFlags: 0
@@ -58278,7 +58388,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RYU.Script.Gacha.GachaShopWindow
   _balanceText: {fileID: 596471708}
-  _drawOncePrice: 1000
+  _drawOncePrice: 2000
   _drawOncePriceText: {fileID: 1468683637}
   _drawButtons:
   - {fileID: 326220037}
@@ -63120,10 +63230,10 @@ RectTransform:
   - {fileID: 1492658168}
   m_Father: {fileID: 579289286}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 1}
-  m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 40, y: -30}
-  m_SizeDelta: {x: 218, y: 42}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0, y: 0.5}
 --- !u!114 &1689886143
 MonoBehaviour:
@@ -64047,7 +64157,6 @@ MonoBehaviour:
   <Attack>k__BackingField: {fileID: 11400000, guid: d2cc302880ba0d141b32777ab5c40136, type: 2}
   target: {fileID: 0}
   lastAttackTime: 0
-  unit: {fileID: 0}
   stage: {fileID: 11400000, guid: ee768157bb277074e9e8b8c69538b73e, type: 2}
   trigger: {fileID: 2003154580}
 --- !u!114 &1716496295
@@ -65817,6 +65926,7 @@ GameObject:
   - component: {fileID: 1754716904}
   - component: {fileID: 1754716903}
   - component: {fileID: 1754716902}
+  - component: {fileID: 1754716905}
   m_Layer: 5
   m_Name: Close
   m_TagString: Untagged
@@ -65938,6 +66048,18 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1754716900}
   m_CullTransparentMesh: 1
+--- !u!114 &1754716905
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1754716900}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d365f4c1df902284382eec46ff853145, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RYU.Script.Sound.CloseSound
 --- !u!1 &1755377110
 GameObject:
   m_ObjectHideFlags: 0
@@ -66826,6 +66948,18 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1773259296}
   m_CullTransparentMesh: 1
+--- !u!114 &1777666494
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 10671107109}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d365f4c1df902284382eec46ff853145, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RYU.Script.Sound.CloseSound
 --- !u!1 &1783592754
 GameObject:
   m_ObjectHideFlags: 0
@@ -76309,6 +76443,54 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2012675967}
   m_CullTransparentMesh: 1
+--- !u!1 &2012930989
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2012930991}
+  - component: {fileID: 2012930990}
+  m_Layer: 0
+  m_Name: Game Sound
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &2012930990
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2012930989}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0053f7023b944554d8897c2e0b7e7cbb, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RYU.Script.Sound.GameSound
+  library: {fileID: 11400000, guid: 25212a760010bad4d934d3e0423f3365, type: 2}
+  desktopBgm: {fileID: 296641999}
+  sceneBgm: {fileID: 0}
+  resumeDelay: 4
+--- !u!4 &2012930991
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2012930989}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &2018760120
 GameObject:
   m_ObjectHideFlags: 0
@@ -80876,7 +81058,6 @@ MonoBehaviour:
   <Attack>k__BackingField: {fileID: 11400000, guid: d2cc302880ba0d141b32777ab5c40136, type: 2}
   target: {fileID: 0}
   lastAttackTime: 0
-  unit: {fileID: 0}
   stage: {fileID: 11400000, guid: ab3bb13c8d62c1445b54bb7007549fce, type: 2}
   trigger: {fileID: 2003154580}
 --- !u!114 &2141411571
@@ -81800,6 +81981,7 @@ GameObject:
   - component: {fileID: 10671107111}
   - component: {fileID: 10671107112}
   - component: {fileID: 10671107113}
+  - component: {fileID: 1777666494}
   m_Layer: 5
   m_Name: Close
   m_TagString: Untagged
@@ -91072,3 +91254,4 @@ SceneRoots:
   - {fileID: 1965458093}
   - {fileID: 62833982}
   - {fileID: 296642001}
+  - {fileID: 2012930991}

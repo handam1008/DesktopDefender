@@ -35,6 +35,7 @@ MonoBehaviour:
   attackRange: 1
   attackCoolTime: 1.5
   attackDmg: 50
+  attackSound: {fileID: 11400000, guid: a5f7bec00ca576246a2d560d2347f9f0, type: 2}
   charcterRank: 1
   number: 0
   <WhatIsStrong>k__BackingField: []

@@ -23,7 +23,10 @@ namespace RYU.Script.UI
                var obj = Instantiate(icon, transform);
                 //그림·애니메이터는 자식(Sprite)에 둔다. 위치·크기를 움직이는 애니메이션이 레이아웃 자리를 덮어쓰지 않게
                 obj.GetComponentInChildren<Image>().sprite = charcter.sprite;
-                obj.GetComponentInChildren<Animator>().runtimeAnimatorController = charcter.animatorController;
+                var animator = obj.GetComponentInChildren<Animator>();
+                animator.runtimeAnimatorController = charcter.animatorController;
+                foreach (var parameter in animator.parameters)
+                    if (parameter.name == "Wait") animator.SetBool("Wait", true);
             }
         }
 
