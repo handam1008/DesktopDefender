@@ -18,7 +18,7 @@ MonoBehaviour:
   prefab: {fileID: 6043266772044319355, guid: 8e64b64b6a445514d93cd4676976326f, type: 3}
   animatorController: {fileID: 9100000, guid: b94f716c3b83076f3f05d51dbf41e1da, type: 2}
   moveSpeed: 1
-  maxHp: 2500
+  maxHp: 200
   whatIsDetect:
     serializedVersion: 2
     m_Bits: 64
@@ -29,7 +29,7 @@ MonoBehaviour:
   - 0.2
   attackRange: 1.5
   attackCoolTime: 6
-  attackDmg: 250
+  attackDmg: 100
   attackSound: {fileID: 11400000, guid: dbde3fc9504889343b24e49431422719, type: 2}
   vaccinegauge: 150
   charaterType: 0

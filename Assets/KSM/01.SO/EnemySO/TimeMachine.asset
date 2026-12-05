@@ -21,7 +21,7 @@ MonoBehaviour:
   maxHp: 1500
   whatIsDetect:
     serializedVersion: 2
-    m_Bits: 64
+    m_Bits: 65
   unitType: 0
   knockbackList:
   - 0.8

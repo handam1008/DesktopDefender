@@ -26,7 +26,7 @@ public class GachaResultDisplayMoudule : MonoBehaviour, IGachaEnterModule, IGach
         if (vfx0030.transform is RectTransform fileRect)
             await GachaPresentationFx.Instance.PlayFileFlyIn(fileRect);
 
-        if (this == null || vfx0030 == null) return;
+        if (this == null || vfx0030 == null || !Application.isPlaying) return;
         vfx0030.PlayFeedbacks();
     }
 
