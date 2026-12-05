@@ -39,6 +39,7 @@ public class GachaFileSelectionMoudule : MonoBehaviour, IGachaEnterModule, IGach
     public async void Enter()
     {
         await Task.Delay(500);
+        if (!Application.isPlaying) return; //플레이를 끈 뒤면 편집 모드 씬을 건드리지 않음
         _vfx0010.PlayFeedbacks();
         _vfx0020.PlayFeedbacks();
     }
@@ -52,6 +53,7 @@ public class GachaFileSelectionMoudule : MonoBehaviour, IGachaEnterModule, IGach
         {
             var item = _unzipPercentPrefabs[i];
             await Task.Delay(30);
+            if (!Application.isPlaying) return;
             item.SetActive(true);
             _fileNameText.text = i == _unzipPercentPrefabs.Length - 1
                 ? _finalFileName

@@ -45,7 +45,7 @@ public class GachaRealResultDisplayMoudule : MonoBehaviour,IGachaEnterModule,IGa
 
         //하얀 화면이 0.5초 동안 걷힘
         await fx.FadeWhiteOut();
-        if (this == null) return;
+        if (this == null || !Application.isPlaying) return;
 
         //흰 화면이 걷히는 순간 등급 소리, 글자들이 다 나온 뒤 NEW/LEVEL UP 소리
         RYU.Script.Sound.GameSound.Play(lib => _rank switch
