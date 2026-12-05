@@ -13,11 +13,12 @@ MonoBehaviour:
   m_Name: Ichat
   m_EditorClassIdentifier: Assembly-CSharp::KSM._00.Scripts.EnemySO
   Name: "\uC544\uC774\uCC57"
+  Description: 
   sprite: {fileID: 21300000, guid: 08ffa14d77a9348335724db29859b813, type: 3}
   prefab: {fileID: 6043266772044319355, guid: a38c8487d4e7089439b9248c8ca49068, type: 3}
   animatorController: {fileID: 9100000, guid: 6ab92bb9152f509afe370e648c6088e1, type: 2}
   moveSpeed: 2.5
-  maxHp: 100
+  maxHp: 250
   whatIsDetect:
     serializedVersion: 2
     m_Bits: 64
@@ -25,7 +26,7 @@ MonoBehaviour:
   knockbackList: []
   attackRange: 1
   attackCoolTime: 1.5
-  attackDmg: 40
+  attackDmg: 50
   attackSound: {fileID: 11400000, guid: 707b3fbd87a10ee47bb32ee4667c5b99, type: 2}
   vaccinegauge: 10
   charaterType: 0

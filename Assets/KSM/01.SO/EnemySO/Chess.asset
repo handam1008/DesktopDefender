@@ -13,11 +13,12 @@ MonoBehaviour:
   m_Name: Chess
   m_EditorClassIdentifier: Assembly-CSharp::KSM._00.Scripts.EnemySO
   Name: "\uCCB4\uC2A4 "
+  Description: 
   sprite: {fileID: 7010042699042652842, guid: 167aec2937c55b519a343bc4f9fda551, type: 3}
   prefab: {fileID: 6043266772044319355, guid: 5a19939a6a4d8ef4f9f4105a2161137e, type: 3}
   animatorController: {fileID: 9100000, guid: eb70ae69f0585482aeaeddb3a23de12b, type: 2}
   moveSpeed: 3
-  maxHp: 600
+  maxHp: 11000
   whatIsDetect:
     serializedVersion: 2
     m_Bits: 64
@@ -28,7 +29,7 @@ MonoBehaviour:
   - 0.2
   attackRange: 4
   attackCoolTime: 2.5
-  attackDmg: 600
+  attackDmg: 3000
   attackSound: {fileID: 0}
   vaccinegauge: 30
   charaterType: 0

@@ -13,11 +13,12 @@ MonoBehaviour:
   m_Name: AutoMator
   m_EditorClassIdentifier: Assembly-CSharp::KSM._00.Scripts.EnemySO
   Name: "\uC624\uD1A0\uBA54\uC774\uD1A0"
+  Description: 
   sprite: {fileID: 21300000, guid: 8c14eacb0edbe943d0dfe3956425850a, type: 3}
   prefab: {fileID: 6043266772044319355, guid: fa923fff3e8f6524b8e4e3709b497560, type: 3}
   animatorController: {fileID: 9100000, guid: 635f6cf58164cba3e3e95a2bdb831f04, type: 2}
   moveSpeed: 1.5
-  maxHp: 200
+  maxHp: 445
   whatIsDetect:
     serializedVersion: 2
     m_Bits: 64
@@ -28,7 +29,7 @@ MonoBehaviour:
   - 0.2
   attackRange: 1
   attackCoolTime: 3.5
-  attackDmg: 50
+  attackDmg: 120
   attackSound: {fileID: 11400000, guid: f416e682879f1c94a9e5f6ffb573d39b, type: 2}
   vaccinegauge: 30
   charaterType: 0

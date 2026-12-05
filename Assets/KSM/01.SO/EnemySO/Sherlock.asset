@@ -13,6 +13,7 @@ MonoBehaviour:
   m_Name: Sherlock
   m_EditorClassIdentifier: Assembly-CSharp::KSM._00.Scripts.EnemySO
   Name: "\uC15C\uB85D"
+  Description: 
   sprite: {fileID: -8731601391877339180, guid: 4a5b80b85618ef8438181a5911a38f86, type: 3}
   prefab: {fileID: 6043266772044319355, guid: 98968ad0bb4449d43bf110613c64dfe5, type: 3}
   animatorController: {fileID: 9100000, guid: 86e01f35c3e445d4184141fe2de0cd4a, type: 2}
@@ -28,7 +29,7 @@ MonoBehaviour:
   - 0.2
   attackRange: 5.5
   attackCoolTime: 6
-  attackDmg: 0
+  attackDmg: 33
   attackSound: {fileID: 11400000, guid: 6119135c5d9227a4fa073150c0e02ebe, type: 2}
   vaccinegauge: 35
   charaterType: 0

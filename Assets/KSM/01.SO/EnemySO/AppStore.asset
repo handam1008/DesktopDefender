@@ -13,6 +13,7 @@ MonoBehaviour:
   m_Name: AppStore
   m_EditorClassIdentifier: Assembly-CSharp::KSM._00.Scripts.EnemySO
   Name: "\uC571\uC2A4\uD1A0\uC5B4"
+  Description: 
   sprite: {fileID: 21300000, guid: dcb72cfd21b3a027f796e5fe65ac80d2, type: 3}
   prefab: {fileID: 6043266772044319355, guid: 8e64b64b6a445514d93cd4676976326f, type: 3}
   animatorController: {fileID: 9100000, guid: b94f716c3b83076f3f05d51dbf41e1da, type: 2}
@@ -28,7 +29,7 @@ MonoBehaviour:
   - 0.2
   attackRange: 1.5
   attackCoolTime: 6
-  attackDmg: 40
+  attackDmg: 250
   attackSound: {fileID: 11400000, guid: dbde3fc9504889343b24e49431422719, type: 2}
   vaccinegauge: 150
   charaterType: 0
