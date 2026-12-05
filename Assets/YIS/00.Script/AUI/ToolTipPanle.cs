@@ -17,7 +17,6 @@ public class ToolTipPanle : MonoBehaviour
         if(instance == null)
         {
             instance = this;
-            DontDestroyOnLoad(gameObject);
         }
         else
         {
