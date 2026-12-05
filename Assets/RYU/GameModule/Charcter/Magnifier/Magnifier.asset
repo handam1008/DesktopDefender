@@ -13,9 +13,9 @@ MonoBehaviour:
   m_Name: Magnifier
   m_EditorClassIdentifier: Assembly-CSharp::RYU.Script.Charcter.CharacterDataSO
   Name: "\uB3CB\uBCF4\uAE30"
-  sprite: {fileID: 21300000, guid: 9652c31010733fc4ea6d50bc33b96b5d, type: 3}
+  sprite: {fileID: 21300000, guid: 512f3b7425ec42e45aea6ef4a32c0d39, type: 3}
   prefab: {fileID: 0}
-  animatorController: {fileID: 0}
+  animatorController: {fileID: 9100000, guid: 733d3d9d42bfa754a89ccfc8c018a188, type: 2}
   moveSpeed: 0
   maxHp: 0
   whatIsDetect:

@@ -183,7 +183,7 @@ MonoBehaviour:
   target: {fileID: 0}
   lastAttackTime: 0
   count: 0
-  SlamSize: {x: 5.38, y: 7.22}
+  SlamSize: {x: 5.79, y: 7.22}
 --- !u!114 &4231029130915550071
 MonoBehaviour:
   m_ObjectHideFlags: 0

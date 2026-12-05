@@ -33,6 +33,14 @@ public class TutorialView : MonoBehaviour
     public bool isStepCompleted;
 
     private int parameters = Animator.StringToHash("Talking");  
+
+    //강아지(안내 캐릭터)는 안내 중일 때만 보인다
+    private void Awake() => SetGuideVisible(false);
+
+    private void SetGuideVisible(bool isVisible)
+    {
+        if (animator != null && animator.TryGetComponent(out Image guide)) guide.enabled = isVisible;
+    }
     public void SetContent(TutorialData data)
     {
         isTextCompleted = false;
@@ -164,6 +172,7 @@ public class TutorialView : MonoBehaviour
         //mmf_player확대 연출
 
         animator.SetBool(parameters, true);
+        SetGuideVisible(true);
     }
 
     
@@ -182,6 +191,7 @@ public class TutorialView : MonoBehaviour
         //가챠버튼 끄기
 
         animator.SetBool(parameters, false);
+        SetGuideVisible(false);
     }
     //이렇게 HIde,Show를 묶는 이유는 Runner에 다양한 형태에 Hide,Show를 호출할빠에 이렇게 묶어서 호출하는 것이 더 효율적이라고 생각해서 이다.
 }

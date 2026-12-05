@@ -46,6 +46,7 @@ public class GachaFileSelectionMoudule : MonoBehaviour, IGachaEnterModule, IGach
     public async void Play()
     {
         float timer = 0;
+        RYU.Script.Sound.GameSound.Play(lib => lib.gachaInstall);
 
         for (int i = 0; i < _unzipPercentPrefabs.Length; i++)
         {
