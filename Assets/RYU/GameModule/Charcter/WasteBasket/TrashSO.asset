@@ -13,6 +13,14 @@ MonoBehaviour:
   m_Name: TrashSO
   m_EditorClassIdentifier: Assembly-CSharp::RYU.Script.Charcter.CharacterDataSO
   Name: "\uD734\uC9C0\uD1B5"
+  Description: "\uC708\uB3C4\uC6B0 \uD734\uC9C0\uD1B5\uC740 1995\uB144\uC5D0 \uB4F1\uC7A5\uD55C
+    \uAE30\uBCF8 \uAE30\uB2A5\uC73C\uB85C, \uC0AD\uC81C\uD55C \uD30C\uC77C\uC744
+    \uC784\uC2DC\uB85C \uBCF4\uAD00\uD558\uACE0 \uB2E4\uC2DC \uBCF5\uAD6C\uD560 \uC218
+    \uC788\uAC8C \uD574\uC900\uB2E4. \uC0AC\uC2E4 1983\uB144 \uC560\uD50C \uB9AC\uC0AC\uC5D0\uB3C4
+    \uBE44\uC2B7\uD55C \uAE30\uB2A5\uC774 \uC788\uC5C8\uB294\uB370, \uB2F9\uC2DC
+    \uAC1C\uBC1C\uC790\uB4E4\uC740 \uD734\uC9C0\uD1B5\uC774\uB77C\uB294 \uAC83\uC744
+    \uC54C\uC544\uBCF4\uAE30 \uC27D\uAC8C \uD558\uB824\uACE0 \uC8FC\uBCC0\uC5D0 \uB0A0\uC544\uB2E4\uB2C8\uB294
+    \uD30C\uB9AC\uAE4C\uC9C0 \uADF8\uB824 \uB123\uC5C8\uB2E4\uACE0 \uD55C\uB2E4."
   sprite: {fileID: 21300000, guid: 5d2d4252eae31dc4ab8f344b2a23c437, type: 3}
   prefab: {fileID: 5765712201375209696, guid: ea8f04771484c534ab9ae2906a6abede, type: 3}
   animatorController: {fileID: 9100000, guid: dbac625a0c1e7284b8289507f31daf59, type: 2}

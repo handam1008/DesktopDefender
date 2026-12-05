@@ -8,11 +8,11 @@ namespace KSM._00.Scripts.Enemy
     {
         [SerializeField] private int count;
 
-        //내려찍기 범위: 자기 위치부터 사거리 끝까지 (긴 준비 동작 동안 다가온 적도 맞는다)
-        private Vector2 SlamSize => new Vector2(UnitSo.attackRange, 3f);
+        //x: 자기 위치부터 앞으로 닿는 거리, y: 높이 (프리팹마다 조절)
+        [SerializeField]private Vector2 SlamSize = new Vector2(3f, 10f);
 
         private Vector2 SlamCenter =>
-            (Vector2)transform.position + Vector2.right * (Dir * UnitSo.attackRange * 0.5f);
+            (Vector2)transform.position + Vector2.right * (Dir * SlamSize.x * 0.5f);
 
         protected override void Awake()
         {

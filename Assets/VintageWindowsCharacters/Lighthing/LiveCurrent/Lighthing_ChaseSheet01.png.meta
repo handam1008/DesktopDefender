@@ -1,0 +1,2002 @@
+fileFormatVersion: 2
+guid: 865f3ca39fe65853800d7eaff7b5191c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8544165272462458456
+    second: Lighthing_Chase_000
+  - first:
+      213: 7705075811663496211
+    second: Lighthing_Chase_001
+  - first:
+      213: 2108247013753073520
+    second: Lighthing_Chase_002
+  - first:
+      213: 5095739403406891311
+    second: Lighthing_Chase_003
+  - first:
+      213: 3519293987884685091
+    second: Lighthing_Chase_004
+  - first:
+      213: 669641213735425847
+    second: Lighthing_Chase_005
+  - first:
+      213: 3301278586027368230
+    second: Lighthing_Chase_006
+  - first:
+      213: 5440301921245857921
+    second: Lighthing_Chase_007
+  - first:
+      213: 9160149341261006305
+    second: Lighthing_Chase_008
+  - first:
+      213: 8134137608767792544
+    second: Lighthing_Chase_009
+  - first:
+      213: 6757631769472834211
+    second: Lighthing_Chase_010
+  - first:
+      213: 8182601575408446437
+    second: Lighthing_Chase_011
+  - first:
+      213: 6759815244070943066
+    second: Lighthing_Chase_012
+  - first:
+      213: 1933249907024455087
+    second: Lighthing_Chase_013
+  - first:
+      213: 6677002519815475148
+    second: Lighthing_Chase_014
+  - first:
+      213: 3531732880202878372
+    second: Lighthing_Chase_015
+  - first:
+      213: 4100774723437105027
+    second: Lighthing_Chase_016
+  - first:
+      213: 5228324882537552345
+    second: Lighthing_Chase_017
+  - first:
+      213: 8903996051736428326
+    second: Lighthing_Chase_018
+  - first:
+      213: 5471671579317515761
+    second: Lighthing_Chase_019
+  - first:
+      213: 4168231381378886885
+    second: Lighthing_Chase_020
+  - first:
+      213: 5217030530877121838
+    second: Lighthing_Chase_021
+  - first:
+      213: 5606212156764794319
+    second: Lighthing_Chase_022
+  - first:
+      213: 3539675226033092963
+    second: Lighthing_Chase_023
+  - first:
+      213: 7871283513159764888
+    second: Lighthing_Chase_024
+  - first:
+      213: 2860028813445387894
+    second: Lighthing_Chase_025
+  - first:
+      213: 191114747143321970
+    second: Lighthing_Chase_026
+  - first:
+      213: 2814161055772153550
+    second: Lighthing_Chase_027
+  - first:
+      213: 8284257590023229956
+    second: Lighthing_Chase_028
+  - first:
+      213: 9026337058649304079
+    second: Lighthing_Chase_029
+  - first:
+      213: 5680290096482439035
+    second: Lighthing_Chase_030
+  - first:
+      213: 1833875821110377259
+    second: Lighthing_Chase_031
+  - first:
+      213: 63630833699627081
+    second: Lighthing_Chase_032
+  - first:
+      213: 8051235731918190939
+    second: Lighthing_Chase_033
+  - first:
+      213: 2172513299062280010
+    second: Lighthing_Chase_034
+  - first:
+      213: 4946019358576990188
+    second: Lighthing_Chase_035
+  - first:
+      213: 6089101718721419306
+    second: Lighthing_Chase_036
+  - first:
+      213: 8096157808442503753
+    second: Lighthing_Chase_037
+  - first:
+      213: 4762997578134268830
+    second: Lighthing_Chase_038
+  - first:
+      213: 2154253819208539330
+    second: Lighthing_Chase_039
+  - first:
+      213: 3646925412994739381
+    second: Lighthing_Chase_040
+  - first:
+      213: 8600716594195215772
+    second: Lighthing_Chase_041
+  - first:
+      213: 9171638914883211784
+    second: Lighthing_Chase_042
+  - first:
+      213: 1440778003986453492
+    second: Lighthing_Chase_043
+  - first:
+      213: 1629790429647804789
+    second: Lighthing_Chase_044
+  - first:
+      213: 955887325534826837
+    second: Lighthing_Chase_045
+  - first:
+      213: 5406065404566969371
+    second: Lighthing_Chase_046
+  - first:
+      213: 2194766119085065084
+    second: Lighthing_Chase_047
+  - first:
+      213: 7902514128271699664
+    second: Lighthing_Chase_048
+  - first:
+      213: 2751489871261135972
+    second: Lighthing_Chase_049
+  - first:
+      213: 8203292494887606461
+    second: Lighthing_Chase_050
+  - first:
+      213: 6516918182517627234
+    second: Lighthing_Chase_051
+  - first:
+      213: 3544322203973688564
+    second: Lighthing_Chase_052
+  - first:
+      213: 6900510142781367393
+    second: Lighthing_Chase_053
+  - first:
+      213: 2252955214329561225
+    second: Lighthing_Chase_054
+  - first:
+      213: 654748721675829824
+    second: Lighthing_Chase_055
+  - first:
+      213: 9075332921311467664
+    second: Lighthing_Chase_056
+  - first:
+      213: 1055510096144410129
+    second: Lighthing_Chase_057
+  - first:
+      213: 3285855349822609112
+    second: Lighthing_Chase_058
+  - first:
+      213: 687986461775066103
+    second: Lighthing_Chase_059
+  - first:
+      213: 3674016358310355423
+    second: Lighthing_Chase_060
+  - first:
+      213: 3925340208061491502
+    second: Lighthing_Chase_061
+  - first:
+      213: 2179329397948009851
+    second: Lighthing_Chase_062
+  - first:
+      213: 8383921506522422221
+    second: Lighthing_Chase_063
+  - first:
+      213: 3719557184572564984
+    second: Lighthing_Chase_064
+  - first:
+      213: 1798112869243655902
+    second: Lighthing_Chase_065
+  - first:
+      213: 1281786220642961871
+    second: Lighthing_Chase_066
+  - first:
+      213: 5213693289156529471
+    second: Lighthing_Chase_067
+  - first:
+      213: 3903686266793198218
+    second: Lighthing_Chase_068
+  - first:
+      213: 7644919110390887857
+    second: Lighthing_Chase_069
+  - first:
+      213: 1814404345097131857
+    second: Lighthing_Chase_070
+  - first:
+      213: 1229255936118917943
+    second: Lighthing_Chase_071
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 64
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Lighthing_Chase_000
+      rect:
+        serializedVersion: 2
+        x: 1346
+        y: 0
+        width: 65
+        height: 71
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85e7a5fdb09f29670000000000000000
+      internalID: 8544165272462458456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Chase_001
+      rect:
+        serializedVersion: 2
+        x: 1411
+        y: 0
+        width: 65
+        height: 71
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31448a1a0adedea60000000000000000
+      internalID: 7705075811663496211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Chase_002
+      rect:
+        serializedVersion: 2
+        x: 1476
+        y: 0
+        width: 65
+        height: 71
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07fa7813d7ff14d10000000000000000
+      internalID: 2108247013753073520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Chase_003
+      rect:
+        serializedVersion: 2
+        x: 1188
+        y: 0
+        width: 81
+        height: 71
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2957003df3b7b640000000000000000
+      internalID: 5095739403406891311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Chase_004
+      rect:
+        serializedVersion: 2
+        x: 1559
+        y: 219
+        width: 105
+        height: 71
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 327d8086c3b07d030000000000000000
+      internalID: 3519293987884685091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Chase_005
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 0
+        width: 123
+        height: 71
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73759afc22b0b4900000000000000000
+      internalID: 669641213735425847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Chase_006
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 71
+        width: 129
+        height: 71
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62fd3c0126f70dd20000000000000000
+      internalID: 3301278586027368230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Chase_007
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 71
+        width: 127
+        height: 71
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1880cbef5c5df7b40000000000000000
+      internalID: 5440301921245857921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Chase_008
+      rect:
+        serializedVersion: 2
+        x: 782
+        y: 71
+        width: 127
+        height: 71
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e504671b436f1f70000000000000000
+      internalID: 9160149341261006305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Chase_009
+      rect:
+        serializedVersion: 2
+        x: 909
+        y: 71
+        width: 127
+        height: 71
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a5efb40f0342e070000000000000000
+      internalID: 8134137608767792544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Chase_010
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 125
+        height: 71
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3aa92567a4ee7cd50000000000000000
+      internalID: 6757631769472834211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Chase_011
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 0
+        width: 125
+        height: 71
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5eba5c097c07e8170000000000000000
+      internalID: 8182601575408446437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Chase_012
+      rect:
+        serializedVersion: 2
+        x: 1036
+        y: 71
+        width: 127
+        height: 71
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a597e124620bfcd50000000000000000
+      internalID: 6759815244070943066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Chase_013
+      rect:
+        serializedVersion: 2
+        x: 1163
+        y: 71
+        width: 127
+        height: 71
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa5ef323c8844da10000000000000000
+      internalID: 1933249907024455087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Chase_014
+      rect:
+        serializedVersion: 2
+        x: 1290
+        y: 71
+        width: 127
+        height: 71
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccf4dfd5a6a79ac50000000000000000
+      internalID: 6677002519815475148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Chase_015
+      rect:
+        serializedVersion: 2
+        x: 1417
+        y: 71
+        width: 127
+        height: 71
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ad4f06b75c330130000000000000000
+      internalID: 3531732880202878372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Chase_016
+      rect:
+        serializedVersion: 2
+        x: 1544
+        y: 71
+        width: 127
+        height: 71
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38f8e5652e0e8e830000000000000000
+      internalID: 4100774723437105027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Chase_017
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 142
+        width: 127
+        height: 73
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d99cf1a7cdbe8840000000000000000
+      internalID: 5228324882537552345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Chase_018
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 142
+        width: 125
+        height: 73
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62ffa31db39519b70000000000000000
+      internalID: 8903996051736428326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Chase_019
+      rect:
+        serializedVersion: 2
+        x: 988
+        y: 215
+        width: 121
+        height: 75
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f532dcaf484feb40000000000000000
+      internalID: 5471671579317515761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Chase_020
+      rect:
+        serializedVersion: 2
+        x: 1109
+        y: 215
+        width: 117
+        height: 75
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ec69bc6b5888d930000000000000000
+      internalID: 4168231381378886885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Chase_021
+      rect:
+        serializedVersion: 2
+        x: 1226
+        y: 215
+        width: 115
+        height: 75
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e256c4770ad966840000000000000000
+      internalID: 5217030530877121838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Chase_022
+      rect:
+        serializedVersion: 2
+        x: 1341
+        y: 215
+        width: 111
+        height: 75
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcd217be0444dcd40000000000000000
+      internalID: 5606212156764794319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Chase_023
+      rect:
+        serializedVersion: 2
+        x: 1452
+        y: 215
+        width: 107
+        height: 75
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 369f3f33dd37f1130000000000000000
+      internalID: 3539675226033092963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Chase_024
+      rect:
+        serializedVersion: 2
+        x: 803
+        y: 290
+        width: 103
+        height: 77
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89bc640c6aa6c3d60000000000000000
+      internalID: 7871283513159764888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Chase_025
+      rect:
+        serializedVersion: 2
+        x: 1009
+        y: 290
+        width: 101
+        height: 77
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6765bc08d0dd0b720000000000000000
+      internalID: 2860028813445387894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Chase_026
+      rect:
+        serializedVersion: 2
+        x: 1211
+        y: 290
+        width: 99
+        height: 77
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 279f0d699d9f6a200000000000000000
+      internalID: 191114747143321970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Chase_027
+      rect:
+        serializedVersion: 2
+        x: 1310
+        y: 290
+        width: 99
+        height: 77
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec69906f198ed0720000000000000000
+      internalID: 2814161055772153550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Chase_028
+      rect:
+        serializedVersion: 2
+        x: 906
+        y: 290
+        width: 103
+        height: 77
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4021b21e26897f270000000000000000
+      internalID: 8284257590023229956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Chase_029
+      rect:
+        serializedVersion: 2
+        x: 1409
+        y: 290
+        width: 99
+        height: 77
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0c6cb33bbdf34d70000000000000000
+      internalID: 9026337058649304079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Chase_030
+      rect:
+        serializedVersion: 2
+        x: 1110
+        y: 290
+        width: 101
+        height: 77
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7f410e4fb174de40000000000000000
+      internalID: 5680290096482439035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Chase_031
+      rect:
+        serializedVersion: 2
+        x: 698
+        y: 290
+        width: 105
+        height: 77
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2b367fc75c337910000000000000000
+      internalID: 1833875821110377259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Chase_032
+      rect:
+        serializedVersion: 2
+        x: 589
+        y: 290
+        width: 109
+        height: 77
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 940ad67f7ef02e000000000000000000
+      internalID: 63630833699627081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Chase_033
+      rect:
+        serializedVersion: 2
+        x: 478
+        y: 290
+        width: 111
+        height: 77
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b597aebad3cbbbf60000000000000000
+      internalID: 8051235731918190939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Chase_034
+      rect:
+        serializedVersion: 2
+        x: 363
+        y: 290
+        width: 115
+        height: 77
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4f4b64c551562e10000000000000000
+      internalID: 2172513299062280010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Chase_035
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 290
+        width: 119
+        height: 77
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce7df28c66ac3a440000000000000000
+      internalID: 4946019358576990188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Chase_036
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 290
+        width: 121
+        height: 77
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a285c9170c5d08450000000000000000
+      internalID: 6089101718721419306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Chase_037
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 290
+        width: 123
+        height: 77
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94278b9a1a45b5070000000000000000
+      internalID: 8096157808442503753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Chase_038
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 215
+        width: 123
+        height: 75
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9b2db6df01991240000000000000000
+      internalID: 4762997578134268830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Chase_039
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 215
+        width: 125
+        height: 75
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cc14f15f6275ed10000000000000000
+      internalID: 2154253819208539330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Chase_040
+      rect:
+        serializedVersion: 2
+        x: 373
+        y: 215
+        width: 123
+        height: 75
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bc65e3475b7c9230000000000000000
+      internalID: 3646925412994739381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Chase_041
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 215
+        width: 123
+        height: 75
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9530d28c22eb5770000000000000000
+      internalID: 8600716594195215772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Chase_042
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 215
+        width: 125
+        height: 75
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80253c9eff4384f70000000000000000
+      internalID: 9171638914883211784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Chase_043
+      rect:
+        serializedVersion: 2
+        x: 1508
+        y: 292
+        width: 127
+        height: 75
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f31fc706fbaef310000000000000000
+      internalID: 1440778003986453492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Chase_044
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 215
+        width: 123
+        height: 75
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5791d71c2cd2e9610000000000000000
+      internalID: 1629790429647804789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Chase_045
+      rect:
+        serializedVersion: 2
+        x: 742
+        y: 215
+        width: 123
+        height: 75
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5513dc3457ef34d00000000000000000
+      internalID: 955887325534826837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Chase_046
+      rect:
+        serializedVersion: 2
+        x: 865
+        y: 215
+        width: 123
+        height: 75
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1c1eb7c7d3360b40000000000000000
+      internalID: 5406065404566969371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Chase_047
+      rect:
+        serializedVersion: 2
+        x: 1129
+        y: 142
+        width: 123
+        height: 73
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c73c02d2820657e10000000000000000
+      internalID: 2194766119085065084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Chase_048
+      rect:
+        serializedVersion: 2
+        x: 379
+        y: 142
+        width: 125
+        height: 73
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dee328fabe5bad60000000000000000
+      internalID: 7902514128271699664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Chase_049
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 142
+        width: 125
+        height: 73
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 464fa9bb5714f2620000000000000000
+      internalID: 2751489871261135972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Chase_050
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 142
+        width: 125
+        height: 73
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db8576aaf03f7d170000000000000000
+      internalID: 8203292494887606461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Chase_051
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 142
+        width: 127
+        height: 73
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2695f331f8eb07a50000000000000000
+      internalID: 6516918182517627234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Chase_052
+      rect:
+        serializedVersion: 2
+        x: 754
+        y: 142
+        width: 125
+        height: 73
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fc91611446ff2130000000000000000
+      internalID: 3544322203973688564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Chase_053
+      rect:
+        serializedVersion: 2
+        x: 879
+        y: 142
+        width: 125
+        height: 73
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 164a6751a6983cf50000000000000000
+      internalID: 6900510142781367393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Chase_054
+      rect:
+        serializedVersion: 2
+        x: 1004
+        y: 142
+        width: 125
+        height: 73
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9804afca4da144f10000000000000000
+      internalID: 2252955214329561225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Chase_055
+      rect:
+        serializedVersion: 2
+        x: 1252
+        y: 142
+        width: 123
+        height: 73
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04201ac4e72261900000000000000000
+      internalID: 654748721675829824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Chase_056
+      rect:
+        serializedVersion: 2
+        x: 742
+        y: 0
+        width: 119
+        height: 71
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0989d21753f02fd70000000000000000
+      internalID: 9075332921311467664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Chase_057
+      rect:
+        serializedVersion: 2
+        x: 861
+        y: 0
+        width: 117
+        height: 71
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 116a68117dce5ae00000000000000000
+      internalID: 1055510096144410129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Chase_058
+      rect:
+        serializedVersion: 2
+        x: 978
+        y: 0
+        width: 117
+        height: 71
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d65e7d0804b99d20000000000000000
+      internalID: 3285855349822609112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Chase_059
+      rect:
+        serializedVersion: 2
+        x: 621
+        y: 0
+        width: 121
+        height: 71
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f37168ba083c8900000000000000000
+      internalID: 687986461775066103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Chase_060
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 0
+        width: 123
+        height: 71
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd12010896abcf230000000000000000
+      internalID: 3674016358310355423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Chase_061
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 0
+        width: 125
+        height: 71
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2920143f1c997630000000000000000
+      internalID: 3925340208061491502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Chase_062
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 71
+        width: 129
+        height: 71
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7dc1457a888e3e10000000000000000
+      internalID: 2179329397948009851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Chase_063
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 71
+        width: 133
+        height: 71
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcbd605b03ca95470000000000000000
+      internalID: 8383921506522422221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Chase_064
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 71
+        width: 135
+        height: 71
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f523346d858e9330000000000000000
+      internalID: 3719557184572564984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Chase_065
+      rect:
+        serializedVersion: 2
+        x: 1375
+        y: 144
+        width: 137
+        height: 71
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed69355b02e24f810000000000000000
+      internalID: 1798112869243655902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Chase_066
+      rect:
+        serializedVersion: 2
+        x: 1512
+        y: 144
+        width: 137
+        height: 71
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc90a67c6c1d9c110000000000000000
+      internalID: 1281786220642961871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Chase_067
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 71
+        width: 129
+        height: 71
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3d43045c62ca5840000000000000000
+      internalID: 5213693289156529471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Chase_068
+      rect:
+        serializedVersion: 2
+        x: 1095
+        y: 0
+        width: 93
+        height: 71
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8287ce1afdac2630000000000000000
+      internalID: 3903686266793198218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Chase_069
+      rect:
+        serializedVersion: 2
+        x: 1269
+        y: 0
+        width: 77
+        height: 71
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b5b1772d65381a60000000000000000
+      internalID: 7644919110390887857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Chase_070
+      rect:
+        serializedVersion: 2
+        x: 1541
+        y: 0
+        width: 65
+        height: 71
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1579074832f0e2910000000000000000
+      internalID: 1814404345097131857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Chase_071
+      rect:
+        serializedVersion: 2
+        x: 1606
+        y: 0
+        width: 65
+        height: 71
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73b8862d2c13f0110000000000000000
+      internalID: 1229255936118917943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 7df6abbaec8a56dcbbf0de44a84c2b21
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Lighthing_Chase_000: 8544165272462458456
+      Lighthing_Chase_001: 7705075811663496211
+      Lighthing_Chase_002: 2108247013753073520
+      Lighthing_Chase_003: 5095739403406891311
+      Lighthing_Chase_004: 3519293987884685091
+      Lighthing_Chase_005: 669641213735425847
+      Lighthing_Chase_006: 3301278586027368230
+      Lighthing_Chase_007: 5440301921245857921
+      Lighthing_Chase_008: 9160149341261006305
+      Lighthing_Chase_009: 8134137608767792544
+      Lighthing_Chase_010: 6757631769472834211
+      Lighthing_Chase_011: 8182601575408446437
+      Lighthing_Chase_012: 6759815244070943066
+      Lighthing_Chase_013: 1933249907024455087
+      Lighthing_Chase_014: 6677002519815475148
+      Lighthing_Chase_015: 3531732880202878372
+      Lighthing_Chase_016: 4100774723437105027
+      Lighthing_Chase_017: 5228324882537552345
+      Lighthing_Chase_018: 8903996051736428326
+      Lighthing_Chase_019: 5471671579317515761
+      Lighthing_Chase_020: 4168231381378886885
+      Lighthing_Chase_021: 5217030530877121838
+      Lighthing_Chase_022: 5606212156764794319
+      Lighthing_Chase_023: 3539675226033092963
+      Lighthing_Chase_024: 7871283513159764888
+      Lighthing_Chase_025: 2860028813445387894
+      Lighthing_Chase_026: 191114747143321970
+      Lighthing_Chase_027: 2814161055772153550
+      Lighthing_Chase_028: 8284257590023229956
+      Lighthing_Chase_029: 9026337058649304079
+      Lighthing_Chase_030: 5680290096482439035
+      Lighthing_Chase_031: 1833875821110377259
+      Lighthing_Chase_032: 63630833699627081
+      Lighthing_Chase_033: 8051235731918190939
+      Lighthing_Chase_034: 2172513299062280010
+      Lighthing_Chase_035: 4946019358576990188
+      Lighthing_Chase_036: 6089101718721419306
+      Lighthing_Chase_037: 8096157808442503753
+      Lighthing_Chase_038: 4762997578134268830
+      Lighthing_Chase_039: 2154253819208539330
+      Lighthing_Chase_040: 3646925412994739381
+      Lighthing_Chase_041: 8600716594195215772
+      Lighthing_Chase_042: 9171638914883211784
+      Lighthing_Chase_043: 1440778003986453492
+      Lighthing_Chase_044: 1629790429647804789
+      Lighthing_Chase_045: 955887325534826837
+      Lighthing_Chase_046: 5406065404566969371
+      Lighthing_Chase_047: 2194766119085065084
+      Lighthing_Chase_048: 7902514128271699664
+      Lighthing_Chase_049: 2751489871261135972
+      Lighthing_Chase_050: 8203292494887606461
+      Lighthing_Chase_051: 6516918182517627234
+      Lighthing_Chase_052: 3544322203973688564
+      Lighthing_Chase_053: 6900510142781367393
+      Lighthing_Chase_054: 2252955214329561225
+      Lighthing_Chase_055: 654748721675829824
+      Lighthing_Chase_056: 9075332921311467664
+      Lighthing_Chase_057: 1055510096144410129
+      Lighthing_Chase_058: 3285855349822609112
+      Lighthing_Chase_059: 687986461775066103
+      Lighthing_Chase_060: 3674016358310355423
+      Lighthing_Chase_061: 3925340208061491502
+      Lighthing_Chase_062: 2179329397948009851
+      Lighthing_Chase_063: 8383921506522422221
+      Lighthing_Chase_064: 3719557184572564984
+      Lighthing_Chase_065: 1798112869243655902
+      Lighthing_Chase_066: 1281786220642961871
+      Lighthing_Chase_067: 5213693289156529471
+      Lighthing_Chase_068: 3903686266793198218
+      Lighthing_Chase_069: 7644919110390887857
+      Lighthing_Chase_070: 1814404345097131857
+      Lighthing_Chase_071: 1229255936118917943
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,3250 @@
+fileFormatVersion: 2
+guid: 0b0b1945ed9b5105998f25ebb4bd4aa2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8156942372567143271
+    second: Lighthing_Idle_000
+  - first:
+      213: 4857961335971766105
+    second: Lighthing_Idle_001
+  - first:
+      213: 8912314464815378608
+    second: Lighthing_Idle_002
+  - first:
+      213: 4746767428603788233
+    second: Lighthing_Idle_003
+  - first:
+      213: 6190261804593978414
+    second: Lighthing_Idle_004
+  - first:
+      213: 6941664516453713526
+    second: Lighthing_Idle_005
+  - first:
+      213: 494167313504681363
+    second: Lighthing_Idle_006
+  - first:
+      213: 8134590226927815847
+    second: Lighthing_Idle_007
+  - first:
+      213: 65509807459855711
+    second: Lighthing_Idle_008
+  - first:
+      213: 8585827053565260094
+    second: Lighthing_Idle_009
+  - first:
+      213: 7204910023151336400
+    second: Lighthing_Idle_010
+  - first:
+      213: 7051119636054899920
+    second: Lighthing_Idle_011
+  - first:
+      213: 834352606244683258
+    second: Lighthing_Idle_012
+  - first:
+      213: 9175974861468749178
+    second: Lighthing_Idle_013
+  - first:
+      213: 8813985097860670214
+    second: Lighthing_Idle_014
+  - first:
+      213: 4970909941487470567
+    second: Lighthing_Idle_015
+  - first:
+      213: 4174318551536330735
+    second: Lighthing_Idle_016
+  - first:
+      213: 8821920817246467240
+    second: Lighthing_Idle_017
+  - first:
+      213: 3074318456790509854
+    second: Lighthing_Idle_018
+  - first:
+      213: 3470982587001158137
+    second: Lighthing_Idle_019
+  - first:
+      213: 75861660411396533
+    second: Lighthing_Idle_020
+  - first:
+      213: 980782554120955531
+    second: Lighthing_Idle_021
+  - first:
+      213: 5513194486887031160
+    second: Lighthing_Idle_022
+  - first:
+      213: 133295488566224917
+    second: Lighthing_Idle_023
+  - first:
+      213: 3066773559036206716
+    second: Lighthing_Idle_024
+  - first:
+      213: 3992612250629520109
+    second: Lighthing_Idle_025
+  - first:
+      213: 6575101844696547155
+    second: Lighthing_Idle_026
+  - first:
+      213: 1532728448907957104
+    second: Lighthing_Idle_027
+  - first:
+      213: 4524896453840086081
+    second: Lighthing_Idle_028
+  - first:
+      213: 626043671416913809
+    second: Lighthing_Idle_029
+  - first:
+      213: 1998629847628567145
+    second: Lighthing_Idle_030
+  - first:
+      213: 8401772275799122364
+    second: Lighthing_Idle_031
+  - first:
+      213: 3064119743264767240
+    second: Lighthing_Idle_032
+  - first:
+      213: 3873379367210821144
+    second: Lighthing_Idle_033
+  - first:
+      213: 4011686823195163574
+    second: Lighthing_Idle_034
+  - first:
+      213: 3374208643045664514
+    second: Lighthing_Idle_035
+  - first:
+      213: 8283877706984638133
+    second: Lighthing_Idle_036
+  - first:
+      213: 2409199483720269691
+    second: Lighthing_Idle_037
+  - first:
+      213: 5661412587144829732
+    second: Lighthing_Idle_038
+  - first:
+      213: 3236874205915353921
+    second: Lighthing_Idle_039
+  - first:
+      213: 5455124748222838276
+    second: Lighthing_Idle_040
+  - first:
+      213: 7633073625619220869
+    second: Lighthing_Idle_041
+  - first:
+      213: 8212001592965384242
+    second: Lighthing_Idle_042
+  - first:
+      213: 8871311863510522620
+    second: Lighthing_Idle_043
+  - first:
+      213: 6909478509213143428
+    second: Lighthing_Idle_044
+  - first:
+      213: 7668007289747177221
+    second: Lighthing_Idle_045
+  - first:
+      213: 8899048200109142036
+    second: Lighthing_Idle_046
+  - first:
+      213: 8254716088020896225
+    second: Lighthing_Idle_047
+  - first:
+      213: 7426872463721209464
+    second: Lighthing_Idle_048
+  - first:
+      213: 979219645033274947
+    second: Lighthing_Idle_049
+  - first:
+      213: 5448430666602210401
+    second: Lighthing_Idle_050
+  - first:
+      213: 1487021098005908472
+    second: Lighthing_Idle_051
+  - first:
+      213: 4295376546831486800
+    second: Lighthing_Idle_052
+  - first:
+      213: 8465036996102060256
+    second: Lighthing_Idle_053
+  - first:
+      213: 6476299286395054158
+    second: Lighthing_Idle_054
+  - first:
+      213: 6032592874930492966
+    second: Lighthing_Idle_055
+  - first:
+      213: 5261211092797401630
+    second: Lighthing_Idle_056
+  - first:
+      213: 7048690773772281268
+    second: Lighthing_Idle_057
+  - first:
+      213: 6889718841113290217
+    second: Lighthing_Idle_058
+  - first:
+      213: 5447881752716354981
+    second: Lighthing_Idle_059
+  - first:
+      213: 2421264706372004999
+    second: Lighthing_Idle_060
+  - first:
+      213: 8386062905821325494
+    second: Lighthing_Idle_061
+  - first:
+      213: 3034107243576489788
+    second: Lighthing_Idle_062
+  - first:
+      213: 5630018551901271324
+    second: Lighthing_Idle_063
+  - first:
+      213: 2929540724448868842
+    second: Lighthing_Idle_064
+  - first:
+      213: 1603714077418033208
+    second: Lighthing_Idle_065
+  - first:
+      213: 1083388757456632258
+    second: Lighthing_Idle_066
+  - first:
+      213: 5174114173867854091
+    second: Lighthing_Idle_067
+  - first:
+      213: 6765007618420722950
+    second: Lighthing_Idle_068
+  - first:
+      213: 2405512487222044898
+    second: Lighthing_Idle_069
+  - first:
+      213: 2788916699565455921
+    second: Lighthing_Idle_070
+  - first:
+      213: 8727871105755906757
+    second: Lighthing_Idle_071
+  - first:
+      213: 3167814942424334831
+    second: Lighthing_Idle_072
+  - first:
+      213: 6439495569638475220
+    second: Lighthing_Idle_073
+  - first:
+      213: 6934631341972636833
+    second: Lighthing_Idle_074
+  - first:
+      213: 1415014679487639156
+    second: Lighthing_Idle_075
+  - first:
+      213: 1423080887499322690
+    second: Lighthing_Idle_076
+  - first:
+      213: 5213523465482346880
+    second: Lighthing_Idle_077
+  - first:
+      213: 1482643552937555696
+    second: Lighthing_Idle_078
+  - first:
+      213: 7575770625590576219
+    second: Lighthing_Idle_079
+  - first:
+      213: 7082817282308725571
+    second: Lighthing_Idle_080
+  - first:
+      213: 3508772677986598787
+    second: Lighthing_Idle_081
+  - first:
+      213: 865508517847758437
+    second: Lighthing_Idle_082
+  - first:
+      213: 1426082288080661178
+    second: Lighthing_Idle_083
+  - first:
+      213: 1058125838873095692
+    second: Lighthing_Idle_084
+  - first:
+      213: 1876375513826763575
+    second: Lighthing_Idle_085
+  - first:
+      213: 796011795204399709
+    second: Lighthing_Idle_086
+  - first:
+      213: 1759281732491742152
+    second: Lighthing_Idle_087
+  - first:
+      213: 881493715820528378
+    second: Lighthing_Idle_088
+  - first:
+      213: 6753520216695579474
+    second: Lighthing_Idle_089
+  - first:
+      213: 1663998603802406186
+    second: Lighthing_Idle_090
+  - first:
+      213: 3104159737035672667
+    second: Lighthing_Idle_091
+  - first:
+      213: 4438545383064560399
+    second: Lighthing_Idle_092
+  - first:
+      213: 5613853930236646428
+    second: Lighthing_Idle_093
+  - first:
+      213: 2254225376034789160
+    second: Lighthing_Idle_094
+  - first:
+      213: 2753515569249631513
+    second: Lighthing_Idle_095
+  - first:
+      213: 6155388877607983658
+    second: Lighthing_Idle_096
+  - first:
+      213: 3500912657520373498
+    second: Lighthing_Idle_097
+  - first:
+      213: 9202787744820460156
+    second: Lighthing_Idle_098
+  - first:
+      213: 2289657957370078807
+    second: Lighthing_Idle_099
+  - first:
+      213: 7298700427037850143
+    second: Lighthing_Idle_100
+  - first:
+      213: 216822235664135816
+    second: Lighthing_Idle_101
+  - first:
+      213: 7017025777246528086
+    second: Lighthing_Idle_102
+  - first:
+      213: 8564203402197084925
+    second: Lighthing_Idle_103
+  - first:
+      213: 4925107815598961222
+    second: Lighthing_Idle_104
+  - first:
+      213: 2589435143281555004
+    second: Lighthing_Idle_105
+  - first:
+      213: 9035057184811556661
+    second: Lighthing_Idle_106
+  - first:
+      213: 6044684606384636436
+    second: Lighthing_Idle_107
+  - first:
+      213: 7789074069327259868
+    second: Lighthing_Idle_108
+  - first:
+      213: 8953517272909785800
+    second: Lighthing_Idle_109
+  - first:
+      213: 3649824212807675724
+    second: Lighthing_Idle_110
+  - first:
+      213: 545065931133886957
+    second: Lighthing_Idle_111
+  - first:
+      213: 2520043123906106547
+    second: Lighthing_Idle_112
+  - first:
+      213: 3950892213546746865
+    second: Lighthing_Idle_113
+  - first:
+      213: 7328913071558300633
+    second: Lighthing_Idle_114
+  - first:
+      213: 5859004493287855873
+    second: Lighthing_Idle_115
+  - first:
+      213: 2840587341460381576
+    second: Lighthing_Idle_116
+  - first:
+      213: 3995900972864854297
+    second: Lighthing_Idle_117
+  - first:
+      213: 6152227085202822985
+    second: Lighthing_Idle_118
+  - first:
+      213: 833213864993185498
+    second: Lighthing_Idle_119
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 64
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Lighthing_Idle_000
+      rect:
+        serializedVersion: 2
+        x: 857
+        y: 0
+        width: 65
+        height: 71
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 763523aded7433170000000000000000
+      internalID: 8156942372567143271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Idle_001
+      rect:
+        serializedVersion: 2
+        x: 788
+        y: 0
+        width: 69
+        height: 71
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95fdd23b812fa6340000000000000000
+      internalID: 4857961335971766105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Idle_002
+      rect:
+        serializedVersion: 2
+        x: 715
+        y: 0
+        width: 73
+        height: 71
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b075e949c6eeab70000000000000000
+      internalID: 8912314464815378608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Idle_003
+      rect:
+        serializedVersion: 2
+        x: 638
+        y: 0
+        width: 77
+        height: 71
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cbb25da3d7efd140000000000000000
+      internalID: 4746767428603788233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Idle_004
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 0
+        width: 79
+        height: 71
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2c1e79505a38e550000000000000000
+      internalID: 6190261804593978414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Idle_005
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 0
+        width: 79
+        height: 71
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6764825691fb55060000000000000000
+      internalID: 6941664516453713526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Idle_006
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 0
+        width: 79
+        height: 71
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39d3e0dad82abd600000000000000000
+      internalID: 494167313504681363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Idle_007
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 71
+        width: 81
+        height: 75
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ac856566bed3e070000000000000000
+      internalID: 8134590226927815847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Idle_008
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 150
+        width: 83
+        height: 77
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5de2f2a2dcb8e000000000000000000
+      internalID: 65509807459855711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Idle_009
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 148
+        width: 85
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3132be273cf62770000000000000000
+      internalID: 8585827053565260094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Idle_010
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 148
+        width: 85
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0db36982e7bfcf360000000000000000
+      internalID: 7204910023151336400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Idle_011
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 231
+        width: 87
+        height: 81
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dc75d753fb9ad160000000000000000
+      internalID: 7051119636054899920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Idle_012
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 229
+        width: 87
+        height: 83
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afdb2a85647349b00000000000000000
+      internalID: 834352606244683258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Idle_013
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 314
+        width: 85
+        height: 85
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7d42c5258c975f70000000000000000
+      internalID: 9175974861468749178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Idle_014
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 401
+        width: 83
+        height: 87
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 603629d7fb0915a70000000000000000
+      internalID: 8813985097860670214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Idle_015
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 490
+        width: 81
+        height: 89
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e781d831483cf440000000000000000
+      internalID: 4970909941487470567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Idle_016
+      rect:
+        serializedVersion: 2
+        x: 746
+        y: 490
+        width: 77
+        height: 89
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe765ab2b982ee930000000000000000
+      internalID: 4174318551536330735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Idle_017
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 399
+        width: 71
+        height: 89
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a479942e32cd6a70000000000000000
+      internalID: 8821920817246467240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Idle_018
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 401
+        width: 69
+        height: 87
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e19ec67195c2aaa20000000000000000
+      internalID: 3074318456790509854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Idle_019
+      rect:
+        serializedVersion: 2
+        x: 871
+        y: 314
+        width: 67
+        height: 85
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f935c7d5486b2030000000000000000
+      internalID: 3470982587001158137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Idle_020
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 312
+        width: 65
+        height: 87
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b184e837c38d0100000000000000000
+      internalID: 75861660411396533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Idle_021
+      rect:
+        serializedVersion: 2
+        x: 602
+        y: 488
+        width: 63
+        height: 91
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b86a74c59807c9d00000000000000000
+      internalID: 980782554120955531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Idle_022
+      rect:
+        serializedVersion: 2
+        x: 428
+        y: 581
+        width: 63
+        height: 95
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8712b88fc2dc28c40000000000000000
+      internalID: 5513194486887031160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Idle_023
+      rect:
+        serializedVersion: 2
+        x: 645
+        y: 678
+        width: 63
+        height: 99
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 518e6266a8f89d100000000000000000
+      internalID: 133295488566224917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Idle_024
+      rect:
+        serializedVersion: 2
+        x: 580
+        y: 678
+        width: 65
+        height: 99
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7ed9e0bd4e5f8a20000000000000000
+      internalID: 3066773559036206716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Idle_025
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 676
+        width: 67
+        height: 101
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dea35ac20bb986730000000000000000
+      internalID: 3992612250629520109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Idle_026
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 678
+        width: 69
+        height: 99
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35f37279a447f3b50000000000000000
+      internalID: 6575101844696547155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Idle_027
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 579
+        width: 71
+        height: 97
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0735b4e4768554510000000000000000
+      internalID: 1532728448907957104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Idle_028
+      rect:
+        serializedVersion: 2
+        x: 722
+        y: 583
+        width: 73
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1442090d959abce30000000000000000
+      internalID: 4524896453840086081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Idle_029
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 488
+        width: 77
+        height: 91
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19fbfa8f66720b800000000000000000
+      internalID: 626043671416913809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Idle_030
+      rect:
+        serializedVersion: 2
+        x: 586
+        y: 401
+        width: 79
+        height: 87
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 962d469d14f8cbb10000000000000000
+      internalID: 1998629847628567145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Idle_031
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 229
+        width: 79
+        height: 83
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb16bbece57199470000000000000000
+      internalID: 8401772275799122364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Idle_032
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 314
+        width: 79
+        height: 85
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80dbe8e0ca0f58a20000000000000000
+      internalID: 3064119743264767240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Idle_033
+      rect:
+        serializedVersion: 2
+        x: 570
+        y: 583
+        width: 77
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 816adee230201c530000000000000000
+      internalID: 3873379367210821144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Idle_034
+      rect:
+        serializedVersion: 2
+        x: 799
+        y: 680
+        width: 75
+        height: 97
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bbb9ae29ef5ca730000000000000000
+      internalID: 4011686823195163574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Idle_035
+      rect:
+        serializedVersion: 2
+        x: 860
+        y: 785
+        width: 73
+        height: 101
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2072ace22e893de20000000000000000
+      internalID: 3374208643045664514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Idle_036
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 783
+        width: 71
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b6c89772ee36f270000000000000000
+      internalID: 8283877706984638133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Idle_037
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 781
+        width: 73
+        height: 105
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7f733c7a223f6120000000000000000
+      internalID: 2409199483720269691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Idle_038
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 783
+        width: 73
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42b51b7a0c0619e40000000000000000
+      internalID: 5661412587144829732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Idle_039
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 676
+        width: 73
+        height: 101
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 143953ac0ffabec20000000000000000
+      internalID: 3236874205915353921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Idle_040
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 579
+        width: 73
+        height: 97
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 406b3475e0f74bb40000000000000000
+      internalID: 5455124748222838276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Idle_041
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 488
+        width: 71
+        height: 91
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 589cf6f45002ee960000000000000000
+      internalID: 7633073625619220869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Idle_042
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 312
+        width: 69
+        height: 87
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 238c4a390f3e6f170000000000000000
+      internalID: 8212001592965384242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Idle_043
+      rect:
+        serializedVersion: 2
+        x: 806
+        y: 231
+        width: 73
+        height: 81
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfad04c332b3d1b70000000000000000
+      internalID: 8871311863510522620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Idle_044
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 150
+        width: 75
+        height: 77
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48158dc981663ef50000000000000000
+      internalID: 6909478509213143428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Idle_045
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 71
+        width: 77
+        height: 75
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50f7c70d00c3a6a60000000000000000
+      internalID: 7668007289747177221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Idle_046
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 73
+        width: 79
+        height: 73
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 410b5965035cf7b70000000000000000
+      internalID: 8899048200109142036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Idle_047
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 73
+        width: 81
+        height: 73
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e90034fb84ae8270000000000000000
+      internalID: 8254716088020896225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Idle_048
+      rect:
+        serializedVersion: 2
+        x: 753
+        y: 75
+        width: 83
+        height: 71
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87e9b30182d811760000000000000000
+      internalID: 7426872463721209464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Idle_049
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 75
+        width: 85
+        height: 71
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34eda4b3413e69d00000000000000000
+      internalID: 979219645033274947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Idle_050
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 75
+        width: 85
+        height: 71
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1646b2203d6bc9b40000000000000000
+      internalID: 5448430666602210401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Idle_051
+      rect:
+        serializedVersion: 2
+        x: 836
+        y: 75
+        width: 83
+        height: 71
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fb47206fc5f2a410000000000000000
+      internalID: 1487021098005908472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Idle_052
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 81
+        height: 71
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05f4f62263e3c9b30000000000000000
+      internalID: 4295376546831486800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Idle_053
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 0
+        width: 81
+        height: 71
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e8f33b5c4ad97570000000000000000
+      internalID: 8465036996102060256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Idle_054
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 0
+        width: 81
+        height: 71
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4861b853ef60e950000000000000000
+      internalID: 6476299286395054158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Idle_055
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 0
+        width: 79
+        height: 71
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 626d8c8f14318b350000000000000000
+      internalID: 6032592874930492966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Idle_056
+      rect:
+        serializedVersion: 2
+        x: 559
+        y: 0
+        width: 79
+        height: 71
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1aa8822d93930940000000000000000
+      internalID: 5261211092797401630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Idle_057
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 73
+        width: 79
+        height: 73
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b52546c9eaf1d160000000000000000
+      internalID: 7048690773772281268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Idle_058
+      rect:
+        serializedVersion: 2
+        x: 751
+        y: 150
+        width: 79
+        height: 77
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e5afde58c23d9f50000000000000000
+      internalID: 6889718841113290217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Idle_059
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 148
+        width: 81
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a5adf80793ca9b40000000000000000
+      internalID: 5447881752716354981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Idle_060
+      rect:
+        serializedVersion: 2
+        x: 642
+        y: 231
+        width: 83
+        height: 81
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78c6e7a0c6f0a9120000000000000000
+      internalID: 2421264706372004999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Idle_061
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 229
+        width: 83
+        height: 83
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b86f8518c7416470000000000000000
+      internalID: 8386062905821325494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Idle_062
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 314
+        width: 83
+        height: 85
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c37f0df66705b1a20000000000000000
+      internalID: 3034107243576489788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Idle_063
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 314
+        width: 81
+        height: 85
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c153fe83b08d12e40000000000000000
+      internalID: 5630018551901271324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Idle_064
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 314
+        width: 79
+        height: 85
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae9b0db74c1d7a820000000000000000
+      internalID: 2929540724448868842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Idle_065
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 314
+        width: 79
+        height: 85
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8309bc1e479814610000000000000000
+      internalID: 1603714077418033208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Idle_066
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 314
+        width: 77
+        height: 85
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c9bad9b558f80f00000000000000000
+      internalID: 1083388757456632258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Idle_067
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 401
+        width: 75
+        height: 87
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0905b07d652ec740000000000000000
+      internalID: 5174114173867854091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Idle_068
+      rect:
+        serializedVersion: 2
+        x: 823
+        y: 490
+        width: 75
+        height: 89
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60d47ce169222ed50000000000000000
+      internalID: 6765007618420722950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Idle_069
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 399
+        width: 75
+        height: 89
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e8e2a7bcd8126120000000000000000
+      internalID: 2405512487222044898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Idle_070
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 399
+        width: 75
+        height: 89
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13af0c146f834b620000000000000000
+      internalID: 2788916699565455921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Idle_071
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 399
+        width: 75
+        height: 89
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c20af74780af1970000000000000000
+      internalID: 8727871105755906757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Idle_072
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 583
+        width: 75
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe1806508e656fb20000000000000000
+      internalID: 3167814942424334831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Idle_073
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 581
+        width: 75
+        height: 95
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d5c0094a1fad5950000000000000000
+      internalID: 6439495569638475220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Idle_074
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 579
+        width: 75
+        height: 97
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a4c19ad672cc3060000000000000000
+      internalID: 6934631341972636833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Idle_075
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 678
+        width: 75
+        height: 99
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47ee2da9a5423a310000000000000000
+      internalID: 1415014679487639156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Idle_076
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 678
+        width: 73
+        height: 99
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2457b02078ccfb310000000000000000
+      internalID: 1423080887499322690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Idle_077
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 678
+        width: 73
+        height: 99
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0812d3c28f72a5840000000000000000
+      internalID: 5213523465482346880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Idle_078
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 678
+        width: 71
+        height: 99
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f6bd5db478639410000000000000000
+      internalID: 1482643552937555696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Idle_079
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 581
+        width: 69
+        height: 95
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b544a2eee3b822960000000000000000
+      internalID: 7575770625590576219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Idle_080
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 488
+        width: 69
+        height: 91
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34b5209bac83b4260000000000000000
+      internalID: 7082817282308725571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Idle_081
+      rect:
+        serializedVersion: 2
+        x: 740
+        y: 401
+        width: 71
+        height: 87
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38fbcfc092aa1b030000000000000000
+      internalID: 3508772677986598787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Idle_082
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 314
+        width: 75
+        height: 85
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 566f36c4967e20c00000000000000000
+      internalID: 865508517847758437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Idle_083
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 488
+        width: 77
+        height: 91
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aba268909467ac310000000000000000
+      internalID: 1426082288080661178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Idle_084
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 583
+        width: 79
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0e61b128d73fae00000000000000000
+      internalID: 1058125838873095692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Idle_085
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 678
+        width: 79
+        height: 99
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 733a2ee96993a0a10000000000000000
+      internalID: 1876375513826763575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Idle_086
+      rect:
+        serializedVersion: 2
+        x: 698
+        y: 785
+        width: 81
+        height: 101
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d52ed22a2800c0b00000000000000000
+      internalID: 796011795204399709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Idle_087
+      rect:
+        serializedVersion: 2
+        x: 779
+        y: 785
+        width: 81
+        height: 101
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cb01052a693a6810000000000000000
+      internalID: 1759281732491742152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Idle_088
+      rect:
+        serializedVersion: 2
+        x: 613
+        y: 785
+        width: 85
+        height: 101
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af2c83b3dd1bb3c00000000000000000
+      internalID: 881493715820528378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Idle_089
+      rect:
+        serializedVersion: 2
+        x: 708
+        y: 680
+        width: 91
+        height: 97
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2532f8bfad259bd50000000000000000
+      internalID: 6753520216695579474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Idle_090
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 488
+        width: 95
+        height: 91
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2d6366f9e5b71710000000000000000
+      internalID: 1663998603802406186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Idle_091
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 314
+        width: 99
+        height: 85
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5cc41495d0341b20000000000000000
+      internalID: 3104159737035672667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Idle_092
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 229
+        width: 101
+        height: 83
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f03630d6281e89d30000000000000000
+      internalID: 4438545383064560399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Idle_093
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 148
+        width: 101
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c149fa4f76a68ed40000000000000000
+      internalID: 5613853930236646428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Idle_094
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 150
+        width: 99
+        height: 77
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 827993e390e984f10000000000000000
+      internalID: 2254225376034789160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Idle_095
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 71
+        width: 95
+        height: 75
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91db1ac42d3763620000000000000000
+      internalID: 2753515569249631513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Idle_096
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 71
+        width: 91
+        height: 75
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2ad63052955c6550000000000000000
+      internalID: 6155388877607983658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Idle_097
+      rect:
+        serializedVersion: 2
+        x: 581
+        y: 150
+        width: 87
+        height: 77
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afeab2d638db59030000000000000000
+      internalID: 3500912657520373498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Idle_098
+      rect:
+        serializedVersion: 2
+        x: 725
+        y: 231
+        width: 81
+        height: 81
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7a775902bed6bf70000000000000000
+      internalID: 9202787744820460156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Idle_099
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 227
+        width: 75
+        height: 85
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 756a036f7cf76cf10000000000000000
+      internalID: 2289657957370078807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Idle_100
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 399
+        width: 75
+        height: 89
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1a35934e513a4560000000000000000
+      internalID: 7298700427037850143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Idle_101
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 488
+        width: 73
+        height: 91
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 886ba20bcae420300000000000000000
+      internalID: 216822235664135816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Idle_102
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 488
+        width: 71
+        height: 91
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 652e98044cb716160000000000000000
+      internalID: 7017025777246528086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Idle_103
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 488
+        width: 69
+        height: 91
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfa26248e992ad670000000000000000
+      internalID: 8564203402197084925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Idle_104
+      rect:
+        serializedVersion: 2
+        x: 371
+        y: 399
+        width: 67
+        height: 89
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 642b645c67f795440000000000000000
+      internalID: 4925107815598961222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Idle_105
+      rect:
+        serializedVersion: 2
+        x: 795
+        y: 583
+        width: 67
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c36b53c1b858fe320000000000000000
+      internalID: 2589435143281555004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Idle_106
+      rect:
+        serializedVersion: 2
+        x: 874
+        y: 680
+        width: 67
+        height: 97
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53f980ac3a8f26d70000000000000000
+      internalID: 9035057184811556661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Idle_107
+      rect:
+        serializedVersion: 2
+        x: 481
+        y: 783
+        width: 67
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41204d69f9803e350000000000000000
+      internalID: 6044684606384636436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Idle_108
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 779
+        width: 67
+        height: 107
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd825770999581c60000000000000000
+      internalID: 7789074069327259868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Idle_109
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 777
+        width: 67
+        height: 109
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8caac1e9588414c70000000000000000
+      internalID: 8953517272909785800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Idle_110
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 777
+        width: 65
+        height: 109
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4f6501b8c7c6a230000000000000000
+      internalID: 3649824212807675724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Idle_111
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 779
+        width: 65
+        height: 107
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de127649396709700000000000000000
+      internalID: 545065931133886957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Idle_112
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 783
+        width: 65
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b4d6139eddf8f220000000000000000
+      internalID: 2520043123906106547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Idle_113
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 579
+        width: 65
+        height: 97
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f38f46198364d630000000000000000
+      internalID: 3950892213546746865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Idle_114
+      rect:
+        serializedVersion: 2
+        x: 862
+        y: 583
+        width: 65
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d313fbbb9785b560000000000000000
+      internalID: 7328913071558300633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Idle_115
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 399
+        width: 65
+        height: 89
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10717d75b8d5f4150000000000000000
+      internalID: 5859004493287855873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Idle_116
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 227
+        width: 65
+        height: 85
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88f9731132bcb6720000000000000000
+      internalID: 2840587341460381576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Idle_117
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 229
+        width: 65
+        height: 83
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9195f3d73ca447730000000000000000
+      internalID: 3995900972864854297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Idle_118
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 146
+        width: 65
+        height: 81
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9471d0720f9116550000000000000000
+      internalID: 6152227085202822985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Idle_119
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 148
+        width: 65
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ade59dc789b209b00000000000000000
+      internalID: 833213864993185498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 7361301210e7556392fda10e9a26052d
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Lighthing_Idle_000: 8156942372567143271
+      Lighthing_Idle_001: 4857961335971766105
+      Lighthing_Idle_002: 8912314464815378608
+      Lighthing_Idle_003: 4746767428603788233
+      Lighthing_Idle_004: 6190261804593978414
+      Lighthing_Idle_005: 6941664516453713526
+      Lighthing_Idle_006: 494167313504681363
+      Lighthing_Idle_007: 8134590226927815847
+      Lighthing_Idle_008: 65509807459855711
+      Lighthing_Idle_009: 8585827053565260094
+      Lighthing_Idle_010: 7204910023151336400
+      Lighthing_Idle_011: 7051119636054899920
+      Lighthing_Idle_012: 834352606244683258
+      Lighthing_Idle_013: 9175974861468749178
+      Lighthing_Idle_014: 8813985097860670214
+      Lighthing_Idle_015: 4970909941487470567
+      Lighthing_Idle_016: 4174318551536330735
+      Lighthing_Idle_017: 8821920817246467240
+      Lighthing_Idle_018: 3074318456790509854
+      Lighthing_Idle_019: 3470982587001158137
+      Lighthing_Idle_020: 75861660411396533
+      Lighthing_Idle_021: 980782554120955531
+      Lighthing_Idle_022: 5513194486887031160
+      Lighthing_Idle_023: 133295488566224917
+      Lighthing_Idle_024: 3066773559036206716
+      Lighthing_Idle_025: 3992612250629520109
+      Lighthing_Idle_026: 6575101844696547155
+      Lighthing_Idle_027: 1532728448907957104
+      Lighthing_Idle_028: 4524896453840086081
+      Lighthing_Idle_029: 626043671416913809
+      Lighthing_Idle_030: 1998629847628567145
+      Lighthing_Idle_031: 8401772275799122364
+      Lighthing_Idle_032: 3064119743264767240
+      Lighthing_Idle_033: 3873379367210821144
+      Lighthing_Idle_034: 4011686823195163574
+      Lighthing_Idle_035: 3374208643045664514
+      Lighthing_Idle_036: 8283877706984638133
+      Lighthing_Idle_037: 2409199483720269691
+      Lighthing_Idle_038: 5661412587144829732
+      Lighthing_Idle_039: 3236874205915353921
+      Lighthing_Idle_040: 5455124748222838276
+      Lighthing_Idle_041: 7633073625619220869
+      Lighthing_Idle_042: 8212001592965384242
+      Lighthing_Idle_043: 8871311863510522620
+      Lighthing_Idle_044: 6909478509213143428
+      Lighthing_Idle_045: 7668007289747177221
+      Lighthing_Idle_046: 8899048200109142036
+      Lighthing_Idle_047: 8254716088020896225
+      Lighthing_Idle_048: 7426872463721209464
+      Lighthing_Idle_049: 979219645033274947
+      Lighthing_Idle_050: 5448430666602210401
+      Lighthing_Idle_051: 1487021098005908472
+      Lighthing_Idle_052: 4295376546831486800
+      Lighthing_Idle_053: 8465036996102060256
+      Lighthing_Idle_054: 6476299286395054158
+      Lighthing_Idle_055: 6032592874930492966
+      Lighthing_Idle_056: 5261211092797401630
+      Lighthing_Idle_057: 7048690773772281268
+      Lighthing_Idle_058: 6889718841113290217
+      Lighthing_Idle_059: 5447881752716354981
+      Lighthing_Idle_060: 2421264706372004999
+      Lighthing_Idle_061: 8386062905821325494
+      Lighthing_Idle_062: 3034107243576489788
+      Lighthing_Idle_063: 5630018551901271324
+      Lighthing_Idle_064: 2929540724448868842
+      Lighthing_Idle_065: 1603714077418033208
+      Lighthing_Idle_066: 1083388757456632258
+      Lighthing_Idle_067: 5174114173867854091
+      Lighthing_Idle_068: 6765007618420722950
+      Lighthing_Idle_069: 2405512487222044898
+      Lighthing_Idle_070: 2788916699565455921
+      Lighthing_Idle_071: 8727871105755906757
+      Lighthing_Idle_072: 3167814942424334831
+      Lighthing_Idle_073: 6439495569638475220
+      Lighthing_Idle_074: 6934631341972636833
+      Lighthing_Idle_075: 1415014679487639156
+      Lighthing_Idle_076: 1423080887499322690
+      Lighthing_Idle_077: 5213523465482346880
+      Lighthing_Idle_078: 1482643552937555696
+      Lighthing_Idle_079: 7575770625590576219
+      Lighthing_Idle_080: 7082817282308725571
+      Lighthing_Idle_081: 3508772677986598787
+      Lighthing_Idle_082: 865508517847758437
+      Lighthing_Idle_083: 1426082288080661178
+      Lighthing_Idle_084: 1058125838873095692
+      Lighthing_Idle_085: 1876375513826763575
+      Lighthing_Idle_086: 796011795204399709
+      Lighthing_Idle_087: 1759281732491742152
+      Lighthing_Idle_088: 881493715820528378
+      Lighthing_Idle_089: 6753520216695579474
+      Lighthing_Idle_090: 1663998603802406186
+      Lighthing_Idle_091: 3104159737035672667
+      Lighthing_Idle_092: 4438545383064560399
+      Lighthing_Idle_093: 5613853930236646428
+      Lighthing_Idle_094: 2254225376034789160
+      Lighthing_Idle_095: 2753515569249631513
+      Lighthing_Idle_096: 6155388877607983658
+      Lighthing_Idle_097: 3500912657520373498
+      Lighthing_Idle_098: 9202787744820460156
+      Lighthing_Idle_099: 2289657957370078807
+      Lighthing_Idle_100: 7298700427037850143
+      Lighthing_Idle_101: 216822235664135816
+      Lighthing_Idle_102: 7017025777246528086
+      Lighthing_Idle_103: 8564203402197084925
+      Lighthing_Idle_104: 4925107815598961222
+      Lighthing_Idle_105: 2589435143281555004
+      Lighthing_Idle_106: 9035057184811556661
+      Lighthing_Idle_107: 6044684606384636436
+      Lighthing_Idle_108: 7789074069327259868
+      Lighthing_Idle_109: 8953517272909785800
+      Lighthing_Idle_110: 3649824212807675724
+      Lighthing_Idle_111: 545065931133886957
+      Lighthing_Idle_112: 2520043123906106547
+      Lighthing_Idle_113: 3950892213546746865
+      Lighthing_Idle_114: 7328913071558300633
+      Lighthing_Idle_115: 5859004493287855873
+      Lighthing_Idle_116: 2840587341460381576
+      Lighthing_Idle_117: 3995900972864854297
+      Lighthing_Idle_118: 6152227085202822985
+      Lighthing_Idle_119: 833213864993185498
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
