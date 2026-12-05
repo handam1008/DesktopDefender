@@ -23,7 +23,7 @@ MonoBehaviour:
     m_Bits: 128
   unitType: 1
   knockbackList: []
-  attackRange: 5
+  attackRange: 7.04
   attackCoolTime: 7
   attackDmg: 500
   charcterRank: 0

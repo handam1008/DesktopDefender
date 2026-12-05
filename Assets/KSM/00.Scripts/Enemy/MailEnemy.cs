@@ -8,7 +8,7 @@ namespace KSM._00.Scripts.Enemy
     {
         [SerializeField] private int count;
 
-        private static readonly Vector2 SlamSize = new Vector2(3f, 3f);
+        [SerializeField]private Vector2 SlamSize = new Vector2(3f, 10f);
 
         private Vector2 SlamCenter =>
             (Vector2)transform.position + Vector2.right * (Dir * UnitSo.attackRange);

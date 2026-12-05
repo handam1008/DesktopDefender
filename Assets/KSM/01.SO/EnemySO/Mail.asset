@@ -28,7 +28,7 @@ MonoBehaviour:
   - 0.6
   - 0.3
   - 0.1
-  attackRange: 5
+  attackRange: 5.79
   attackCoolTime: 2.5
   attackDmg: 20
   vaccinegauge: 30

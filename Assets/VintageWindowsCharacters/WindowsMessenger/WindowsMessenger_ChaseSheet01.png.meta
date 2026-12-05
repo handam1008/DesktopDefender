@@ -1,0 +1,1170 @@
+fileFormatVersion: 2
+guid: fe497e2597585d528d27cc8c2de4e0a8
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4895948462002472147
+    second: WindowsMessenger_Chase_000
+  - first:
+      213: 8931316237315844540
+    second: WindowsMessenger_Chase_001
+  - first:
+      213: 2169717745192786278
+    second: WindowsMessenger_Chase_002
+  - first:
+      213: 3841698690108684903
+    second: WindowsMessenger_Chase_003
+  - first:
+      213: 8358359060189327502
+    second: WindowsMessenger_Chase_004
+  - first:
+      213: 4529820009558591041
+    second: WindowsMessenger_Chase_005
+  - first:
+      213: 40885974497016829
+    second: WindowsMessenger_Chase_006
+  - first:
+      213: 6794149978611199736
+    second: WindowsMessenger_Chase_007
+  - first:
+      213: 5178600887199027477
+    second: WindowsMessenger_Chase_008
+  - first:
+      213: 854106692899848132
+    second: WindowsMessenger_Chase_009
+  - first:
+      213: 4971192634366991023
+    second: WindowsMessenger_Chase_010
+  - first:
+      213: 7562519812067638895
+    second: WindowsMessenger_Chase_011
+  - first:
+      213: 4015954364104704992
+    second: WindowsMessenger_Chase_012
+  - first:
+      213: 4681625338682889294
+    second: WindowsMessenger_Chase_013
+  - first:
+      213: 6127919957456472468
+    second: WindowsMessenger_Chase_014
+  - first:
+      213: 758743518060305075
+    second: WindowsMessenger_Chase_015
+  - first:
+      213: 3777892343276967508
+    second: WindowsMessenger_Chase_016
+  - first:
+      213: 5410039401862910034
+    second: WindowsMessenger_Chase_017
+  - first:
+      213: 5065462242225187201
+    second: WindowsMessenger_Chase_018
+  - first:
+      213: 302314198351913373
+    second: WindowsMessenger_Chase_019
+  - first:
+      213: 1070942656548172427
+    second: WindowsMessenger_Chase_020
+  - first:
+      213: 939072346802502085
+    second: WindowsMessenger_Chase_021
+  - first:
+      213: 965665319398932488
+    second: WindowsMessenger_Chase_022
+  - first:
+      213: 1239879360749920076
+    second: WindowsMessenger_Chase_023
+  - first:
+      213: 8134020076592085150
+    second: WindowsMessenger_Chase_024
+  - first:
+      213: 6867280548126914398
+    second: WindowsMessenger_Chase_025
+  - first:
+      213: 2602006995326852470
+    second: WindowsMessenger_Chase_026
+  - first:
+      213: 827884829128934480
+    second: WindowsMessenger_Chase_027
+  - first:
+      213: 8530655473776827473
+    second: WindowsMessenger_Chase_028
+  - first:
+      213: 5804117992972707907
+    second: WindowsMessenger_Chase_029
+  - first:
+      213: 4419272050140247957
+    second: WindowsMessenger_Chase_030
+  - first:
+      213: 6503836632445387380
+    second: WindowsMessenger_Chase_031
+  - first:
+      213: 982419072146513447
+    second: WindowsMessenger_Chase_032
+  - first:
+      213: 3598204639587317592
+    second: WindowsMessenger_Chase_033
+  - first:
+      213: 295291003528255320
+    second: WindowsMessenger_Chase_034
+  - first:
+      213: 3155914485334429550
+    second: WindowsMessenger_Chase_035
+  - first:
+      213: 6921715675551878119
+    second: WindowsMessenger_Chase_036
+  - first:
+      213: 9072817302046826747
+    second: WindowsMessenger_Chase_037
+  - first:
+      213: 1062893709960546464
+    second: WindowsMessenger_Chase_038
+  - first:
+      213: 2899933244335237698
+    second: WindowsMessenger_Chase_039
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 64
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: WindowsMessenger_Chase_000
+      rect:
+        serializedVersion: 2
+        x: 874
+        y: 68
+        width: 82
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d40744bf27e1f340000000000000000
+      internalID: 4895948462002472147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Chase_001
+      rect:
+        serializedVersion: 2
+        x: 956
+        y: 68
+        width: 82
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb9a3e53cc862fb70000000000000000
+      internalID: 8931316237315844540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Chase_002
+      rect:
+        serializedVersion: 2
+        x: 1038
+        y: 68
+        width: 82
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 669d3192bc26c1e10000000000000000
+      internalID: 2169717745192786278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Chase_003
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 82
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76af20eba94705530000000000000000
+      internalID: 3841698690108684903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Chase_004
+      rect:
+        serializedVersion: 2
+        x: 706
+        y: 68
+        width: 84
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e80b0cfd74bdef370000000000000000
+      internalID: 8358359060189327502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Chase_005
+      rect:
+        serializedVersion: 2
+        x: 976
+        y: 2
+        width: 84
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14642367c472dde30000000000000000
+      internalID: 4529820009558591041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Chase_006
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 68
+        width: 86
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfbb032c391419000000000000000000
+      internalID: 40885974497016829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Chase_007
+      rect:
+        serializedVersion: 2
+        x: 972
+        y: 138
+        width: 88
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fe29d9986ba94e50000000000000000
+      internalID: 6794149978611199736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Chase_008
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 136
+        width: 92
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 511550bc1161ed740000000000000000
+      internalID: 5178600887199027477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Chase_009
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 134
+        width: 94
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cf349e03856adb00000000000000000
+      internalID: 854106692899848132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Chase_010
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 134
+        width: 94
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: faa9b79cc593df440000000000000000
+      internalID: 4971192634366991023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Chase_011
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 134
+        width: 94
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6e352d73b773f860000000000000000
+      internalID: 7562519812067638895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Chase_012
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 136
+        width: 94
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e304aa77398bb730000000000000000
+      internalID: 4015954364104704992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Chase_013
+      rect:
+        serializedVersion: 2
+        x: 878
+        y: 138
+        width: 94
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4459a3f07978f040000000000000000
+      internalID: 4681625338682889294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Chase_014
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 68
+        width: 92
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4994834fbbeba0550000000000000000
+      internalID: 6127919957456472468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Chase_015
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 68
+        width: 92
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ba5d9da539978a00000000000000000
+      internalID: 758743518060305075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Chase_016
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 68
+        width: 90
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45611b0f115cd6430000000000000000
+      internalID: 3777892343276967508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Chase_017
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 68
+        width: 90
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 250d7e02c22541b40000000000000000
+      internalID: 5410039401862910034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Chase_018
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 68
+        width: 88
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1896cf242132c4640000000000000000
+      internalID: 5065462242225187201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Chase_019
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 68
+        width: 86
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d91a2536929023400000000000000000
+      internalID: 302314198351913373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Chase_020
+      rect:
+        serializedVersion: 2
+        x: 790
+        y: 68
+        width: 84
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b82fd5a0ca0ccde00000000000000000
+      internalID: 1070942656548172427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Chase_021
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 0
+        width: 82
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c93e81f251480d00000000000000000
+      internalID: 939072346802502085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Chase_022
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 0
+        width: 80
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80000bedd7bb66d00000000000000000
+      internalID: 965665319398932488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Chase_023
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 0
+        width: 80
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4f56dd95bfe43110000000000000000
+      internalID: 1239879360749920076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Chase_024
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 0
+        width: 80
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e98ba2de928d1e070000000000000000
+      internalID: 8134020076592085150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Chase_025
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 0
+        width: 80
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e57fd0c264b7d4f50000000000000000
+      internalID: 6867280548126914398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Chase_026
+      rect:
+        serializedVersion: 2
+        x: 1060
+        y: 2
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67dd983839f2c1420000000000000000
+      internalID: 2602006995326852470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Chase_027
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 0
+        width: 82
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0544a23addc3d7b00000000000000000
+      internalID: 827884829128934480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Chase_028
+      rect:
+        serializedVersion: 2
+        x: 1060
+        y: 138
+        width: 82
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15c95bfb4f9f26670000000000000000
+      internalID: 8530655473776827473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Chase_029
+      rect:
+        serializedVersion: 2
+        x: 714
+        y: 136
+        width: 82
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3486795209e5c8050000000000000000
+      internalID: 5804117992972707907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Chase_030
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 134
+        width: 82
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 597fb6ae388645d30000000000000000
+      internalID: 4419272050140247957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Chase_031
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 134
+        width: 82
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 472841a55f4424a50000000000000000
+      internalID: 6503836632445387380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Chase_032
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 134
+        width: 82
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72e9cd7e0f042ad00000000000000000
+      internalID: 982419072146513447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Chase_033
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 136
+        width: 82
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 857b3cb3e046fe130000000000000000
+      internalID: 3598204639587317592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Chase_034
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 66
+        width: 82
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8579baa6a95191400000000000000000
+      internalID: 295291003528255320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Chase_035
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 0
+        width: 82
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6f4edfe08f0ccb20000000000000000
+      internalID: 3155914485334429550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Chase_036
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 0
+        width: 82
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ebc58debbfde0060000000000000000
+      internalID: 6921715675551878119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Chase_037
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 0
+        width: 82
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf0e480344f19ed70000000000000000
+      internalID: 9072817302046826747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Chase_038
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 0
+        width: 82
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a80230a23820ce00000000000000000
+      internalID: 1062893709960546464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Chase_039
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 0
+        width: 82
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24aa2f4dbe1ae3820000000000000000
+      internalID: 2899933244335237698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 621ec3e006da59cfbaae13ea74f28e9c
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      WindowsMessenger_Chase_000: 4895948462002472147
+      WindowsMessenger_Chase_001: 8931316237315844540
+      WindowsMessenger_Chase_002: 2169717745192786278
+      WindowsMessenger_Chase_003: 3841698690108684903
+      WindowsMessenger_Chase_004: 8358359060189327502
+      WindowsMessenger_Chase_005: 4529820009558591041
+      WindowsMessenger_Chase_006: 40885974497016829
+      WindowsMessenger_Chase_007: 6794149978611199736
+      WindowsMessenger_Chase_008: 5178600887199027477
+      WindowsMessenger_Chase_009: 854106692899848132
+      WindowsMessenger_Chase_010: 4971192634366991023
+      WindowsMessenger_Chase_011: 7562519812067638895
+      WindowsMessenger_Chase_012: 4015954364104704992
+      WindowsMessenger_Chase_013: 4681625338682889294
+      WindowsMessenger_Chase_014: 6127919957456472468
+      WindowsMessenger_Chase_015: 758743518060305075
+      WindowsMessenger_Chase_016: 3777892343276967508
+      WindowsMessenger_Chase_017: 5410039401862910034
+      WindowsMessenger_Chase_018: 5065462242225187201
+      WindowsMessenger_Chase_019: 302314198351913373
+      WindowsMessenger_Chase_020: 1070942656548172427
+      WindowsMessenger_Chase_021: 939072346802502085
+      WindowsMessenger_Chase_022: 965665319398932488
+      WindowsMessenger_Chase_023: 1239879360749920076
+      WindowsMessenger_Chase_024: 8134020076592085150
+      WindowsMessenger_Chase_025: 6867280548126914398
+      WindowsMessenger_Chase_026: 2602006995326852470
+      WindowsMessenger_Chase_027: 827884829128934480
+      WindowsMessenger_Chase_028: 8530655473776827473
+      WindowsMessenger_Chase_029: 5804117992972707907
+      WindowsMessenger_Chase_030: 4419272050140247957
+      WindowsMessenger_Chase_031: 6503836632445387380
+      WindowsMessenger_Chase_032: 982419072146513447
+      WindowsMessenger_Chase_033: 3598204639587317592
+      WindowsMessenger_Chase_034: 295291003528255320
+      WindowsMessenger_Chase_035: 3155914485334429550
+      WindowsMessenger_Chase_036: 6921715675551878119
+      WindowsMessenger_Chase_037: 9072817302046826747
+      WindowsMessenger_Chase_038: 1062893709960546464
+      WindowsMessenger_Chase_039: 2899933244335237698
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
