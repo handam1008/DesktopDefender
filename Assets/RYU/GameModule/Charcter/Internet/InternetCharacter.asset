@@ -13,11 +13,12 @@ MonoBehaviour:
   m_Name: InternetCharacter
   m_EditorClassIdentifier: Assembly-CSharp::RYU.Script.Charcter.CharacterDataSO
   Name: "\uC778\uD130\uB137\uC775\uC2A4\uD50C\uB85C\uC5B4"
+  Description: 
   sprite: {fileID: 21300000, guid: e86bf90cf9144506987a0f968104b49b, type: 3}
   prefab: {fileID: 751523473107755446, guid: e9a74c179c2d5b14088caa022a5e8f34, type: 3}
   animatorController: {fileID: 9100000, guid: 0894e6aca38d4b488f42b31ab839aca1, type: 2}
   moveSpeed: 1.6
-  maxHp: 130
+  baseMaxHp: 120
   whatIsDetect:
     serializedVersion: 2
     m_Bits: 128
@@ -26,12 +27,14 @@ MonoBehaviour:
   - 0.5
   attackRange: 4.5
   attackCoolTime: 2
-  attackDmg: 70
+  baseAttackDmg: 65
   attackSound: {fileID: 11400000, guid: c4759b5fd29919e47a4f0593e34c6efb, type: 2}
   charcterRank: 2
   number: 0
   <WhatIsStrong>k__BackingField: []
-  level: 2
+  startingLevel: 2
+  isTower: 0
+  progressionId: 5d045db5e87b3154ba01825547d07c88
   spawnStorage: 150
   attackStorage: 2
   <Weight>k__BackingField: 3.75

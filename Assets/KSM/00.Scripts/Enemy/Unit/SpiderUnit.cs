@@ -1,4 +1,6 @@
 using UnityEngine;
+using System.Collections.Generic;
+using RYU.Script.Charcter;
 
 public class SpiderUnit : AbstractUnit
 {
@@ -8,6 +10,13 @@ public class SpiderUnit : AbstractUnit
     private const int ReturnFrame = 90;  
     private const int LastHitFrame = 91;  
     private const int ClipFrameCount = 110;
+    private readonly Dictionary<HealthSystem, float> _damageTotals = new();
+
+    public override void PrepareAttack()
+    {
+        base.PrepareAttack();
+        _damageTotals.Clear();
+    }
 
     private const float NearX = (79f - 43.5f) / 32f;
     private const float FarX = NearX + 56f / 32f;
@@ -67,7 +76,17 @@ public class SpiderUnit : AbstractUnit
         foreach (Collider2D hit in hits)
         {
             if (hit.TryGetComponent(out AbstractUnit targetUnit))
-                targetUnit.HpCompo.Damage(UnitSo.attackDmg, this);
+            {
+                int damage = UnitSo.attackDmg;
+                if (UnitSo is CharacterDataSO ally)
+                {
+                    _damageTotals.TryGetValue(targetUnit.HpCompo, out float previous);
+                    float total = previous + ally.ExactAttackDamage;
+                    damage = Mathf.RoundToInt(total) - Mathf.RoundToInt(previous);
+                    _damageTotals[targetUnit.HpCompo] = total;
+                }
+                if (damage > 0) targetUnit.HpCompo.Damage(damage, this);
+            }
         }
     }
 

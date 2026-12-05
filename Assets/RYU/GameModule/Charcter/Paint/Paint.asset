@@ -13,11 +13,12 @@ MonoBehaviour:
   m_Name: Paint
   m_EditorClassIdentifier: Assembly-CSharp::RYU.Script.Charcter.CharcterDataSo
   Name: "\uADF8\uB9BC\uD310"
+  Description: 
   sprite: {fileID: 21300000, guid: 2dcbb61639a0d834cb2e64cdade3bff4, type: 3}
   prefab: {fileID: 8990643378376136301, guid: bb55b842489f8504ab76f67952a1ea11, type: 3}
   animatorController: {fileID: 9100000, guid: 08a83f0999d8e114b80a40c504889755, type: 2}
   moveSpeed: 2.2
-  maxHp: 260
+  baseMaxHp: 241
   whatIsDetect:
     serializedVersion: 2
     m_Bits: 128
@@ -26,12 +27,14 @@ MonoBehaviour:
   - 0.5
   attackRange: 1.3
   attackCoolTime: 1.2
-  attackDmg: 28
+  baseAttackDmg: 26
   attackSound: {fileID: 11400000, guid: 07c2bf0ef14ce0d448bc97b8f4cc39ba, type: 2}
   charcterRank: 1
   number: 0
   <WhatIsStrong>k__BackingField: []
-  level: 2
+  startingLevel: 2
+  isTower: 0
+  progressionId: 2762e0bbe4a0e884ab3738359838a72a
   spawnStorage: 100
   attackStorage: 2
   <Weight>k__BackingField: 11

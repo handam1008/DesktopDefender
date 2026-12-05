@@ -76,7 +76,8 @@ public class Gacha_probability_Manger : MonoBehaviour
                 if (CharacterData.currentCharacter.Contains(CharacterData.charcterDatas[pair.Key]))
                 {   
                     PowerUpManger.instance.ChageNumberCharacter(pair.Key);
-                    PowerUpManger.instance.LevelPowerUp();
+                    bool upgraded = PowerUpManger.instance.TryLevelPowerUp();
+                    levelUpText.text = upgraded ? "LEVEL UP" : "MAX LEVEL";
                     levelUpText.gameObject.SetActive(true);
                 }
                 else

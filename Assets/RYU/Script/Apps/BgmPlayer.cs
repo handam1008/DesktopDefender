@@ -3,12 +3,19 @@ using UnityEngine;
 
 namespace RYU.Script.Apps
 {
-    //배경음악 재생 목록. 곡이 끝나면 다음 곡으로 넘어가고, 마지막 곡 다음은 처음으로 돌아간다
+    //배경음악 재생 목록. 곡이 끝나면 다음 곡으로 넘어가고, 마지막 곡 다음은 인트로 뒤 첫 곡으로 돌아간다
     [RequireComponent(typeof(AudioSource))]
     public class BgmPlayer : MonoBehaviour
     {
         [SerializeField] private AudioClip[] playlist;
         [SerializeField] private bool playOnStart = true;
+        [Tooltip("게임을 켰을 때 한 번만 트는 앞쪽 곡 수. 그 뒤로는 나머지 곡만 반복한다")]
+        [SerializeField] private int introCount;
+
+        //씬을 다시 불러와도 인트로는 게임을 켠 뒤 한 번만 튼다
+        private static bool _introPlayed;
+        [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
+        private static void ResetIntro() => _introPlayed = false;
 
         private AudioSource _source;
         private bool _paused;
@@ -33,14 +40,17 @@ namespace RYU.Script.Apps
 
         private void Start()
         {
-            if (playOnStart && Count > 0) Play(0);
+            if (playOnStart && Count > 0) Play(_introPlayed ? LoopStart : 0);
+            _introPlayed = true;
         }
+
+        private int LoopStart => Mathf.Clamp(introCount, 0, Count - 1);
 
         private void Update()
         {
             //재생 중이던 곡이 끝났을 때만 넘긴다 (정지·일시정지는 그대로 둔다)
             if (_wasPlaying && !_source.isPlaying && !_paused)
-                Play(Index + 1);
+                Play(Index + 1 < Count ? Index + 1 : LoopStart);
             _wasPlaying = _source.isPlaying;
         }
 

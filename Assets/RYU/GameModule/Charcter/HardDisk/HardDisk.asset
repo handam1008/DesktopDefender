@@ -13,20 +13,28 @@ MonoBehaviour:
   m_Name: HardDisk
   m_EditorClassIdentifier: Assembly-CSharp::RYU.Script.Charcter.CharcterDataSo
   Name: "\uD558\uB4DC\uB514\uC2A4\uD06C"
+  Description: 
   sprite: {fileID: 1208040086343421634, guid: fa961128480bf944c8c61c159043a331, type: 3}
+  prefab: {fileID: 0}
   animatorController: {fileID: 9100000, guid: 65a3ba6e76ea2cb41b2815498d6fad47, type: 2}
   moveSpeed: 0
-  maxHp: 2000
+  baseMaxHp: 2000
   whatIsDetect:
     serializedVersion: 2
     m_Bits: 128
   unitType: 1
+  knockbackList: []
   attackRange: 10
   attackCoolTime: 0
-  attackDmg: 0
+  baseAttackDmg: 0
+  attackSound: {fileID: 0}
   charcterRank: 0
-  level: 1
+  number: 0
+  <WhatIsStrong>k__BackingField: []
+  startingLevel: 1
+  isTower: 1
+  progressionId: 33f56d8859b493f4592845122cc642fd
   spawnStorage: 0
   attackStorage: 0
-  <weight>k__BackingField: 0
-  supportEffect: {fileID: 11400000, guid: 3532f5df61fb69540a726f939e6aabaf, type: 2}
+  <Weight>k__BackingField: 0
+  spawnCoolTime: 0

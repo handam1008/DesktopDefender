@@ -430,6 +430,19 @@ TextureImporter:
     ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
     sprites:
@@ -2809,6 +2822,28 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
+    - serializedVersion: 2
+      name: SpiderSolitaire_Icon
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 1262
+        width: 59
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1f769cf67c5984f4fb4e74460ab94697
+      internalID: 1852806921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     outline: []
     customData: 
     physicsShape: []
@@ -2931,6 +2966,7 @@ TextureImporter:
       SpiderSolitaire_Attack_106: 3772935304981860385
       SpiderSolitaire_Attack_107: 4258307030231991054
       SpiderSolitaire_Attack_108: 1735411391150638790
+      SpiderSolitaire_Icon: 1852806921
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

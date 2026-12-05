@@ -13,11 +13,12 @@ MonoBehaviour:
   m_Name: PlayerTowerSO
   m_EditorClassIdentifier: Assembly-CSharp::RYU.Script.Charcter.CharacterDataSO
   Name: "\uB0B4 \uCEF4\uD4E8\uD130"
+  Description: 
   sprite: {fileID: 21300000, guid: 68b42ea7fb3c3f54ea92440200caf1e5, type: 3}
   prefab: {fileID: 2301906674928791468, guid: 556ae36769e48b24e8f82c2a5361ca2a, type: 3}
   animatorController: {fileID: 9100000, guid: 69f8a89ef73f56047beb60caa81f67f2, type: 2}
   moveSpeed: 0
-  maxHp: 500
+  baseMaxHp: 500
   whatIsDetect:
     serializedVersion: 2
     m_Bits: 128
@@ -26,11 +27,14 @@ MonoBehaviour:
   - 0
   attackRange: 0
   attackCoolTime: 0
-  attackDmg: 0
+  baseAttackDmg: 0
+  attackSound: {fileID: 0}
   charcterRank: 0
   number: 0
   <WhatIsStrong>k__BackingField: []
-  level: 1
+  startingLevel: 1
+  isTower: 1
+  progressionId: 34693f3a31e368445b2b727b9bfb71a1
   spawnStorage: 0
   attackStorage: 0
   <Weight>k__BackingField: 0

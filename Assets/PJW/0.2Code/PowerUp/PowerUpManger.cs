@@ -14,10 +14,12 @@ public class PowerUpManger : MonoBehaviour
         instance = this;
     }
 
-    public void LevelPowerUp()
+    public void LevelPowerUp() => TryLevelPowerUp();
+
+    public bool TryLevelPowerUp()
     {
         CharacterDataSO charater = CharacterDataSoList.charcterDatas[CharacterNumber];
-        PowerUPCalc.PowerUp(ref charater.level,  ref charater.maxHp,ref charater.attackDmg);
+        return PowerUPCalc.PowerUp(charater);
     }
 
     public void ChageNumberCharacter(int number)

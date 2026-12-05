@@ -13,11 +13,12 @@ MonoBehaviour:
   m_Name: Lightworks
   m_EditorClassIdentifier: Assembly-CSharp::KSM._00.Scripts.EnemySO
   Name: Lightworks
+  Description: 
   sprite: {fileID: 21300000, guid: fff5164968caeca4daa5ff08b6bcbd4b, type: 3}
   prefab: {fileID: 2700060650382232712, guid: 8eba64b8365e88641bc0e18662947a13, type: 3}
-  animatorController: {fileID: 0}
+  animatorController: {fileID: 9100000, guid: 232ba566213cc1049a5b46b63078d35d, type: 2}
   moveSpeed: 2.5
-  maxHp: 95
+  baseMaxHp: 95
   whatIsDetect:
     serializedVersion: 2
     m_Bits: 64
@@ -26,6 +27,7 @@ MonoBehaviour:
   - 0.8
   attackRange: 4.3
   attackCoolTime: 3.5
-  attackDmg: 20
+  baseAttackDmg: 20
+  attackSound: {fileID: 0}
   vaccinegauge: 12
   charaterType: 0
