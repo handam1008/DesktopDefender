@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b1ab1c4365af8904280bb8a078f6fc43, type: 3}
+  m_Name: SoundLibrary
+  m_EditorClassIdentifier: Assembly-CSharp::RYU.Script.Sound.SoundLibrary
+  battleBgm: {fileID: 11400000, guid: a1da6ff645f34c842b8c32908a401ae7, type: 2}
+  bossBgm: {fileID: 11400000, guid: 5f20d9b431d11234ba8bb45eb205205f, type: 2}
+  victory: {fileID: 11400000, guid: e76d026478031a740a004bfe29c54afa, type: 2}
+  stageEnter: {fileID: 11400000, guid: 5ddd044f28916624596dce9158e5fbb7, type: 2}
+  battleStart: {fileID: 11400000, guid: 3cf21cfc83678234c80dad1b4d3eea9c, type: 2}
+  gold: {fileID: 11400000, guid: 44cf696e88f37ab46b0958091e838797, type: 2}
+  newCharacterReward: {fileID: 11400000, guid: c64518a7e2e953a429cb917965b136bf, type: 2}
+  levelUp: {fileID: 11400000, guid: 919e86f5b7dcad046b19dfc21fc93de1, type: 2}
+  windowClose: {fileID: 11400000, guid: f445293ec832d09489efafd729aa38c4, type: 2}
+  windowPin: {fileID: 11400000, guid: cd97d17ddcadf264a9eff59dc1478e01, type: 2}
+  summon: {fileID: 11400000, guid: 7f2e0d1dfd988c343b9f38e2a1b6dd51, type: 2}
+  allyHit: {fileID: 11400000, guid: 3fdbfbc513f080149a13e65cf16bed0f, type: 2}
+  enemyHit: {fileID: 11400000, guid: c6432ff1eb04eda49b21ebb75ea6f9a5, type: 2}
+  enemyDeath: {fileID: 11400000, guid: fdf03a0d9faf80b47a547d6b37e098f8, type: 2}
+  knockback: {fileID: 11400000, guid: d363bb4803cf6f2449d239e38ed77d8f, type: 2}
+  enemyTowerHit: {fileID: 11400000, guid: 7718648257836ad4d88e7c439ce1e984, type: 2}
+  gachaStart: {fileID: 11400000, guid: 5ddd044f28916624596dce9158e5fbb7, type: 2}
+  gachaInstall: {fileID: 11400000, guid: 3f53a32cd2ccab74896c78a47402c0b7, type: 2}
+  revealTrash: {fileID: 11400000, guid: 6133fcd089709d04693b34e71f73b869, type: 2}
+  revealNormal: {fileID: 11400000, guid: 04139a5dd2f25ce448b6a9db8d16ca63, type: 2}
+  revealRare: {fileID: 11400000, guid: cadae7f73d692654e919df894950f3d0, type: 2}
+  revealHidden: {fileID: 11400000, guid: b22ce24e87fe0b64d900f73a8d43e7e4, type: 2}
+  gachaNew: {fileID: 11400000, guid: 0117d2792c000fb4a887b32b701acf74, type: 2}
+  gachaDuplicate: {fileID: 11400000, guid: b0a35174157db9844bbadec3fd96fd2c, type: 2}

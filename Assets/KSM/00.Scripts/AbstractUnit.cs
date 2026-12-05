@@ -72,6 +72,13 @@ public abstract class AbstractUnit : MonoBehaviour
         {
             StateMachine.ChangeState(State.Hit);
         };
+
+        //타워 피격음은 따로 정한다 (적 타워: TowerBreakEffect, 우리 타워: 아직 없음)
+        if (TryGetComponent(out RYU.Script.Tower.TowerBreakEffect _)) return;
+        bool isEnemy = UnitSo.unitType == UnitType.Enemy;
+        HpCompo.OnDamaged += () => RYU.Script.Sound.GameSound.Play(lib => isEnemy ? lib.enemyHit : lib.allyHit);
+        HpCompo.OnKnockbacked += () => RYU.Script.Sound.GameSound.Play(lib => lib.knockback);
+        if (isEnemy) HpCompo.OnDeath += () => RYU.Script.Sound.GameSound.Play(lib => lib.enemyDeath);
     }
 
     public virtual void EndAttack()

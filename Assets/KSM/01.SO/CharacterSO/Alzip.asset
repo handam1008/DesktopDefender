@@ -27,6 +27,7 @@ MonoBehaviour:
   attackRange: 2
   attackCoolTime: 2.5
   attackDmg: 24
+  attackSound: {fileID: 0}
   charcterRank: 1
   number: 0
   <WhatIsStrong>k__BackingField: []

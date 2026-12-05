@@ -24,6 +24,8 @@ public class Gacha_probability_Manger : MonoBehaviour
     public static Gacha_probability_Manger instance;
 
     public CharacterDataSO CharacterDataSO { get; private set; }
+    //이번 뽑기가 처음 얻은 캐릭터인지 (아니면 레벨 업)
+    public bool IsNew { get; private set; }
 
 
     private void Awake()
@@ -62,11 +64,13 @@ public class Gacha_probability_Manger : MonoBehaviour
                 if(!CharacterData.currentCharacter.Contains(fristCharacter))
                 {
                     CharacterDataSO = fristCharacter;
+                    IsNew = true;
                     ApplyRankMaterial(CharacterDataSO.charcterRank);
                     CharacterData.currentCharacter = CharacterData.currentCharacter.Append(CharacterDataSO).Distinct().ToArray();
                     return fristCharacter;
                 }
                 CharacterDataSO = CharacterData.charcterDatas[pair.Key];
+                IsNew = !CharacterData.currentCharacter.Contains(CharacterDataSO);
                 ApplyRankMaterial(CharacterDataSO.charcterRank);
 
                 if (CharacterData.currentCharacter.Contains(CharacterData.charcterDatas[pair.Key]))
@@ -96,8 +100,7 @@ public class Gacha_probability_Manger : MonoBehaviour
         float glitch = rank == CharcterRank.RARE ? 1f : 0f;
 
         SetRankEffect(filematerial, hologram, outline, glitch);
-        //압축 해제 창의 종이새는 작아서 효과가 걸리면 잘려 마우스 포인터처럼 보인다. 항상 효과 없이 둔다
-        SetRankEffect(bridMaterail, 0f, 0f, 0f);
+        SetRankEffect(bridMaterail, hologram, outline, glitch);
     }
 
     private static void SetRankEffect(Material mat, float hologram, float outline, float glitch)

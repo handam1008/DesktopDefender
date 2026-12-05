@@ -64,6 +64,7 @@ namespace RYU.Script.Tower
         private void OnHit()
         {
             if (_breaking == this || !isActiveAndEnabled) return;
+            if (TryGetComponent(out Tower _)) Sound.GameSound.Play(lib => lib.enemyTowerHit);
             if (_hit != null) StopCoroutine(_hit);
             _hit = StartCoroutine(Hit());
         }

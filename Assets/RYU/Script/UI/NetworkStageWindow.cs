@@ -62,6 +62,7 @@ namespace RYU.Script.UI
         {
             connectText.SetText($"\\\\{item.ComputerName}에 연결하는 중...");
             connectDialog.SetActive(true);
+            Sound.GameSound.Play(lib => lib.stageEnter);
             for (float t = 0f; t < connectTime; t += Time.deltaTime)
             {
                 connectFill.anchorMax = new Vector2(t / connectTime, 1f);
@@ -80,7 +81,10 @@ namespace RYU.Script.UI
             {
                 _current.SetCleared();
                 if (GiveReward(_current))
+                {
+                    Sound.GameSound.Play(lib => lib.newCharacterReward);
                     tutorial.OnRewardGiven(_current.ClearReward);
+                }
                 int next = System.Array.IndexOf(items, _current) + 1;
                 if (next < items.Length)
                     items[next].Unlock();

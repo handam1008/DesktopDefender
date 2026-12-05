@@ -45,6 +45,7 @@ namespace RYU.Script.UI
             }
             else
                 PowerUPCalc.PowerUp(ref _data.level, ref _data.maxHp, ref _data.attackDmg);
+            Sound.GameSound.Play(lib => lib.levelUp);
             Refresh();
         }
 

@@ -22,10 +22,12 @@ MonoBehaviour:
     serializedVersion: 2
     m_Bits: 128
   unitType: 1
-  knockbackList: []
+  knockbackList:
+  - 0.5
   attackRange: 3.5
   attackCoolTime: 1.2
   attackDmg: 5
+  attackSound: {fileID: 11400000, guid: 8bd5fbe418186fe4c8e63198161efcdf, type: 2}
   charcterRank: 1
   number: 0
   <WhatIsStrong>k__BackingField: []

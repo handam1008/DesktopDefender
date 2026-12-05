@@ -8,10 +8,11 @@ namespace KSM._00.Scripts.Enemy
     {
         [SerializeField] private int count;
 
-        private static readonly Vector2 SlamSize = new Vector2(3f, 3f);
+        //내려찍기 범위: 자기 위치부터 사거리 끝까지 (긴 준비 동작 동안 다가온 적도 맞는다)
+        private Vector2 SlamSize => new Vector2(UnitSo.attackRange, 3f);
 
         private Vector2 SlamCenter =>
-            (Vector2)transform.position + Vector2.right * (Dir * UnitSo.attackRange);
+            (Vector2)transform.position + Vector2.right * (Dir * UnitSo.attackRange * 0.5f);
 
         protected override void Awake()
         {
@@ -35,7 +36,7 @@ namespace KSM._00.Scripts.Enemy
                 return;
             }
 
-            if (count > 3 || target == null) return;
+            if (count > 3) return;
 
           Slam();
         }

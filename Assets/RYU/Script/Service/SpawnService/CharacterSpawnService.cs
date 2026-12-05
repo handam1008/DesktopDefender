@@ -48,6 +48,7 @@ namespace RYU.Script.Service.SpawnService
             character.GetComponent<HealthSystem>().OnDeath += () => storage.MinusStorage(used);
             _nextSpawnTime[data] = Time.time + data.spawnCoolTime;
             Spawned?.Invoke(data, _nextSpawnTime[data]);
+            Sound.GameSound.Play(lib => lib.summon);
             return true;
         }
 
