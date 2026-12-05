@@ -13,11 +13,12 @@ MonoBehaviour:
   m_Name: IMovie
   m_EditorClassIdentifier: Assembly-CSharp::KSM._00.Scripts.EnemySO
   Name: "\uC544\uC774\uBB34\uBE44"
+  Description: 
   sprite: {fileID: 5780008494536214145, guid: b0ce4c4ab7a855dabbd74e356291b1ff, type: 3}
   prefab: {fileID: 6043266772044319355, guid: 7664d6ae91f7fbe43bc3a5ca5f65be98, type: 3}
   animatorController: {fileID: 9100000, guid: 07efdfa351825a75b151011e83c9f229, type: 2}
   moveSpeed: 2
-  maxHp: 400
+  maxHp: 1250
   whatIsDetect:
     serializedVersion: 2
     m_Bits: 64
@@ -26,6 +27,6 @@ MonoBehaviour:
   - 0.5
   attackRange: 1.2
   attackCoolTime: 2.5
-  attackDmg: 30
+  attackDmg: 300
   vaccinegauge: 30
   charaterType: 0

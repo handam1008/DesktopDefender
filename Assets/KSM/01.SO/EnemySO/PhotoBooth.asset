@@ -13,11 +13,12 @@ MonoBehaviour:
   m_Name: PhotoBooth
   m_EditorClassIdentifier: Assembly-CSharp::KSM._00.Scripts.EnemySO
   Name: Photo Booth
+  Description: 
   sprite: {fileID: 21300000, guid: dfaab56e409ab574da08c78ba4edbb3d, type: 3}
   prefab: {fileID: 8234554981267131642, guid: d63178496b1f0ba4f93c86d7dead5f05, type: 3}
   animatorController: {fileID: 9100000, guid: e74767326ad557c46a9d3b0c6a9cb0c3, type: 2}
   moveSpeed: 2
-  maxHp: 140
+  maxHp: 400
   whatIsDetect:
     serializedVersion: 2
     m_Bits: 64
@@ -28,6 +29,6 @@ MonoBehaviour:
   - 0.2
   attackRange: 4.5
   attackCoolTime: 4
-  attackDmg: 15
+  attackDmg: 125
   vaccinegauge: 20
   charaterType: 0
