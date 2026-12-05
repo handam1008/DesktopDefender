@@ -22,6 +22,7 @@ public class GachaRealResultDisplayMoudule : MonoBehaviour,IGachaEnterModule,IGa
 
     private readonly List<GameObject> _toReveal = new();
     private string _rankText;
+    private CharcterRank _rank;
     private bool _revealed;
 
     public void Init()
@@ -46,6 +47,15 @@ public class GachaRealResultDisplayMoudule : MonoBehaviour,IGachaEnterModule,IGa
         await fx.FadeWhiteOut();
         if (this == null || !Application.isPlaying) return;
 
+        //흰 화면이 걷히는 순간 등급 소리, 글자들이 다 나온 뒤 NEW/LEVEL UP 소리
+        RYU.Script.Sound.GameSound.Play(lib => _rank switch
+        {
+            CharcterRank.TRASH => lib.revealTrash,
+            CharcterRank.RARE => lib.revealRare,
+            CharcterRank.HIDDEN => lib.revealHidden,
+            _ => lib.revealNormal,
+        });
+
         //그다음 글자들이 하나씩 튀어나옴
         _revealed = true;
         float delay = 0f;
@@ -57,6 +67,11 @@ public class GachaRealResultDisplayMoudule : MonoBehaviour,IGachaEnterModule,IGa
             fx.PlayPopIn(item.transform, delay);
             delay += fx.TextStagger;
         }
+
+        await Awaitable.WaitForSecondsAsync(delay);
+        if (this == null) return;
+        bool isNew = Gacha_probability_Manger.instance.IsNew;
+        RYU.Script.Sound.GameSound.Play(lib => isNew ? lib.gachaNew : lib.gachaDuplicate);
     }
 
     private void HideLateRevealObjects()
@@ -92,6 +107,7 @@ public class GachaRealResultDisplayMoudule : MonoBehaviour,IGachaEnterModule,IGa
     {
         Debug.Log($"{characterDataSO.Name}");
         imageUI.sprite = characterDataSO.sprite;
+        _rank = characterDataSO.charcterRank;
         switch (characterDataSO.charcterRank)
         {
             case CharcterRank.TRASH:

@@ -22,15 +22,17 @@ MonoBehaviour:
     serializedVersion: 2
     m_Bits: 128
   unitType: 1
-  knockbackList: []
+  knockbackList:
+  - 0.5
   attackRange: 4
   attackCoolTime: 12
   attackDmg: 0
+  attackSound: {fileID: 11400000, guid: 8619c0f77078d4949a0da6eeac58fb9e, type: 2}
   charcterRank: 3
   number: 2
   <WhatIsStrong>k__BackingField: []
   level: 1
   spawnStorage: 200
   attackStorage: 5
-  <Weight>k__BackingField: 5
+  <Weight>k__BackingField: 2.5
   spawnCoolTime: 20

@@ -27,11 +27,12 @@ MonoBehaviour:
   attackRange: 2.5
   attackCoolTime: 3
   attackDmg: 90
+  attackSound: {fileID: 11400000, guid: e3a7b7a1a558289409e6b429b3f2b1aa, type: 2}
   charcterRank: 2
   number: 0
   <WhatIsStrong>k__BackingField: []
   level: 1
   spawnStorage: 220
   attackStorage: 12
-  <Weight>k__BackingField: 7.5
+  <Weight>k__BackingField: 3.75
   spawnCoolTime: 12

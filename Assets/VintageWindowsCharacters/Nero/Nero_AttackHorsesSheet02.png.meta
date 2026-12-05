@@ -374,8 +374,8 @@ TextureImporter:
       name: Nero_AttackHorses_045
       rect:
         serializedVersion: 2
-        x: 586
-        y: 846
+        x: 2254
+        y: 350
         width: 174
         height: 206
       alignment: 0
@@ -396,8 +396,8 @@ TextureImporter:
       name: Nero_AttackHorses_046
       rect:
         serializedVersion: 2
-        x: 1794
-        y: 1066
+        x: 2080
+        y: 348
         width: 174
         height: 208
       alignment: 0
@@ -418,8 +418,8 @@ TextureImporter:
       name: Nero_AttackHorses_047
       rect:
         serializedVersion: 2
-        x: 1618
-        y: 1060
+        x: 1904
+        y: 342
         width: 176
         height: 214
       alignment: 0
@@ -440,8 +440,8 @@ TextureImporter:
       name: Nero_AttackHorses_048
       rect:
         serializedVersion: 2
-        x: 174
-        y: 1054
+        x: 1046
+        y: 336
         width: 178
         height: 220
       alignment: 0
@@ -462,8 +462,8 @@ TextureImporter:
       name: Nero_AttackHorses_049
       rect:
         serializedVersion: 2
-        x: 1132
-        y: 1276
+        x: 0
+        y: 332
         width: 176
         height: 224
       alignment: 0
@@ -484,8 +484,8 @@ TextureImporter:
       name: Nero_AttackHorses_050
       rect:
         serializedVersion: 2
-        x: 1308
-        y: 1276
+        x: 176
+        y: 332
         width: 176
         height: 224
       alignment: 0
@@ -506,8 +506,8 @@ TextureImporter:
       name: Nero_AttackHorses_051
       rect:
         serializedVersion: 2
-        x: 1484
-        y: 1276
+        x: 352
+        y: 332
         width: 174
         height: 224
       alignment: 0
@@ -528,8 +528,8 @@ TextureImporter:
       name: Nero_AttackHorses_052
       rect:
         serializedVersion: 2
-        x: 1658
-        y: 1276
+        x: 526
+        y: 332
         width: 174
         height: 224
       alignment: 0
@@ -550,8 +550,8 @@ TextureImporter:
       name: Nero_AttackHorses_053
       rect:
         serializedVersion: 2
-        x: 1832
-        y: 1276
+        x: 700
+        y: 332
         width: 172
         height: 224
       alignment: 0
@@ -572,8 +572,8 @@ TextureImporter:
       name: Nero_AttackHorses_054
       rect:
         serializedVersion: 2
-        x: 352
-        y: 1054
+        x: 1224
+        y: 336
         width: 170
         height: 220
       alignment: 0
@@ -594,8 +594,8 @@ TextureImporter:
       name: Nero_AttackHorses_055
       rect:
         serializedVersion: 2
-        x: 522
-        y: 1054
+        x: 1394
+        y: 336
         width: 170
         height: 220
       alignment: 0
@@ -616,8 +616,8 @@ TextureImporter:
       name: Nero_AttackHorses_056
       rect:
         serializedVersion: 2
-        x: 1448
-        y: 1056
+        x: 1734
+        y: 338
         width: 170
         height: 218
       alignment: 0
@@ -638,8 +638,8 @@ TextureImporter:
       name: Nero_AttackHorses_057
       rect:
         serializedVersion: 2
-        x: 692
-        y: 1054
+        x: 1564
+        y: 336
         width: 170
         height: 220
       alignment: 0
@@ -660,8 +660,8 @@ TextureImporter:
       name: Nero_AttackHorses_058
       rect:
         serializedVersion: 2
-        x: 0
-        y: 1052
+        x: 872
+        y: 334
         width: 174
         height: 222
       alignment: 0
@@ -682,8 +682,8 @@ TextureImporter:
       name: Nero_AttackHorses_059
       rect:
         serializedVersion: 2
-        x: 1826
-        y: 1506
+        x: 3134
+        y: 570
         width: 176
         height: 228
       alignment: 0
@@ -704,8 +704,8 @@ TextureImporter:
       name: Nero_AttackHorses_060
       rect:
         serializedVersion: 2
-        x: 1092
-        y: 1504
+        x: 2958
+        y: 568
         width: 176
         height: 230
       alignment: 0
@@ -726,8 +726,8 @@ TextureImporter:
       name: Nero_AttackHorses_061
       rect:
         serializedVersion: 2
-        x: 736
-        y: 1504
+        x: 2602
+        y: 568
         width: 178
         height: 230
       alignment: 0
@@ -748,8 +748,8 @@ TextureImporter:
       name: Nero_AttackHorses_062
       rect:
         serializedVersion: 2
-        x: 914
-        y: 1504
+        x: 2780
+        y: 568
         width: 178
         height: 230
       alignment: 0
@@ -770,8 +770,8 @@ TextureImporter:
       name: Nero_AttackHorses_063
       rect:
         serializedVersion: 2
-        x: 0
-        y: 1500
+        x: 1866
+        y: 564
         width: 184
         height: 234
       alignment: 0
@@ -792,8 +792,8 @@ TextureImporter:
       name: Nero_AttackHorses_065
       rect:
         serializedVersion: 2
-        x: 1232
-        y: 1748
+        x: 2990
+        y: 852
         width: 184
         height: 238
       alignment: 0
@@ -814,8 +814,8 @@ TextureImporter:
       name: Nero_AttackHorses_066
       rect:
         serializedVersion: 2
-        x: 1812
-        y: 2038
+        x: 2804
+        y: 850
         width: 186
         height: 240
       alignment: 0
@@ -836,8 +836,8 @@ TextureImporter:
       name: Nero_AttackHorses_068
       rect:
         serializedVersion: 2
-        x: 1624
-        y: 2034
+        x: 2616
+        y: 846
         width: 188
         height: 244
       alignment: 0
@@ -858,8 +858,8 @@ TextureImporter:
       name: Nero_AttackHorses_069
       rect:
         serializedVersion: 2
-        x: 1436
-        y: 2028
+        x: 3136
+        y: 3834
         width: 188
         height: 250
       alignment: 0
@@ -880,8 +880,8 @@ TextureImporter:
       name: Nero_AttackHorses_071
       rect:
         serializedVersion: 2
-        x: 866
-        y: 2020
+        x: 3124
+        y: 3224
         width: 190
         height: 258
       alignment: 0
@@ -902,8 +902,8 @@ TextureImporter:
       name: Nero_AttackHorses_072
       rect:
         serializedVersion: 2
-        x: 1056
-        y: 2020
+        x: 1606
+        y: 832
         width: 190
         height: 258
       alignment: 0
@@ -924,8 +924,8 @@ TextureImporter:
       name: Nero_AttackHorses_074
       rect:
         serializedVersion: 2
-        x: 1246
-        y: 2020
+        x: 1796
+        y: 832
         width: 190
         height: 258
       alignment: 0
@@ -946,8 +946,8 @@ TextureImporter:
       name: Nero_AttackHorses_118
       rect:
         serializedVersion: 2
-        x: 658
-        y: 1990
+        x: 3116
+        y: 2018
         width: 208
         height: 288
       alignment: 0
@@ -968,8 +968,8 @@ TextureImporter:
       name: Nero_AttackHorses_119
       rect:
         serializedVersion: 2
-        x: 444
-        y: 1990
+        x: 1392
+        y: 802
         width: 214
         height: 288
       alignment: 0
@@ -990,8 +990,8 @@ TextureImporter:
       name: Nero_AttackHorses_120
       rect:
         serializedVersion: 2
-        x: 224
-        y: 1986
+        x: 1172
+        y: 798
         width: 220
         height: 292
       alignment: 0
@@ -1012,8 +1012,8 @@ TextureImporter:
       name: Nero_AttackHorses_121
       rect:
         serializedVersion: 2
-        x: 0
-        y: 1986
+        x: 948
+        y: 798
         width: 224
         height: 292
       alignment: 0
@@ -1034,8 +1034,8 @@ TextureImporter:
       name: Nero_AttackHorses_122
       rect:
         serializedVersion: 2
-        x: 1810
-        y: 3548
+        x: 716
+        y: 798
         width: 232
         height: 292
       alignment: 0
@@ -1056,8 +1056,8 @@ TextureImporter:
       name: Nero_AttackHorses_123
       rect:
         serializedVersion: 2
-        x: 1732
-        y: 2278
+        x: 482
+        y: 798
         width: 234
         height: 292
       alignment: 0
@@ -1078,8 +1078,8 @@ TextureImporter:
       name: Nero_AttackHorses_124
       rect:
         serializedVersion: 2
-        x: 1492
-        y: 2278
+        x: 242
+        y: 798
         width: 240
         height: 292
       alignment: 0
@@ -1100,8 +1100,8 @@ TextureImporter:
       name: Nero_AttackHorses_125
       rect:
         serializedVersion: 2
-        x: 1250
-        y: 2278
+        x: 0
+        y: 798
         width: 242
         height: 292
       alignment: 0
@@ -1122,8 +1122,8 @@ TextureImporter:
       name: Nero_AttackHorses_126
       rect:
         serializedVersion: 2
-        x: 762
-        y: 2278
+        x: 2768
+        y: 1098
         width: 244
         height: 292
       alignment: 0
@@ -1144,8 +1144,8 @@ TextureImporter:
       name: Nero_AttackHorses_127
       rect:
         serializedVersion: 2
-        x: 1006
-        y: 2278
+        x: 3012
+        y: 1098
         width: 244
         height: 292
       alignment: 0
@@ -1166,8 +1166,8 @@ TextureImporter:
       name: Nero_AttackHorses_128
       rect:
         serializedVersion: 2
-        x: 258
-        y: 2278
+        x: 2264
+        y: 1098
         width: 252
         height: 292
       alignment: 0
@@ -1188,8 +1188,8 @@ TextureImporter:
       name: Nero_AttackHorses_129
       rect:
         serializedVersion: 2
-        x: 510
-        y: 2278
+        x: 2516
+        y: 1098
         width: 252
         height: 292
       alignment: 0
@@ -1210,8 +1210,8 @@ TextureImporter:
       name: Nero_AttackHorses_130
       rect:
         serializedVersion: 2
-        x: 0
-        y: 2278
+        x: 2006
+        y: 1098
         width: 258
         height: 292
       alignment: 0
@@ -1233,7 +1233,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 1740
-        y: 2578
+        y: 1098
         width: 266
         height: 292
       alignment: 0
@@ -1255,7 +1255,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 1468
-        y: 2578
+        y: 1098
         width: 272
         height: 292
       alignment: 0
@@ -1277,7 +1277,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 1192
-        y: 2578
+        y: 1098
         width: 276
         height: 292
       alignment: 0
@@ -1299,7 +1299,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 912
-        y: 2576
+        y: 1096
         width: 280
         height: 294
       alignment: 0
@@ -1321,7 +1321,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 630
-        y: 2576
+        y: 1096
         width: 282
         height: 294
       alignment: 0
@@ -1342,8 +1342,8 @@ TextureImporter:
       name: Nero_AttackHorses_136
       rect:
         serializedVersion: 2
-        x: 1718
-        y: 2996
+        x: 2916
+        y: 1474
         width: 284
         height: 300
       alignment: 0
@@ -1364,8 +1364,8 @@ TextureImporter:
       name: Nero_AttackHorses_137
       rect:
         serializedVersion: 2
-        x: 1432
-        y: 2988
+        x: 2630
+        y: 1466
         width: 286
         height: 308
       alignment: 0
@@ -1386,8 +1386,8 @@ TextureImporter:
       name: Nero_AttackHorses_138
       rect:
         serializedVersion: 2
-        x: 1144
-        y: 2958
+        x: 1626
+        y: 1436
         width: 288
         height: 338
       alignment: 0
@@ -1408,8 +1408,8 @@ TextureImporter:
       name: Nero_AttackHorses_139
       rect:
         serializedVersion: 2
-        x: 856
-        y: 2916
+        x: 754
+        y: 1394
         width: 288
         height: 380
       alignment: 0
@@ -1430,8 +1430,8 @@ TextureImporter:
       name: Nero_AttackHorses_140
       rect:
         serializedVersion: 2
-        x: 0
-        y: 2870
+        x: 2260
+        y: 1880
         width: 290
         height: 426
       alignment: 0
@@ -1452,8 +1452,8 @@ TextureImporter:
       name: Nero_AttackHorses_141
       rect:
         serializedVersion: 2
-        x: 1040
-        y: 3352
+        x: 742
+        y: 1818
         width: 296
         height: 488
       alignment: 0
@@ -1474,8 +1474,8 @@ TextureImporter:
       name: Nero_AttackHorses_142
       rect:
         serializedVersion: 2
-        x: 338
-        y: 3310
+        x: 2834
+        y: 3554
         width: 302
         height: 530
       alignment: 0
@@ -1496,8 +1496,8 @@ TextureImporter:
       name: Nero_AttackHorses_143
       rect:
         serializedVersion: 2
-        x: 0
-        y: 3296
+        x: 2840
+        y: 2340
         width: 338
         height: 544
       alignment: 0
@@ -1518,8 +1518,8 @@ TextureImporter:
       name: Nero_AttackHorses_144
       rect:
         serializedVersion: 2
-        x: 640
-        y: 3320
+        x: 2724
+        y: 2962
         width: 400
         height: 520
       alignment: 0
@@ -1540,8 +1540,8 @@ TextureImporter:
       name: Nero_AttackHorses_145
       rect:
         serializedVersion: 2
-        x: 1336
-        y: 3378
+        x: 1786
+        y: 1844
         width: 474
         height: 462
       alignment: 0
@@ -1562,8 +1562,8 @@ TextureImporter:
       name: Nero_AttackHorses_146
       rect:
         serializedVersion: 2
-        x: 290
-        y: 2898
+        x: 2550
+        y: 1908
         width: 566
         height: 398
       alignment: 0
@@ -1585,7 +1585,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 0
-        y: 2570
+        y: 1090
         width: 630
         height: 300
       alignment: 0
@@ -1606,8 +1606,8 @@ TextureImporter:
       name: Nero_AttackHorses_148
       rect:
         serializedVersion: 2
-        x: 0
-        y: 1734
+        x: 1986
+        y: 838
         width: 630
         height: 252
       alignment: 0
@@ -1628,8 +1628,8 @@ TextureImporter:
       name: Nero_AttackHorses_149
       rect:
         serializedVersion: 2
-        x: 630
-        y: 1744
+        x: 728
+        y: 556
         width: 602
         height: 242
       alignment: 0
@@ -1650,8 +1650,8 @@ TextureImporter:
       name: Nero_AttackHorses_150
       rect:
         serializedVersion: 2
-        x: 1416
-        y: 1752
+        x: 1330
+        y: 564
         width: 536
         height: 234
       alignment: 0
@@ -1672,8 +1672,8 @@ TextureImporter:
       name: Nero_AttackHorses_151
       rect:
         serializedVersion: 2
-        x: 184
-        y: 1504
+        x: 2050
+        y: 568
         width: 552
         height: 230
       alignment: 0
@@ -1694,10 +1694,10 @@ TextureImporter:
       name: Nero_AttackHorses_152
       rect:
         serializedVersion: 2
-        x: 1268
-        y: 1506
-        width: 558
-        height: 228
+        x: 1042
+        y: 1398
+        width: 584
+        height: 376
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1716,10 +1716,10 @@ TextureImporter:
       name: Nero_AttackHorses_153
       rect:
         serializedVersion: 2
-        x: 0
-        y: 1274
-        width: 562
-        height: 226
+        x: 1488
+        y: 2322
+        width: 616
+        height: 562
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1738,10 +1738,10 @@ TextureImporter:
       name: Nero_AttackHorses_154
       rect:
         serializedVersion: 2
-        x: 562
-        y: 1276
-        width: 570
-        height: 224
+        x: 2076
+        y: 2900
+        width: 648
+        height: 582
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1760,10 +1760,10 @@ TextureImporter:
       name: Nero_AttackHorses_155
       rect:
         serializedVersion: 2
-        x: 862
-        y: 1056
-        width: 586
-        height: 218
+        x: 678
+        y: 2884
+        width: 666
+        height: 598
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1783,9 +1783,9 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 0
-        y: 842
-        width: 586
-        height: 210
+        y: 2884
+        width: 678
+        height: 598
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1804,10 +1804,10 @@ TextureImporter:
       name: Nero_AttackHorses_157
       rect:
         serializedVersion: 2
-        x: 760
-        y: 850
-        width: 592
-        height: 202
+        x: 1420
+        y: 3482
+        width: 690
+        height: 602
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1826,10 +1826,10 @@ TextureImporter:
       name: Nero_AttackHorses_158
       rect:
         serializedVersion: 2
-        x: 1224
-        y: 652
-        width: 612
-        height: 190
+        x: 716
+        y: 3482
+        width: 704
+        height: 602
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1848,10 +1848,10 @@ TextureImporter:
       name: Nero_AttackHorses_159
       rect:
         serializedVersion: 2
-        x: 1224
-        y: 466
-        width: 612
-        height: 184
+        x: 0
+        y: 3482
+        width: 716
+        height: 602
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1870,10 +1870,10 @@ TextureImporter:
       name: Nero_AttackHorses_160
       rect:
         serializedVersion: 2
-        x: 612
-        y: 464
-        width: 612
-        height: 186
+        x: 2110
+        y: 3486
+        width: 724
+        height: 598
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1892,10 +1892,10 @@ TextureImporter:
       name: Nero_AttackHorses_161
       rect:
         serializedVersion: 2
-        x: 0
-        y: 460
-        width: 612
-        height: 190
+        x: 1344
+        y: 2892
+        width: 732
+        height: 590
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1915,9 +1915,9 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 0
-        y: 650
-        width: 612
-        height: 192
+        y: 2306
+        width: 740
+        height: 578
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1936,10 +1936,10 @@ TextureImporter:
       name: Nero_AttackHorses_163
       rect:
         serializedVersion: 2
-        x: 1352
-        y: 858
-        width: 612
-        height: 194
+        x: 740
+        y: 2320
+        width: 748
+        height: 564
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1958,10 +1958,10 @@ TextureImporter:
       name: Nero_AttackHorses_164
       rect:
         serializedVersion: 2
-        x: 612
-        y: 650
-        width: 612
-        height: 192
+        x: 2104
+        y: 2340
+        width: 736
+        height: 544
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1980,10 +1980,10 @@ TextureImporter:
       name: Nero_AttackHorses_165
       rect:
         serializedVersion: 2
-        x: 1252
-        y: 4
-        width: 612
-        height: 138
+        x: 0
+        y: 1774
+        width: 742
+        height: 532
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -2002,10 +2002,10 @@ TextureImporter:
       name: Nero_AttackHorses_166
       rect:
         serializedVersion: 2
-        x: 630
-        y: 4
-        width: 622
-        height: 138
+        x: 1038
+        y: 1830
+        width: 748
+        height: 476
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -2025,9 +2025,9 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 0
-        y: 0
-        width: 630
-        height: 142
+        y: 1390
+        width: 754
+        height: 384
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -2046,10 +2046,10 @@ TextureImporter:
       name: Nero_AttackHorses_168
       rect:
         serializedVersion: 2
-        x: 1228
-        y: 148
-        width: 640
-        height: 146
+        x: 1914
+        y: 1460
+        width: 716
+        height: 314
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -2068,10 +2068,10 @@ TextureImporter:
       name: Nero_AttackHorses_169
       rect:
         serializedVersion: 2
-        x: 578
-        y: 144
-        width: 650
-        height: 150
+        x: 0
+        y: 556
+        width: 728
+        height: 242
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -2090,10 +2090,10 @@ TextureImporter:
       name: Nero_AttackHorses_170
       rect:
         serializedVersion: 2
-        x: 0
-        y: 142
-        width: 578
-        height: 152
+        x: 2380
+        y: 168
+        width: 740
+        height: 164
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -2112,9 +2112,9 @@ TextureImporter:
       name: Nero_AttackHorses_171
       rect:
         serializedVersion: 2
-        x: 1450
-        y: 306
-        width: 578
+        x: 2330
+        y: 8
+        width: 752
         height: 154
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
@@ -2134,9 +2134,9 @@ TextureImporter:
       name: Nero_AttackHorses_172
       rect:
         serializedVersion: 2
-        x: 948
-        y: 304
-        width: 502
+        x: 1566
+        y: 6
+        width: 764
         height: 156
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
@@ -2156,9 +2156,9 @@ TextureImporter:
       name: Nero_AttackHorses_173
       rect:
         serializedVersion: 2
-        x: 446
-        y: 300
-        width: 502
+        x: 792
+        y: 2
+        width: 774
         height: 160
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
@@ -2178,9 +2178,9 @@ TextureImporter:
       name: Nero_AttackHorses_174
       rect:
         serializedVersion: 2
-        x: 300
-        y: 298
-        width: 146
+        x: 0
+        y: 0
+        width: 792
         height: 162
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
@@ -2200,9 +2200,9 @@ TextureImporter:
       name: Nero_AttackHorses_175
       rect:
         serializedVersion: 2
-        x: 0
-        y: 294
-        width: 150
+        x: 1586
+        y: 166
+        width: 794
         height: 166
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
@@ -2222,9 +2222,9 @@ TextureImporter:
       name: Nero_AttackHorses_176
       rect:
         serializedVersion: 2
-        x: 150
-        y: 294
-        width: 150
+        x: 790
+        y: 166
+        width: 796
         height: 166
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
@@ -2244,9 +2244,9 @@ TextureImporter:
       name: Nero_AttackHorses_177
       rect:
         serializedVersion: 2
-        x: 1836
-        y: 480
-        width: 154
+        x: 0
+        y: 162
+        width: 790
         height: 170
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
@@ -2266,9 +2266,9 @@ TextureImporter:
       name: Nero_AttackHorses_178
       rect:
         serializedVersion: 2
-        x: 1836
-        y: 670
-        width: 156
+        x: 2428
+        y: 384
+        width: 794
         height: 172
       alignment: 0
       pivot: {x: 0.5, y: 0.5}

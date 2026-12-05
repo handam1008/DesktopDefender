@@ -8,6 +8,7 @@ using UnityEngine;
     {
         [Header("Default Enemy Setting")]
         public string Name;
+        [TextArea]public string Description;
         public Sprite sprite;
         public GameObject prefab;   
         public RuntimeAnimatorController animatorController;
@@ -22,6 +23,8 @@ using UnityEngine;
         public float attackRange;
         public float attackCoolTime;
         public int attackDmg;
+        //공격이 들어가는 순간 재생 (비워두면 무음)
+        public DevLib.SoundSystem.Runtime.SoundClipSO attackSound;
        
         
 

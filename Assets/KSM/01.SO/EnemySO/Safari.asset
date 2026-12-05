@@ -13,11 +13,12 @@ MonoBehaviour:
   m_Name: Safari
   m_EditorClassIdentifier: Assembly-CSharp::KSM._00.Scripts.EnemySO
   Name: "\uC0AC\uD30C\uB9AC"
+  Description: 
   sprite: {fileID: 21300000, guid: f9698c1889434759ed338606b4cf19f3, type: 3}
   prefab: {fileID: 6043266772044319355, guid: a5fe9ffbcfa18be4d88c18f4160fd1a6, type: 3}
   animatorController: {fileID: 9100000, guid: 2c4e7a65b9b99ed6af5dd418efe21052, type: 2}
   moveSpeed: 2.5
-  maxHp: 150
+  maxHp: 250
   whatIsDetect:
     serializedVersion: 2
     m_Bits: 64
@@ -25,6 +26,7 @@ MonoBehaviour:
   knockbackList: []
   attackRange: 1.5
   attackCoolTime: 2.5
-  attackDmg: 90
+  attackDmg: 80
+  attackSound: {fileID: 11400000, guid: 3ef5eb826b8884b479c28b600e9d2a1f, type: 2}
   vaccinegauge: 15
   charaterType: 0

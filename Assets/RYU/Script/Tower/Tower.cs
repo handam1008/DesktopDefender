@@ -1,5 +1,6 @@
 ﻿using DevLib.ServiceLocator;
 using RYU.Script.Service.StorageService;
+using RYU.Script.Sound;
 using RYU.Script.Stage;
 using UnityEngine;
 using System.Collections;
@@ -12,7 +13,9 @@ namespace RYU.Script.Tower
         [SerializeField] private TestGameEndTrigger trigger;
         private int _count= 0;
         private bool _canCreate = true;
-
+        private HealthSystem _boss;
+        private StageData _bossData;
+        public StageSO Stage => stage;
         protected override void Awake()
         {
             base.Awake();
@@ -29,11 +32,22 @@ namespace RYU.Script.Tower
             ServiceLocator.Get<IStorageService>()?.SetMaxStorage(stage.maxStorage);
             _canCreate = true;
             _count = 0;
+            _boss = null;
+            _bossData = null;
             foreach (var data in stage.stageDates)
             {
                 data.isSpawn = false;
+                if (data.isBoss) _bossData = data;
             }
+            SetTowerVisible(_bossData == null);
+        }
 
+        //보스 스테이지에서는 보스가 움직이는 타워 역할을 하므로 타워는 보이지도 맞지도 않는다. 소환은 계속 타워가 맡는다
+        private void SetTowerVisible(bool visible)
+        {
+            GetComponentInChildren<SpriteRenderer>(true).gameObject.SetActive(visible);
+            GetComponentInChildren<TowerHpText>(true).gameObject.SetActive(visible);
+            ColliderCompo.enabled = visible;
         }
                 
         
@@ -49,6 +63,7 @@ namespace RYU.Script.Tower
 
         private void Win()
         {
+            GameSound.Play(lib => lib.victory);
             GameLoopManager.Instance.ChangeState(CurrentGameType.Victory);
             trigger.End(stage.getGold);
         }
@@ -65,10 +80,11 @@ namespace RYU.Script.Tower
 
         private void HandleDamage()
         {
+            HealthSystem hp = _boss != null ? _boss : HpCompo;
             foreach (var data in stage.stageDates)
             {
                 if (data.percent <= 0 || Mathf.Approximately(data.percent, 100f) || data.isSpawn) continue;
-                if (HpCompo.GetPercentage() > data.percent) continue;
+                if (hp.GetPercentage() > data.percent) continue;
 
                 data.isSpawn = true;
                 StartCoroutine(SpawnGroup(data));
@@ -78,6 +94,7 @@ namespace RYU.Script.Tower
 
         protected override void Update()
         {
+            if (_bossData != null && !_bossData.isSpawn) SpawnBoss();
             if (!_canCreate) return;
             for (int i = 0; i < stage.stageDates.Count; i++)
             {
@@ -110,9 +127,29 @@ namespace RYU.Script.Tower
             for (int i = 0; i < Mathf.Max(1, data.count); i++)
             {
                 if (i > 0) yield return new WaitForSeconds(data.countInterval);
-                GameObject enemy = Instantiate(data.enemy.prefab, transform.position, Quaternion.identity);
+                bool bossAlive = _boss != null && !_boss.Dead;
+                Vector3 spawnPos = bossAlive ? _boss.transform.position : transform.position;
+                GameObject enemy = Instantiate(data.enemy.prefab, spawnPos, Quaternion.identity);
                 Debug.Log(enemy.name + "소환!");
             }
+        }
+
+        //보스는 스테이지 시작과 함께 타워 체력을 이어받아 소환되고, 보스가 죽으면 승리한다
+        private void SpawnBoss()
+        {
+            _bossData.isSpawn = true;
+            GameObject boss = Instantiate(_bossData.enemy.prefab, transform.position, Quaternion.identity);
+            _boss = boss.GetComponent<HealthSystem>();
+            _boss.Init(stage.towerHp, _bossData.enemy);
+            _boss.OnDamaged += HandleDamage;
+            _boss.OnDeath += Win;
+
+            //체력 텍스트는 보스 머리 위에만 띄운다
+            TowerHpText hpText = Instantiate(GetComponentInChildren<TowerHpText>(true), boss.transform);
+            hpText.SetHealth(_boss);
+            float top = boss.GetComponentInChildren<SpriteRenderer>().bounds.max.y;
+            hpText.transform.position = new Vector3(boss.transform.position.x, top + 0.2f, 0f);
+            hpText.gameObject.SetActive(true);
         }
 
         private void OnDisable()

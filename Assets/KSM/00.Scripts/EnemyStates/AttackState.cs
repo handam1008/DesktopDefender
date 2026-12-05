@@ -31,6 +31,7 @@ using UnityEngine;
         {
             base.HandleAttacked();
             _abstractUnit.Attack.Attacking(_abstractUnit);
+            RYU.Script.Sound.GameSound.Play(_abstractUnit.UnitSo.attackSound);
             _abstractUnit.NotifyAttack();
         }
     }

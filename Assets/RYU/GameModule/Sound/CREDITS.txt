@@ -1,0 +1,51 @@
+사운드 출처·라이선스 (2026-12-04 정리)
+
+[BGM] OpenGameArt.org - 모두 CC0 (출처 표기 의무 없음, 아래는 참고용)
+  BGM/BGM_Desktop.wav  "funky menu loop" - iamoneabe  https://opengameart.org/sites/default/files/funkymenuloop.wav
+  BGM/BGM_Battle.ogg  "Rhythm Factory" - Zane Little Music  https://opengameart.org/sites/default/files/rhythm_factory.wav
+  BGM/BGM_Boss.ogg  "Urban Boss Battle" - MintoDog  https://opengameart.org/sites/default/files/urban_boss_battle_bpm135_0.ogg
+  BGM/BGM_Gacha.mp3  "Funked Up" - Joth  https://opengameart.org/sites/default/files/Funked%20Up.mp3
+  BGM/Jingle_Victory.ogg  "Win Jingle" - Fupi  https://opengameart.org/sites/default/files/winfretless_0.ogg
+
+[UI 효과음] Pixabay Content License (출처 표기 의무 없음)
+  UI/UI_WindowClose.mp3  freesound_community-ui-click-43196.mp3
+  UI/UI_WindowPin.mp3  denielcz-immersivecontrol-button-click-sound-463065.mp3
+
+[효과음] Mixkit Free Sound Effects License (https://mixkit.co/license/#sfxFree, 출처 표기 의무 없음)
+  UI/UI_StageEnter.wav  #2529 Sci fi loading operative system  https://mixkit.co/free-sound-effects/
+  UI/UI_BattleStart.wav  #2578 Opening software interface  https://mixkit.co/free-sound-effects/
+  UI/UI_Gold.wav  #2069 Winning a coin, video game  https://mixkit.co/free-sound-effects/
+  UI/UI_NewCharacterReward.wav  #254 Unlock new item game notification  https://mixkit.co/free-sound-effects/
+  UI/UI_LevelUp.wav  #2062 Game experience level increased  https://mixkit.co/free-sound-effects/
+  Battle/Battle_Summon.wav  #3124 Modern technology select  https://mixkit.co/free-sound-effects/
+  Battle/Battle_AllyHit.wav  #2072 Small hit in a game  https://mixkit.co/free-sound-effects/
+  Battle/Battle_EnemyHit.wav  #2185 Electronic retro block hit  https://mixkit.co/free-sound-effects/
+  Battle/Battle_EnemyDeath.wav  #2866 Digital quick tone  https://mixkit.co/free-sound-effects/
+  Battle/Battle_Knockback.wav  #2150 Impact of a blow  https://mixkit.co/free-sound-effects/
+  Battle/Battle_EnemyTowerHit.wav  #2980 Factory metal hard hit  https://mixkit.co/free-sound-effects/
+  Gacha/Gacha_Install.wav  #3122 Technology computer calculations  https://mixkit.co/free-sound-effects/
+  Gacha/Gacha_RevealNormal.wav  #212 Retro game notification  https://mixkit.co/free-sound-effects/
+  Gacha/Gacha_RevealTrash.wav  #213 Arcade retro game over  https://mixkit.co/free-sound-effects/
+  Gacha/Gacha_RevealRare.wav  #1021 Cinematic glitch trailer  https://mixkit.co/free-sound-effects/
+  Gacha/Gacha_RevealHidden.wav  #2059 Game level completed  https://mixkit.co/free-sound-effects/
+  Gacha/Gacha_New.wav  #2063 Completion of a level  https://mixkit.co/free-sound-effects/
+  Gacha/Gacha_Duplicate.wav  #2039 Game success alert  https://mixkit.co/free-sound-effects/
+  Character/Char_WasteBasket.wav  #389 Falling empty can  https://mixkit.co/free-sound-effects/
+  Character/Char_Notepad.wav  #2534 Keyboard  key presses  https://mixkit.co/free-sound-effects/
+  Character/Char_Paint.wav  #1494 Sand swish  https://mixkit.co/free-sound-effects/
+  Character/Char_MousePointer.wav  #275 Fast double click on mouse  https://mixkit.co/free-sound-effects/
+  Character/Char_Calculate.wav  #2520 High tech bleep confirmation  https://mixkit.co/free-sound-effects/
+  Character/Char_InternetExplorer.wav  #2548 Digital signal interference  https://mixkit.co/free-sound-effects/
+  Character/Char_Photoshop.wav  #2384 Paper quick slice  https://mixkit.co/free-sound-effects/
+  Character/Char_MediaPlayer.wav  #1095 Reel to reel rewind  https://mixkit.co/free-sound-effects/
+  Enemy/Enemy_IChat.mp3  #2354 Message pop alert  https://mixkit.co/free-sound-effects/
+  Enemy/Enemy_PaperSlide.wav  #1530 Paper slide  https://mixkit.co/free-sound-effects/
+  Enemy/Enemy_AutoMator.wav  #3117 Mechanical technology movements  https://mixkit.co/free-sound-effects/
+  Enemy/Enemy_Safari.wav  #1493 Swirling whoosh  https://mixkit.co/free-sound-effects/
+  Enemy/Enemy_FaceTime.wav  #1350 Office telephone ring  https://mixkit.co/free-sound-effects/
+  Enemy/Enemy_IMovie.wav  #1438 Vintage camera shutter  https://mixkit.co/free-sound-effects/
+  Enemy/Enemy_AppStore.wav  #3123 Technology notification  https://mixkit.co/free-sound-effects/
+  Enemy/Enemy_Dashboard.wav  #2365 Electric pop  https://mixkit.co/free-sound-effects/
+  Enemy/Enemy_Sherlock.wav  #903 Fast sci fi bleep  https://mixkit.co/free-sound-effects/
+  Enemy/Enemy_TimeMachine.wav  #1093 Glitch sci fi rewind transition  https://mixkit.co/free-sound-effects/
+  Enemy/Enemy_MacOS.mp3  #2523 Futuristic space intro  https://mixkit.co/free-sound-effects/

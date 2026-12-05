@@ -110,6 +110,7 @@ namespace RYU.Script.UI
             _pinItem.onClick.AddListener(() =>
             {
                 HideContextMenu();
+                Sound.GameSound.Play(lib => lib.windowPin);
                 list.InDeckDatas = inDeck
                     ? list.InDeckDatas.Where(d => d != data).ToArray()
                     : list.InDeckDatas.Append(data).ToArray();

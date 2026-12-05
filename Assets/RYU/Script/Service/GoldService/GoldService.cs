@@ -33,6 +33,7 @@ namespace RYU.Script.Service.GoldService
             Gold += gold;
             Save();
             OnChanged?.Invoke();
+            Sound.GameSound.Play(lib => lib.gold);
         }
 
         public bool RemoveGold(int gold)

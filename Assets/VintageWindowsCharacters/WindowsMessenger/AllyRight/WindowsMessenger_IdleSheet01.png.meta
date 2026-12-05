@@ -1,0 +1,806 @@
+fileFormatVersion: 2
+guid: d1176a552e4652ed957898e2469beaed
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8123834141906812932
+    second: WindowsMessenger_Idle_000
+  - first:
+      213: 1485178461239511707
+    second: WindowsMessenger_Idle_002
+  - first:
+      213: 9190451051862891907
+    second: WindowsMessenger_Idle_004
+  - first:
+      213: 6556311726804385647
+    second: WindowsMessenger_Idle_006
+  - first:
+      213: 8591737839564643055
+    second: WindowsMessenger_Idle_008
+  - first:
+      213: 8283134521363405281
+    second: WindowsMessenger_Idle_010
+  - first:
+      213: 804708880925370077
+    second: WindowsMessenger_Idle_012
+  - first:
+      213: 1336251456105378842
+    second: WindowsMessenger_Idle_014
+  - first:
+      213: 8179703603354024634
+    second: WindowsMessenger_Idle_016
+  - first:
+      213: 6224177934802719095
+    second: WindowsMessenger_Idle_018
+  - first:
+      213: 5925294727337272669
+    second: WindowsMessenger_Idle_020
+  - first:
+      213: 7374385059814896108
+    second: WindowsMessenger_Idle_022
+  - first:
+      213: 7974803377527176208
+    second: WindowsMessenger_Idle_024
+  - first:
+      213: 8386753827103450342
+    second: WindowsMessenger_Idle_026
+  - first:
+      213: 8511952412477224190
+    second: WindowsMessenger_Idle_028
+  - first:
+      213: 8840193635026204985
+    second: WindowsMessenger_Idle_030
+  - first:
+      213: 5927353513796146616
+    second: WindowsMessenger_Idle_032
+  - first:
+      213: 2432855650470524152
+    second: WindowsMessenger_Idle_034
+  - first:
+      213: 9076259154971445718
+    second: WindowsMessenger_Idle_036
+  - first:
+      213: 7898496099078240691
+    second: WindowsMessenger_Idle_038
+  - first:
+      213: 5356106187908355263
+    second: WindowsMessenger_Idle_040
+  - first:
+      213: 6522177033264985634
+    second: WindowsMessenger_Idle_042
+  - first:
+      213: 3385394111343857730
+    second: WindowsMessenger_Idle_044
+  - first:
+      213: 1941478991503316582
+    second: WindowsMessenger_Idle_046
+  - first:
+      213: 1806531412071588246
+    second: WindowsMessenger_Idle_048
+  - first:
+      213: 256458495361325175
+    second: WindowsMessenger_Idle_050
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 64
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: WindowsMessenger_Idle_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 222
+        width: 88
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 400cb823c18adb070000000000000000
+      internalID: 8123834141906812932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Idle_002
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 148
+        width: 88
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9a0e3211f96c9410000000000000000
+      internalID: 1485178461239511707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Idle_004
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 74
+        width: 88
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38d17efd98a0b8f70000000000000000
+      internalID: 9190451051862891907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Idle_006
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1132
+        width: 88
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6f37e857c2bcfa50000000000000000
+      internalID: 6556311726804385647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Idle_008
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1056
+        width: 88
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fea588a4b0cfb3770000000000000000
+      internalID: 8591737839564643055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Idle_010
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 980
+        width: 88
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e914a416fa93f270000000000000000
+      internalID: 8283134521363405281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Idle_012
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 904
+        width: 88
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd6a823b676ea2b00000000000000000
+      internalID: 804708880925370077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Idle_014
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 828
+        width: 88
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1472cb9e915b8210000000000000000
+      internalID: 1336251456105378842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Idle_016
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1910
+        width: 88
+        height: 78
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aba36edd615248170000000000000000
+      internalID: 8179703603354024634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Idle_018
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1832
+        width: 88
+        height: 78
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7719db6cad8b06650000000000000000
+      internalID: 6224177934802719095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Idle_020
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1754
+        width: 88
+        height: 78
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d55ee643920ea3250000000000000000
+      internalID: 5925294727337272669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Idle_022
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1676
+        width: 88
+        height: 78
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce1f6370424175660000000000000000
+      internalID: 7374385059814896108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Idle_024
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1598
+        width: 88
+        height: 78
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01cb7176b613cae60000000000000000
+      internalID: 7974803377527176208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Idle_026
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1520
+        width: 88
+        height: 78
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e4262bbb2cb36470000000000000000
+      internalID: 8386753827103450342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Idle_028
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1442
+        width: 88
+        height: 78
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef4fbb2fe97802670000000000000000
+      internalID: 8511952412477224190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Idle_030
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1364
+        width: 88
+        height: 78
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 939f761164daeaa70000000000000000
+      internalID: 8840193635026204985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Idle_032
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1286
+        width: 88
+        height: 78
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b59bf7cd90324250000000000000000
+      internalID: 5927353513796146616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Idle_034
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1208
+        width: 88
+        height: 78
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f4f814035d33c120000000000000000
+      internalID: 2432855650470524152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Idle_036
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 752
+        width: 88
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d9c5750d9955fd70000000000000000
+      internalID: 9076259154971445718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Idle_038
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 676
+        width: 88
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b9fd55aa581d9d60000000000000000
+      internalID: 7898496099078240691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Idle_040
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 600
+        width: 88
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb49c853336b45a40000000000000000
+      internalID: 5356106187908355263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Idle_042
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 524
+        width: 88
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22678fda47d638a50000000000000000
+      internalID: 6522177033264985634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Idle_044
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 448
+        width: 88
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2409957f1065bfe20000000000000000
+      internalID: 3385394111343857730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Idle_046
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 372
+        width: 88
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 666507b3bd481fa10000000000000000
+      internalID: 1941478991503316582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Idle_048
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 296
+        width: 88
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 691ac147fb6121910000000000000000
+      internalID: 1806531412071588246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Idle_050
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 88
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77894ab84af1f8300000000000000000
+      internalID: 256458495361325175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 32107653b44c53d995802795377a9033
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      WindowsMessenger_Idle_000: 8123834141906812932
+      WindowsMessenger_Idle_002: 1485178461239511707
+      WindowsMessenger_Idle_004: 9190451051862891907
+      WindowsMessenger_Idle_006: 6556311726804385647
+      WindowsMessenger_Idle_008: 8591737839564643055
+      WindowsMessenger_Idle_010: 8283134521363405281
+      WindowsMessenger_Idle_012: 804708880925370077
+      WindowsMessenger_Idle_014: 1336251456105378842
+      WindowsMessenger_Idle_016: 8179703603354024634
+      WindowsMessenger_Idle_018: 6224177934802719095
+      WindowsMessenger_Idle_020: 5925294727337272669
+      WindowsMessenger_Idle_022: 7374385059814896108
+      WindowsMessenger_Idle_024: 7974803377527176208
+      WindowsMessenger_Idle_026: 8386753827103450342
+      WindowsMessenger_Idle_028: 8511952412477224190
+      WindowsMessenger_Idle_030: 8840193635026204985
+      WindowsMessenger_Idle_032: 5927353513796146616
+      WindowsMessenger_Idle_034: 2432855650470524152
+      WindowsMessenger_Idle_036: 9076259154971445718
+      WindowsMessenger_Idle_038: 7898496099078240691
+      WindowsMessenger_Idle_040: 5356106187908355263
+      WindowsMessenger_Idle_042: 6522177033264985634
+      WindowsMessenger_Idle_044: 3385394111343857730
+      WindowsMessenger_Idle_046: 1941478991503316582
+      WindowsMessenger_Idle_048: 1806531412071588246
+      WindowsMessenger_Idle_050: 256458495361325175
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

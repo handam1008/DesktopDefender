@@ -9,6 +9,12 @@ namespace RYU.Script.Tower
         [SerializeField] private HealthSystem health;
         [SerializeField] private TextMeshPro text;
 
+        //보스 스테이지에서는 타워 대신 보스의 체력을 보여 준다
+        public void SetHealth(HealthSystem target)
+        {
+            health = target;
+        }
+
         private void LateUpdate()
         {
             int max = health._maxHealth;

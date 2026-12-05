@@ -136,6 +136,7 @@ public class GachaOwner : MonoBehaviour
     {
         //-------------------[뽑기 시작]---------------------
         InitModule<GachaArchiveRevealModule>();//모듈에 시작점에 진입
+        RYU.Script.Sound.GameSound.Play(lib => lib.gachaStart);
 
         //파일 이름 초기화하기
         GachaFileTextManger.Instance.NameFileTitle();

@@ -56,7 +56,11 @@ namespace RYU.Script.UI
             }
 
             if (image.TryGetComponent<Animator>(out var animator) || TryGetComponent(out animator))
+            {
                 animator.runtimeAnimatorController = data.animatorController;
+                foreach (var parameter in animator.parameters)
+                    if (parameter.name == "Wait") animator.SetBool("Wait", true);
+            }
 
             image.sprite = data.sprite;
         }

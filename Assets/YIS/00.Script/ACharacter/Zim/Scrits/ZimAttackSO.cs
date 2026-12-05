@@ -26,7 +26,6 @@ public class ZimAttackSO : AbstractAttackSO
             if(pen.IsConnected)
             {
                 pen.Target.HpCompo.Damage(10, pen.Target);
-                Debug.Log("아이고난 ㅈㄴ 아프다ㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏ");
             }
         }
     }

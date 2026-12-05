@@ -24,6 +24,8 @@ public class Gacha_probability_Manger : MonoBehaviour
     public static Gacha_probability_Manger instance;
 
     public CharacterDataSO CharacterDataSO { get; private set; }
+    //이번 뽑기가 처음 얻은 캐릭터인지 (아니면 레벨 업)
+    public bool IsNew { get; private set; }
 
 
     private void Awake()
@@ -62,11 +64,13 @@ public class Gacha_probability_Manger : MonoBehaviour
                 if(!CharacterData.currentCharacter.Contains(fristCharacter))
                 {
                     CharacterDataSO = fristCharacter;
+                    IsNew = true;
                     ApplyRankMaterial(CharacterDataSO.charcterRank);
                     CharacterData.currentCharacter = CharacterData.currentCharacter.Append(CharacterDataSO).Distinct().ToArray();
                     return fristCharacter;
                 }
                 CharacterDataSO = CharacterData.charcterDatas[pair.Key];
+                IsNew = !CharacterData.currentCharacter.Contains(CharacterDataSO);
                 ApplyRankMaterial(CharacterDataSO.charcterRank);
 
                 if (CharacterData.currentCharacter.Contains(CharacterData.charcterDatas[pair.Key]))
@@ -95,11 +99,14 @@ public class Gacha_probability_Manger : MonoBehaviour
         float outline = rank == CharcterRank.HIDDEN ? 0.98f : 0f;
         float glitch = rank == CharcterRank.RARE ? 1f : 0f;
 
-        foreach (var mat in new[] { bridMaterail, filematerial })
-        {
-            mat.SetFloat("_HologramFade", hologram);
-            mat.SetFloat("_OuterOutlineFade", outline);
-            mat.SetFloat("_GlitchFade", glitch);
-        }
+        SetRankEffect(filematerial, hologram, outline, glitch);
+        SetRankEffect(bridMaterail, hologram, outline, glitch);
+    }
+
+    private static void SetRankEffect(Material mat, float hologram, float outline, float glitch)
+    {
+        mat.SetFloat("_HologramFade", hologram);
+        mat.SetFloat("_OuterOutlineFade", outline);
+        mat.SetFloat("_GlitchFade", glitch);
     }
 }

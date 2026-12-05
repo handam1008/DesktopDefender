@@ -12,6 +12,9 @@ namespace RYU.Script.Feedback
         private Material _baseMaterial;
         private bool _playing;
         private float _endTime;
+        //적 사망 애니가 _GlitchFade를 움직여서 Animator가 평소에 0을 덮어쓴다. 맞는 동안은 그 뒤(LateUpdate)에 1로 되돌린다
+        private static readonly int GlitchFade = Shader.PropertyToID("_GlitchFade");
+        private MaterialPropertyBlock _block;
 
         private void Awake()
         {
@@ -44,7 +47,14 @@ namespace RYU.Script.Feedback
         {
             if (!_playing) return;
             if (Time.time >= _endTime) CancelMaterial();
-            else _renderer.sharedMaterial = hitMaterial;
+            else
+            {
+                _renderer.sharedMaterial = hitMaterial;
+                _block ??= new MaterialPropertyBlock();
+                _renderer.GetPropertyBlock(_block);
+                _block.SetFloat(GlitchFade, 1f);
+                _renderer.SetPropertyBlock(_block);
+            }
         }
 
         public void CancelMaterial()
@@ -53,6 +63,12 @@ namespace RYU.Script.Feedback
             _playing = false;
             if (_renderer.sharedMaterial == hitMaterial) 
                 _renderer.sharedMaterial = _baseMaterial;
+            if (_block != null)
+            {
+                _renderer.GetPropertyBlock(_block);
+                _block.SetFloat(GlitchFade, _baseMaterial.HasProperty(GlitchFade) ? _baseMaterial.GetFloat(GlitchFade) : 0f);
+                _renderer.SetPropertyBlock(_block);
+            }
         }
     }
 }

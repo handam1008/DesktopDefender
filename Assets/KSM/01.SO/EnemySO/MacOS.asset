@@ -13,11 +13,12 @@ MonoBehaviour:
   m_Name: MacOS
   m_EditorClassIdentifier: Assembly-CSharp::KSM._00.Scripts.EnemySO
   Name: "\uB9E5OS"
+  Description: 
   sprite: {fileID: 21300000, guid: 2146ac0f52977c10afdd7a47e150e331, type: 3}
   prefab: {fileID: 6043266772044319355, guid: 193575774d6c8594094e73dddcda744d, type: 3}
   animatorController: {fileID: 9100000, guid: 447bb2b1b6da66a7c7629584a98fe466, type: 2}
   moveSpeed: 1.5
-  maxHp: 600
+  maxHp: 20000
   whatIsDetect:
     serializedVersion: 2
     m_Bits: 64
@@ -27,7 +28,8 @@ MonoBehaviour:
   - 0.5
   - 0.2
   attackRange: 2
-  attackCoolTime: 3
-  attackDmg: 40
+  attackCoolTime: 8
+  attackDmg: 700
+  attackSound: {fileID: 11400000, guid: 6f83e1cf0487b594086e4a8030d02a35, type: 2}
   vaccinegauge: 60
   charaterType: 0
