@@ -15,7 +15,7 @@ namespace RYU.Script.Tower
         private bool _canCreate = true;
         private HealthSystem _boss;
         private StageData _bossData;
-
+        public StageSO Stage => stage;
         protected override void Awake()
         {
             base.Awake();
