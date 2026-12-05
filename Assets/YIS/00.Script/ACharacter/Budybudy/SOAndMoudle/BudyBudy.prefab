@@ -57,7 +57,7 @@ MonoBehaviour:
   _supportUnit: {fileID: 0}
   _whatIsUnit:
     serializedVersion: 2
-    m_Bits: 0
+    m_Bits: 64
 --- !u!114 &-8584474519223313466
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -84,7 +84,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HealthSystem
   <Health>k__BackingField: 0
-  _maxHealth: 0
 --- !u!50 &5026864815465838474
 Rigidbody2D:
   serializedVersion: 5
