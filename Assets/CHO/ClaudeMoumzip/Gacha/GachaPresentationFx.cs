@@ -23,7 +23,8 @@ public class GachaPresentationFx : MonoBehaviour
             if (_instance == null)
             {
                 _instance = FindAnyObjectByType<GachaPresentationFx>();
-                if (_instance == null)
+                // 플레이 중일 때만 새로 만든다 (편집 모드에서 만들면 씬에 저장돼 버림)
+                if (_instance == null && Application.isPlaying)
                     _instance = new GameObject(nameof(GachaPresentationFx)).AddComponent<GachaPresentationFx>();
             }
             return _instance;
@@ -157,13 +158,27 @@ public class GachaPresentationFx : MonoBehaviour
     private void PlayBreakLight(Transform at)
     {
         Vector3 pos = at != null ? at.position : _overlay.position;
-        float size = Mathf.Min(_overlay.rect.width, _overlay.rect.height) * breakLightSize;
-
-        BurstGlow(_lightCore, pos, size, 0.25f, 1f, 1f, breakLightDuration);              // 밝은 중심
-        BurstGlow(_lightHalo, pos, size * 1.6f, 0.5f, 1.3f, 0.55f, breakLightDuration * 1.4f); // 퍼지는 빛
+        PlayLightBurst(pos, breakLightColor, 1f);
     }
 
-    private void BurstGlow(Image img, Vector3 pos, float size, float fromScale, float toScale, float startAlpha, float duration)
+    // 원하는 위치·색·크기로 빛 한 번 번쩍 (HIDDEN 연출 등에서 사용)
+    public void PlayLightBurst(Vector3 pos, Color color, float sizeScale)
+    {
+        if (!EnsureOverlay()) return;
+        float size = Mathf.Min(_overlay.rect.width, _overlay.rect.height) * breakLightSize * sizeScale;
+
+        BurstGlow(_lightCore, pos, size, 0.25f, 1f, 1f, breakLightDuration, color);              // 밝은 중심
+        BurstGlow(_lightHalo, pos, size * 1.6f, 0.5f, 1.3f, 0.55f, breakLightDuration * 1.4f, color); // 퍼지는 빛
+    }
+
+    // 화면 전체 흔들림 (HIDDEN 연출 등에서 사용)
+    public void ShakeScreen(float strength, float duration)
+    {
+        if (!EnsureOverlay()) return;
+        Shake(strength, duration);
+    }
+
+    private void BurstGlow(Image img, Vector3 pos, float size, float fromScale, float toScale, float startAlpha, float duration, Color color)
     {
         img.DOKill();
         RectTransform rt = img.rectTransform;
@@ -171,11 +186,11 @@ public class GachaPresentationFx : MonoBehaviour
         rt.sizeDelta = new Vector2(size, size);
         rt.localScale = Vector3.one * fromScale;
         img.enabled = true;
-        SetAlpha(img, breakLightColor, startAlpha);
+        SetAlpha(img, color, startAlpha);
 
         DOTween.Sequence()
             .Join(DOVirtual.Float(fromScale, toScale, duration, s => rt.localScale = Vector3.one * s).SetEase(Ease.OutCubic))
-            .Join(DOVirtual.Float(startAlpha, 0f, duration, a => SetAlpha(img, breakLightColor, a)).SetEase(Ease.InQuad))
+            .Join(DOVirtual.Float(startAlpha, 0f, duration, a => SetAlpha(img, color, a)).SetEase(Ease.InQuad))
             .OnComplete(() => img.enabled = false)
             .SetTarget(img)
             .SetLink(img.gameObject);
@@ -337,6 +352,10 @@ public class GachaPresentationFx : MonoBehaviour
 
     private bool EnsureOverlay()
     {
+        // 플레이를 끈 뒤 멈춘 연출의 뒷부분이 실행돼도 편집 모드 씬에는 아무것도 만들지 않음
+        // (이전에 흰 화면 레이어가 씬에 저장됐던 원인)
+        if (!Application.isPlaying) return false;
+
         if (_overlay != null)
         {
             _overlay.SetAsLastSibling();
@@ -354,6 +373,7 @@ public class GachaPresentationFx : MonoBehaviour
             return false;
         }
 
+        RemoveStaleOverlay(targetCanvas.transform, "GachaFx_Overlay");
         _overlay = new GameObject("GachaFx_Overlay", typeof(RectTransform)).GetComponent<RectTransform>();
         _overlay.SetParent(targetCanvas.transform, false);
         Stretch(_overlay);
@@ -372,6 +392,19 @@ public class GachaPresentationFx : MonoBehaviour
         _lightCore = CreateImage("BreakLight_Core", _glowSprite, false);
         _white = CreateImage("WhiteFlash", null, true);
         return true;
+    }
+
+    // 실행 중에 만든 연출 레이어가 실수로 씬에 저장돼 남아 있으면 먼저 지운다
+    // (그대로 두면 저장될 때 켜져 있던 흰 화면 등이 뽑기 화면을 계속 가림)
+    public static void RemoveStaleOverlay(Transform canvas, string overlayName)
+    {
+        for (int i = canvas.childCount - 1; i >= 0; i--)
+        {
+            Transform child = canvas.GetChild(i);
+            if (child.name != overlayName) continue;
+            child.gameObject.SetActive(false); // Destroy는 프레임 끝에 되니 바로 안 보이게
+            Destroy(child.gameObject);
+        }
     }
 
     private Image CreateImage(string objName, Sprite sprite, bool stretch)

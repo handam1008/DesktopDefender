@@ -14,6 +14,8 @@ namespace RYU.Script.Gacha
         [SerializeField] private TextMeshProUGUI _balanceText;
         [SerializeField] private int _drawOncePrice = 1000;
         [SerializeField] private TextMeshProUGUI _drawOncePriceText;
+        [SerializeField] private int _drawTenPrice = 10000;
+        [SerializeField] private TextMeshProUGUI _drawTenPriceText;
         [SerializeField] private Button[] _drawButtons;
         [SerializeField] private TextMeshProUGUI _statusText;
 
@@ -44,6 +46,8 @@ namespace RYU.Script.Gacha
             _balanceText.SetText("보유 골드 " + _gold.Gold);
             if (_drawOncePriceText != null)
                 _drawOncePriceText.SetText(FirstDrawFree ? "무료" : $"{_drawOncePrice:N0} G");
+            if (_drawTenPriceText != null)
+                _drawTenPriceText.SetText($"{_drawTenPrice:N0} G");
         }
 
         //전투 중에는 뽑기 버튼을 막는다
@@ -65,6 +69,15 @@ namespace RYU.Script.Gacha
             else if (!_gold.RemoveGold(_drawOncePrice)) return;
 
             SceneManager.LoadScene("GachaScene");
+        }
+
+        //10회 뽑기 (첫 무료는 1회 뽑기에만 적용)
+        public void DrawTen()
+        {
+            if (_gold == null || GameLoopManager.Instance.IsBattling) return;
+            if (!_gold.RemoveGold(_drawTenPrice)) return;
+
+            SceneManager.LoadScene("Gacha10Scene");
         }
     }
 }

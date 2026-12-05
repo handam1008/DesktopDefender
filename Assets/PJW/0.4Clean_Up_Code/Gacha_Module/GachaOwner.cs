@@ -75,6 +75,9 @@ public class GachaOwner : MonoBehaviour
 
     public void InitModule<T>()
     {
+        //플레이를 끈 뒤 남아 있던 async 흐름이 이어서 실행되면 편집 모드 씬을 건드리므로 무시
+        if (!Application.isPlaying) return;
+
         if (_currentModule is not IGachaEnterModule initmodule)
             throw new OperationCanceledException("지금 접근한 모듈은 진입점이 존재하지 않는 모듈입니다.");
 
@@ -84,6 +87,8 @@ public class GachaOwner : MonoBehaviour
 
     public void PlayModule<T>()
     {
+        if (!Application.isPlaying) return;
+
         if (_currentModule is not IGachaPlayModule playmodule)
             throw new OperationCanceledException("지금 접근한 모듈은 실행점이 존재하지 않는 모듈입니다.");
 
@@ -92,6 +97,8 @@ public class GachaOwner : MonoBehaviour
 
     public void MarkModule<T>()
     {
+        if (!Application.isPlaying) return;
+
         if (_currentModule is not IGachaMarkModule markmodule)
             throw new InvalidOperationException("지금 접근한 모듈은 표시점이 존재하지 않는 모듈입니다.");
 
@@ -100,6 +107,8 @@ public class GachaOwner : MonoBehaviour
 
     public void ChangeModule<T> ()
     {
+        if (!Application.isPlaying) return;
+
         if(!_moduleDict.TryGetValue(typeof(T), out var nextmodule))
             throw new OperationCanceledException("지금 접근한 모듈은 현제 등록되어 있지 않는 모듈입니다.");
 
@@ -187,11 +196,35 @@ public class GachaOwner : MonoBehaviour
         MarkModule<GachaResultDisplayMoudule>();
     }
 
+    //HIDDEN 전용: 새 격추(슬로우 모션) → 압축 경고 폭주 → 0.5초 암전 → 큰거등장 → 흰 화면 (파일 깨기 단계 없음)
+    async Task ShowHiddenAsync()
+    {
+        //압축해제 창이 내려올 때까지 대기
+        await finshThevfx0010.Task;
+        await GachaHiddenSequence.Instance.PlayAsync();
+        //흰 화면 뒤에서 결과 화면으로 교체 (흰색이 걷히는 건 결과 모듈에서)
+        ChangeModule<GachaRealResultDisplayMoudule>();
+    }
+
+    private bool IsHiddenDraw()
+    {
+        GachaHiddenSequence hidden = GachaHiddenSequence.Instance;
+        if (hidden != null && hidden.ForceForTest) return true;
+        return currentCharacterData != null && currentCharacterData.charcterRank == CharcterRank.HIDDEN;
+    }
+
     public async void ShowGachaAsync()
     {
         await ShowArchiveAsync();
-        await ShowFielAsync();
-        await InteractioFielAsync();
+        if (IsHiddenDraw())
+        {
+            await ShowHiddenAsync();
+        }
+        else
+        {
+            await ShowFielAsync();
+            await InteractioFielAsync();
+        }
         await ShowResultAsync();
     }
 

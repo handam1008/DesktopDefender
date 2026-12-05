@@ -2334,6 +2334,75 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 5442328465050226082, guid: 8d735efa9b0e34243a6e7c38fc6ebb45, type: 3}
   m_PrefabInstance: {fileID: 1496963446}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &296126290
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 296126292}
+  - component: {fileID: 296126291}
+  m_Layer: 0
+  m_Name: GachaPresentationFx
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &296126291
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 296126290}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c5a604f1f3983114e8c237d730a89146, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GachaPresentationFx
+  targetCanvas: {fileID: 394151119}
+  clickShakeStrength: 12
+  clickShakeGrow: 6
+  clickShakeDuration: 0.18
+  useClickVignette: 1
+  vignetteMaxAlpha: 0.55
+  vignetteInner: 0.45
+  vignetteStepDuration: 0.15
+  vignetteReleaseDuration: 0.4
+  breakLightColor: {r: 1, g: 0.97, b: 0.85, a: 1}
+  breakLightSize: 0.75
+  breakLightDuration: 0.35
+  breakShakeStrength: 28
+  breakShakeDuration: 0.3
+  windowPopScale: 1.08
+  windowPopDuration: 0.08
+  windowShrinkDuration: 0.3
+  fileFlyDelay: 0.2
+  fileFlyDuration: 0.45
+  fileFlyTilt: 10
+  whiteInDuration: 0.1
+  whiteOutDuration: 0.5
+  whiteOutEase: 5
+  textPopDuration: 0.3
+  textStagger: 0.12
+--- !u!4 &296126292
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 296126290}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &303911884
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -16638,6 +16707,7 @@ MonoBehaviour:
   resultUi: {fileID: 1471341076}
   imageUI: {fileID: 807372201}
   textUI: {fileID: 223601450}
+  lateRevealObjects: []
 --- !u!1 &1936226787
 GameObject:
   m_ObjectHideFlags: 0
@@ -17425,6 +17495,110 @@ RectTransform:
   m_CorrespondingSourceObject: {fileID: 4625542016702376649, guid: 8d735efa9b0e34243a6e7c38fc6ebb45, type: 3}
   m_PrefabInstance: {fileID: 1951159625}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1951426026
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1951426028}
+  - component: {fileID: 1951426027}
+  m_Layer: 0
+  m_Name: GachaTest
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1951426027
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1951426026}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 07be4fd95596f1d4aac6f6e490156a0d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GachaHiddenSequence
+  forceForTest: 1
+  bird: {fileID: 0}
+  progressSegments: {fileID: 0}
+  extractionMessage: {fileID: 0}
+  remainingTime: {fileID: 0}
+  warningTemplate: {fileID: 0}
+  fontSource: {fileID: 0}
+  progressStep: 0.03
+  shotDelay: 0.3
+  shotDuration: 0.35
+  shotArcHeight: 220
+  birdFallDistance: 700
+  birdFallDuration: 0.7
+  afterHitDelay: 0.5
+  slingshotScale: 2
+  stoneSize: 30
+  slingshotWood: {r: 0.55, g: 0.35, b: 0.17, a: 1}
+  slingshotBand: {r: 0.62, g: 0.16, b: 0.16, a: 1}
+  stoneColor: {r: 0.33, g: 0.35, b: 0.38, a: 1}
+  slowTimeScale: 0.15
+  slowStartAt: 0.75
+  slowHold: 0.6
+  slowRecover: 0.35
+  warningCount: 40
+  warningFirstInterval: 0.16
+  warningAccel: 0.85
+  warningMinInterval: 0.03
+  warningScale: 0.45
+  afterWarningDelay: 0.4
+  failMessage: "\uC555\uCD95 \uD574\uC81C \uC2E4\uD328!"
+  warningTitle: "\uC555\uCD95 \uACBD\uACE0"
+  warningHeadings:
+  - "\uC555\uCD95 \uD574\uC81C \uC2E4\uD328!"
+  - "CRC \uC624\uB958"
+  - "\uD30C\uC77C\uC774 \uC190\uC0C1\uB418\uC5C8\uC2B5\uB2C8\uB2E4"
+  - "\uCE58\uBA85\uC801\uC778 \uC624\uB958"
+  - "\uC54C \uC218 \uC5C6\uB294 \uC555\uCD95 \uD615\uC2DD"
+  warningBodies:
+  - "\uC555\uCD95 \uD30C\uC77C\uC758 \uB370\uC774\uD130\uAC00 \uC62C\uBC14\uB974\uC9C0
+    \uC54A\uC2B5\uB2C8\uB2E4."
+  - "\uC54C \uC218 \uC5C6\uB294 \uD30C\uC77C\uC774 \uC555\uCD95\uC744 \uAC70\uBD80\uD588\uC2B5\uB2C8\uB2E4."
+  - "\uC0C8\uAC00 \uCD94\uB77D\uD558\uC5EC \uC804\uC1A1\uC774 \uC911\uB2E8\uB418\uC5C8\uC2B5\uB2C8\uB2E4."
+  - "\uC774 \uD30C\uC77C\uC740 \uC555\uCD95 \uD574\uC81C\uD560 \uC218 \uC5C6\uC2B5\uB2C8\uB2E4.\n\uADF8\uB798\uB3C4
+    \uACC4\uC18D\uD558\uC2DC\uACA0\uC2B5\uB2C8\uAE4C?"
+  - "\uBA54\uBAA8\uB9AC\uAC00 \uBD80\uC871\uD569\uB2C8\uB2E4. \uAE30\uAC00\uB9C9\uD78C
+    \uAC83\uC774 \uB4E4\uC5B4 \uC788\uC2B5\uB2C8\uB2E4."
+  blackoutTime: 0.5
+  titles:
+  - "\uC885\uAC74\uAE09"
+  - "\uD070\uAC70\uB4F1\uC7A5"
+  - "\uC62C\uAC8C\uC654\uB2E4"
+  title: 
+  titleFontSize: 220
+  titleColor: {r: 1, g: 0.84, b: 0.29, a: 1}
+  titleOutline: {r: 0.24, g: 0.27, b: 0.31, a: 1}
+  burstColor: {r: 1, g: 0.9, b: 0.55, a: 1}
+  letterInterval: 0.35
+  letterShake: 22
+  letterShakeGrow: 10
+  titleHold: 0.9
+--- !u!4 &1951426028
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1951426026}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 3.98424, y: 0.60835, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1958782696
 GameObject:
   m_ObjectHideFlags: 0
@@ -19180,3 +19354,5 @@ SceneRoots:
   - {fileID: 394151120}
   - {fileID: 1012168897}
   - {fileID: 1150021576}
+  - {fileID: 1951426028}
+  - {fileID: 296126292}

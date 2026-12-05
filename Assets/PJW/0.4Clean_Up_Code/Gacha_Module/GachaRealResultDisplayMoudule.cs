@@ -44,7 +44,7 @@ public class GachaRealResultDisplayMoudule : MonoBehaviour,IGachaEnterModule,IGa
 
         //하얀 화면이 0.5초 동안 걷힘
         await fx.FadeWhiteOut();
-        if (this == null) return;
+        if (this == null || !Application.isPlaying) return;
 
         //그다음 글자들이 하나씩 튀어나옴
         _revealed = true;
