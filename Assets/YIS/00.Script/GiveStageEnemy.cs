@@ -1,6 +1,7 @@
 using RYU.Script.Tower;
 using UnityEngine;
 
+
 public class GiveStageEnemy : MonoBehaviour
 {
     [SerializeField] private EnemySOList enemylist;
@@ -13,7 +14,10 @@ public class GiveStageEnemy : MonoBehaviour
 
     private void OnEnable()
     {
-        //enemylist.AddEnemy(tower.stage);
+        var stage = tower.Stage;
+
+        enemylist.AddEnemy(stage);
+        
     }
 }
     

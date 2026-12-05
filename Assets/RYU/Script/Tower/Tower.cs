@@ -12,7 +12,7 @@ namespace RYU.Script.Tower
         [SerializeField] private TestGameEndTrigger trigger;
         private int _count= 0;
         private bool _canCreate = true;
-
+        public StageSO Stage => stage;
         protected override void Awake()
         {
             base.Awake();
