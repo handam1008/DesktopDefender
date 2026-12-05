@@ -1,0 +1,1716 @@
+fileFormatVersion: 2
+guid: e6172bdabdb1573da6cfae1f3a8501e2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4281987595028156947
+    second: Lighthing_Attack_022
+  - first:
+      213: 6168437120051605275
+    second: Lighthing_Attack_023
+  - first:
+      213: 7138078736510618159
+    second: Lighthing_Attack_024
+  - first:
+      213: 5524496615587015970
+    second: Lighthing_Attack_025
+  - first:
+      213: 8801708478442561077
+    second: Lighthing_Attack_026
+  - first:
+      213: 5657323994222925407
+    second: Lighthing_Attack_027
+  - first:
+      213: 8350123496041500152
+    second: Lighthing_Attack_028
+  - first:
+      213: 1764402606620395484
+    second: Lighthing_Attack_029
+  - first:
+      213: 2258798230309356355
+    second: Lighthing_Attack_030
+  - first:
+      213: 7385456952004339699
+    second: Lighthing_Attack_031
+  - first:
+      213: 7864743245464111643
+    second: Lighthing_Attack_032
+  - first:
+      213: 8291229015713369889
+    second: Lighthing_Attack_033
+  - first:
+      213: 2653531444174641679
+    second: Lighthing_Attack_034
+  - first:
+      213: 3175977419282170850
+    second: Lighthing_Attack_037
+  - first:
+      213: 2410841444557169037
+    second: Lighthing_Attack_038
+  - first:
+      213: 3606760950631264337
+    second: Lighthing_Attack_039
+  - first:
+      213: 4943283477448624309
+    second: Lighthing_Attack_040
+  - first:
+      213: 7808616470011770471
+    second: Lighthing_Attack_041
+  - first:
+      213: 5853132808094136722
+    second: Lighthing_Attack_042
+  - first:
+      213: 4486528088815235277
+    second: Lighthing_Attack_043
+  - first:
+      213: 4238838811128605799
+    second: Lighthing_Attack_053
+  - first:
+      213: 2994218181166824292
+    second: Lighthing_Attack_054
+  - first:
+      213: 1858535500177981603
+    second: Lighthing_Attack_055
+  - first:
+      213: 2042528494793299717
+    second: Lighthing_Attack_056
+  - first:
+      213: 8571127978758241298
+    second: Lighthing_Attack_057
+  - first:
+      213: 4207597031049041740
+    second: Lighthing_Attack_058
+  - first:
+      213: 310078353312437526
+    second: Lighthing_Attack_059
+  - first:
+      213: 2548167587709149799
+    second: Lighthing_Attack_065
+  - first:
+      213: 3673884241726100998
+    second: Lighthing_Attack_066
+  - first:
+      213: 2419464497018294470
+    second: Lighthing_Attack_067
+  - first:
+      213: 3741973493376865167
+    second: Lighthing_Attack_068
+  - first:
+      213: 483246692102154888
+    second: Lighthing_Attack_069
+  - first:
+      213: 6773465339720108885
+    second: Lighthing_Attack_070
+  - first:
+      213: 8470860734445546501
+    second: Lighthing_Attack_071
+  - first:
+      213: 5512887633260904067
+    second: Lighthing_Attack_072
+  - first:
+      213: 9026760767784091872
+    second: Lighthing_Attack_077
+  - first:
+      213: 4960755971482736056
+    second: Lighthing_Attack_078
+  - first:
+      213: 3827667796315942229
+    second: Lighthing_Attack_079
+  - first:
+      213: 5583795602312773301
+    second: Lighthing_Attack_080
+  - first:
+      213: 2123181067071254160
+    second: Lighthing_Attack_081
+  - first:
+      213: 1668465744849456280
+    second: Lighthing_Attack_082
+  - first:
+      213: 5481050704115312449
+    second: Lighthing_Attack_083
+  - first:
+      213: 5331319800811829514
+    second: Lighthing_Attack_084
+  - first:
+      213: 4719693953110078600
+    second: Lighthing_Attack_085
+  - first:
+      213: 7169449029129962536
+    second: Lighthing_Attack_086
+  - first:
+      213: 1984827293832556614
+    second: Lighthing_Attack_092
+  - first:
+      213: 2291815472010805702
+    second: Lighthing_Attack_094
+  - first:
+      213: 6714699281844239335
+    second: Lighthing_Attack_095
+  - first:
+      213: 6298880703259025907
+    second: Lighthing_Attack_096
+  - first:
+      213: 6628868184953819841
+    second: Lighthing_Attack_097
+  - first:
+      213: 3972013761994435007
+    second: Lighthing_Attack_098
+  - first:
+      213: 3020407581180955420
+    second: Lighthing_Attack_099
+  - first:
+      213: 8640020514984616133
+    second: Lighthing_Attack_100
+  - first:
+      213: 9041513566015173997
+    second: Lighthing_Attack_101
+  - first:
+      213: 9008012772690479586
+    second: Lighthing_Attack_103
+  - first:
+      213: 7861277140989189021
+    second: Lighthing_Attack_104
+  - first:
+      213: 8911683864076830262
+    second: Lighthing_Attack_105
+  - first:
+      213: 8932124577015501988
+    second: Lighthing_Attack_106
+  - first:
+      213: 5915902760664219770
+    second: Lighthing_Attack_113
+  - first:
+      213: 9141261513858082647
+    second: Lighthing_Attack_284
+  - first:
+      213: 8039379957693379262
+    second: Lighthing_Attack_288
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 64
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Lighthing_Attack_022
+      rect:
+        serializedVersion: 2
+        x: 906
+        y: 168
+        width: 141
+        height: 95
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 312584ed70dac6b30000000000000000
+      internalID: 4281987595028156947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Attack_023
+      rect:
+        serializedVersion: 2
+        x: 447
+        y: 162
+        width: 153
+        height: 101
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1f620001e0ba9550000000000000000
+      internalID: 6168437120051605275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Attack_024
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 162
+        width: 153
+        height: 101
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2a0c7caacc8f0360000000000000000
+      internalID: 7138078736510618159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Attack_025
+      rect:
+        serializedVersion: 2
+        x: 753
+        y: 162
+        width: 153
+        height: 101
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22d69eed664faac40000000000000000
+      internalID: 5524496615587015970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Attack_026
+      rect:
+        serializedVersion: 2
+        x: 475
+        y: 263
+        width: 153
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53edc1a4a33f52a70000000000000000
+      internalID: 8801708478442561077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Attack_027
+      rect:
+        serializedVersion: 2
+        x: 628
+        y: 263
+        width: 151
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5693fee23ad28e40000000000000000
+      internalID: 5657323994222925407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Attack_028
+      rect:
+        serializedVersion: 2
+        x: 779
+        y: 263
+        width: 151
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fd423c241991e370000000000000000
+      internalID: 8350123496041500152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Attack_029
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 263
+        width: 151
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd7c16092da6c7810000000000000000
+      internalID: 1764402606620395484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Attack_030
+      rect:
+        serializedVersion: 2
+        x: 1081
+        y: 263
+        width: 151
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 343ced8d50dd85f10000000000000000
+      internalID: 2258798230309356355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Attack_031
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 160
+        width: 151
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f76820d7f96e7660000000000000000
+      internalID: 7385456952004339699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Attack_032
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 160
+        width: 149
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1a8a83005e252d60000000000000000
+      internalID: 7864743245464111643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Attack_033
+      rect:
+        serializedVersion: 2
+        x: 1098
+        y: 469
+        width: 147
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12fc1096cdc501370000000000000000
+      internalID: 8291229015713369889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Attack_034
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 160
+        width: 147
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0adb5a1acc33d420000000000000000
+      internalID: 2653531444174641679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Attack_037
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 263
+        width: 157
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e3c9f2c2a6531c20000000000000000
+      internalID: 3175977419282170850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Attack_038
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 263
+        width: 159
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d81ae984587057120000000000000000
+      internalID: 2410841444557169037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Attack_039
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 263
+        width: 159
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1507024a9f9cd0230000000000000000
+      internalID: 3606760950631264337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Attack_040
+      rect:
+        serializedVersion: 2
+        x: 1050
+        y: 366
+        width: 165
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b80261d1221a9440000000000000000
+      internalID: 4943283477448624309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Attack_041
+      rect:
+        serializedVersion: 2
+        x: 883
+        y: 366
+        width: 167
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 766f052ce47cd5c60000000000000000
+      internalID: 7808616470011770471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Attack_042
+      rect:
+        serializedVersion: 2
+        x: 714
+        y: 366
+        width: 169
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 299b2a917418a3150000000000000000
+      internalID: 5853132808094136722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Attack_043
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 366
+        width: 171
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc0f4a0b689534e30000000000000000
+      internalID: 4486528088815235277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Attack_053
+      rect:
+        serializedVersion: 2
+        x: 1057
+        y: 984
+        width: 187
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76ca57db07163da30000000000000000
+      internalID: 4238838811128605799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Attack_054
+      rect:
+        serializedVersion: 2
+        x: 782
+        y: 675
+        width: 187
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46bf67c52999d8920000000000000000
+      internalID: 2994218181166824292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Attack_055
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 675
+        width: 187
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a0cf82c038dac910000000000000000
+      internalID: 1858535500177981603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Attack_056
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 675
+        width: 189
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50794cf18d4885c10000000000000000
+      internalID: 2042528494793299717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Attack_057
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 572
+        width: 187
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21cfb422c73c2f670000000000000000
+      internalID: 8571127978758241298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Attack_058
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 572
+        width: 187
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c479aa9f433646a30000000000000000
+      internalID: 4207597031049041740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Attack_059
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 675
+        width: 197
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 615d9b59e9e9d4400000000000000000
+      internalID: 310078353312437526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Attack_065
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 881
+        width: 207
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76261959be8ec5320000000000000000
+      internalID: 2548167587709149799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Attack_066
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 881
+        width: 207
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6065df5b0424cf230000000000000000
+      internalID: 3673884241726100998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Attack_067
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 881
+        width: 207
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c0d173242aa39120000000000000000
+      internalID: 2419464497018294470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Attack_068
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 881
+        width: 207
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f83d7aff0192ee330000000000000000
+      internalID: 3741973493376865167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Attack_069
+      rect:
+        serializedVersion: 2
+        x: 1037
+        y: 881
+        width: 207
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88aa1ad5e46d4b600000000000000000
+      internalID: 483246692102154888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Attack_070
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 778
+        width: 207
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55b0070d6de200e50000000000000000
+      internalID: 6773465339720108885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Attack_071
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 778
+        width: 207
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50c6e6a15fa8e8570000000000000000
+      internalID: 8470860734445546501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Attack_072
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 778
+        width: 207
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38ef82b0816b18c40000000000000000
+      internalID: 5512887633260904067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Attack_077
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 366
+        width: 181
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e0043ca71f754d70000000000000000
+      internalID: 9026760767784091872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Attack_078
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 366
+        width: 181
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b550a9d54528d440000000000000000
+      internalID: 4960755971482736056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Attack_079
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 366
+        width: 181
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55d2d95b49b9e1530000000000000000
+      internalID: 3827667796315942229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Attack_080
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 469
+        width: 183
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bebd3e1480ad7d40000000000000000
+      internalID: 5583795602312773301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Attack_081
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 469
+        width: 183
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09eed907eed077d10000000000000000
+      internalID: 2123181067071254160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Attack_082
+      rect:
+        serializedVersion: 2
+        x: 366
+        y: 469
+        width: 183
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89cc8a941c4972710000000000000000
+      internalID: 1668465744849456280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Attack_083
+      rect:
+        serializedVersion: 2
+        x: 549
+        y: 469
+        width: 183
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 147a2b6539a901c40000000000000000
+      internalID: 5481050704115312449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Attack_084
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 469
+        width: 183
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a09356fbc17acf940000000000000000
+      internalID: 5331319800811829514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Attack_085
+      rect:
+        serializedVersion: 2
+        x: 915
+        y: 469
+        width: 183
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8847fa3f4a8bf7140000000000000000
+      internalID: 4719693953110078600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Attack_086
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 572
+        width: 185
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8248f8818effe7360000000000000000
+      internalID: 7169449029129962536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Attack_092
+      rect:
+        serializedVersion: 2
+        x: 559
+        y: 572
+        width: 185
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 640b36d58e58b8b10000000000000000
+      internalID: 1984827293832556614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Attack_094
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 572
+        width: 185
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c1c2fb770a2ecf10000000000000000
+      internalID: 2291815472010805702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Attack_095
+      rect:
+        serializedVersion: 2
+        x: 929
+        y: 572
+        width: 185
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7eb75ebbb676f2d50000000000000000
+      internalID: 6714699281844239335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Attack_096
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 675
+        width: 197
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f1215070ae1a6750000000000000000
+      internalID: 6298880703259025907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Attack_097
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 675
+        width: 199
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c29f033e787efb50000000000000000
+      internalID: 6628868184953819841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Attack_098
+      rect:
+        serializedVersion: 2
+        x: 1033
+        y: 778
+        width: 201
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb924aec87d6f1730000000000000000
+      internalID: 3972013761994435007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Attack_099
+      rect:
+        serializedVersion: 2
+        x: 828
+        y: 778
+        width: 205
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1b003931b4aae920000000000000000
+      internalID: 3020407581180955420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Attack_100
+      rect:
+        serializedVersion: 2
+        x: 621
+        y: 778
+        width: 207
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c0eebfa1e487e770000000000000000
+      internalID: 8640020514984616133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Attack_101
+      rect:
+        serializedVersion: 2
+        x: 848
+        y: 984
+        width: 209
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d65b53e2fa8e97d70000000000000000
+      internalID: 9041513566015173997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Attack_103
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 881
+        width: 209
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e9c568e3e3e20d70000000000000000
+      internalID: 9008012772690479586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Attack_104
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 984
+        width: 211
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9b1f8da8edd81d60000000000000000
+      internalID: 7861277140989189021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Attack_105
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 984
+        width: 211
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63641ec1249acab70000000000000000
+      internalID: 8911683864076830262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Attack_106
+      rect:
+        serializedVersion: 2
+        x: 637
+        y: 984
+        width: 211
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a49b867af745fb70000000000000000
+      internalID: 8932124577015501988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Attack_113
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 984
+        width: 215
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a70c42f8732891250000000000000000
+      internalID: 5915902760664219770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Attack_284
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 71
+        width: 1181
+        height: 89
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 757e5741ae84cde70000000000000000
+      internalID: 9141261513858082647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lighthing_Attack_288
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1153
+        height: 71
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb275b02a7d919f60000000000000000
+      internalID: 8039379957693379262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 6715ce64d5e75c558f694e338e52d165
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Lighthing_Attack_022: 4281987595028156947
+      Lighthing_Attack_023: 6168437120051605275
+      Lighthing_Attack_024: 7138078736510618159
+      Lighthing_Attack_025: 5524496615587015970
+      Lighthing_Attack_026: 8801708478442561077
+      Lighthing_Attack_027: 5657323994222925407
+      Lighthing_Attack_028: 8350123496041500152
+      Lighthing_Attack_029: 1764402606620395484
+      Lighthing_Attack_030: 2258798230309356355
+      Lighthing_Attack_031: 7385456952004339699
+      Lighthing_Attack_032: 7864743245464111643
+      Lighthing_Attack_033: 8291229015713369889
+      Lighthing_Attack_034: 2653531444174641679
+      Lighthing_Attack_037: 3175977419282170850
+      Lighthing_Attack_038: 2410841444557169037
+      Lighthing_Attack_039: 3606760950631264337
+      Lighthing_Attack_040: 4943283477448624309
+      Lighthing_Attack_041: 7808616470011770471
+      Lighthing_Attack_042: 5853132808094136722
+      Lighthing_Attack_043: 4486528088815235277
+      Lighthing_Attack_053: 4238838811128605799
+      Lighthing_Attack_054: 2994218181166824292
+      Lighthing_Attack_055: 1858535500177981603
+      Lighthing_Attack_056: 2042528494793299717
+      Lighthing_Attack_057: 8571127978758241298
+      Lighthing_Attack_058: 4207597031049041740
+      Lighthing_Attack_059: 310078353312437526
+      Lighthing_Attack_065: 2548167587709149799
+      Lighthing_Attack_066: 3673884241726100998
+      Lighthing_Attack_067: 2419464497018294470
+      Lighthing_Attack_068: 3741973493376865167
+      Lighthing_Attack_069: 483246692102154888
+      Lighthing_Attack_070: 6773465339720108885
+      Lighthing_Attack_071: 8470860734445546501
+      Lighthing_Attack_072: 5512887633260904067
+      Lighthing_Attack_077: 9026760767784091872
+      Lighthing_Attack_078: 4960755971482736056
+      Lighthing_Attack_079: 3827667796315942229
+      Lighthing_Attack_080: 5583795602312773301
+      Lighthing_Attack_081: 2123181067071254160
+      Lighthing_Attack_082: 1668465744849456280
+      Lighthing_Attack_083: 5481050704115312449
+      Lighthing_Attack_084: 5331319800811829514
+      Lighthing_Attack_085: 4719693953110078600
+      Lighthing_Attack_086: 7169449029129962536
+      Lighthing_Attack_092: 1984827293832556614
+      Lighthing_Attack_094: 2291815472010805702
+      Lighthing_Attack_095: 6714699281844239335
+      Lighthing_Attack_096: 6298880703259025907
+      Lighthing_Attack_097: 6628868184953819841
+      Lighthing_Attack_098: 3972013761994435007
+      Lighthing_Attack_099: 3020407581180955420
+      Lighthing_Attack_100: 8640020514984616133
+      Lighthing_Attack_101: 9041513566015173997
+      Lighthing_Attack_103: 9008012772690479586
+      Lighthing_Attack_104: 7861277140989189021
+      Lighthing_Attack_105: 8911683864076830262
+      Lighthing_Attack_106: 8932124577015501988
+      Lighthing_Attack_113: 5915902760664219770
+      Lighthing_Attack_284: 9141261513858082647
+      Lighthing_Attack_288: 8039379957693379262
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

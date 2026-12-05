@@ -1,0 +1,4082 @@
+fileFormatVersion: 2
+guid: b208993642d25b7488397057ef0cf658
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3537908695389329060
+    second: WindowsMessenger_Attack_000
+  - first:
+      213: 2073571810597935014
+    second: WindowsMessenger_Attack_006
+  - first:
+      213: 2631184974996819817
+    second: WindowsMessenger_Attack_007
+  - first:
+      213: 1437226959420827813
+    second: WindowsMessenger_Attack_008
+  - first:
+      213: 2224139141301385736
+    second: WindowsMessenger_Attack_009
+  - first:
+      213: 8160578008241167961
+    second: WindowsMessenger_Attack_010
+  - first:
+      213: 3939692547811025159
+    second: WindowsMessenger_Attack_011
+  - first:
+      213: 2610649259063404252
+    second: WindowsMessenger_Attack_012
+  - first:
+      213: 3635763929597219078
+    second: WindowsMessenger_Attack_013
+  - first:
+      213: 1275134798080735557
+    second: WindowsMessenger_Attack_014
+  - first:
+      213: 8529601399312779856
+    second: WindowsMessenger_Attack_015
+  - first:
+      213: 2784100639648235343
+    second: WindowsMessenger_Attack_016
+  - first:
+      213: 6853066582430149490
+    second: WindowsMessenger_Attack_017
+  - first:
+      213: 7496536429639457222
+    second: WindowsMessenger_Attack_018
+  - first:
+      213: 8808621254384288681
+    second: WindowsMessenger_Attack_043
+  - first:
+      213: 3940591155133735123
+    second: WindowsMessenger_Attack_044
+  - first:
+      213: 4902442966935548878
+    second: WindowsMessenger_Attack_045
+  - first:
+      213: 1165602274595288727
+    second: WindowsMessenger_Attack_046
+  - first:
+      213: 6168161703736023446
+    second: WindowsMessenger_Attack_047
+  - first:
+      213: 3402940675996001795
+    second: WindowsMessenger_Attack_048
+  - first:
+      213: 3507308414477192427
+    second: WindowsMessenger_Attack_049
+  - first:
+      213: 1927155909109917611
+    second: WindowsMessenger_Attack_050
+  - first:
+      213: 5412920442568021146
+    second: WindowsMessenger_Attack_051
+  - first:
+      213: 5215174976171502079
+    second: WindowsMessenger_Attack_053
+  - first:
+      213: 5013142084150767315
+    second: WindowsMessenger_Attack_054
+  - first:
+      213: 8817091495697709725
+    second: WindowsMessenger_Attack_055
+  - first:
+      213: 3124028099769566290
+    second: WindowsMessenger_Attack_056
+  - first:
+      213: 565794310877362334
+    second: WindowsMessenger_Attack_057
+  - first:
+      213: 5952050459095793675
+    second: WindowsMessenger_Attack_058
+  - first:
+      213: 6268932231561734675
+    second: WindowsMessenger_Attack_059
+  - first:
+      213: 1739742445984227095
+    second: WindowsMessenger_Attack_060
+  - first:
+      213: 476601905435656229
+    second: WindowsMessenger_Attack_061
+  - first:
+      213: 5067403458355922401
+    second: WindowsMessenger_Attack_062
+  - first:
+      213: 6168871822799717399
+    second: WindowsMessenger_Attack_063
+  - first:
+      213: 4102781515728385277
+    second: WindowsMessenger_Attack_064
+  - first:
+      213: 8523077854136651363
+    second: WindowsMessenger_Attack_065
+  - first:
+      213: 3453466794548353536
+    second: WindowsMessenger_Attack_066
+  - first:
+      213: 3919743703608031041
+    second: WindowsMessenger_Attack_067
+  - first:
+      213: 541713777065657912
+    second: WindowsMessenger_Attack_068
+  - first:
+      213: 6330393637966211706
+    second: WindowsMessenger_Attack_069
+  - first:
+      213: 6698523854858292984
+    second: WindowsMessenger_Attack_073
+  - first:
+      213: 1438662375180529722
+    second: WindowsMessenger_Attack_074
+  - first:
+      213: 8042110121577268905
+    second: WindowsMessenger_Attack_075
+  - first:
+      213: 2574733815182684256
+    second: WindowsMessenger_Attack_076
+  - first:
+      213: 561018251869620585
+    second: WindowsMessenger_Attack_077
+  - first:
+      213: 5915127666163931869
+    second: WindowsMessenger_Attack_078
+  - first:
+      213: 1425188347791788152
+    second: WindowsMessenger_Attack_079
+  - first:
+      213: 314789606603461835
+    second: WindowsMessenger_Attack_080
+  - first:
+      213: 8702772809264141085
+    second: WindowsMessenger_Attack_081
+  - first:
+      213: 2896505424242894993
+    second: WindowsMessenger_Attack_082
+  - first:
+      213: 6643208852558726048
+    second: WindowsMessenger_Attack_083
+  - first:
+      213: 3562131848426395300
+    second: WindowsMessenger_Attack_084
+  - first:
+      213: 830201763377703980
+    second: WindowsMessenger_Attack_085
+  - first:
+      213: 3103022517894394650
+    second: WindowsMessenger_Attack_086
+  - first:
+      213: 8730673013802820050
+    second: WindowsMessenger_Attack_087
+  - first:
+      213: 654093366834449657
+    second: WindowsMessenger_Attack_088
+  - first:
+      213: 2425329427432867705
+    second: WindowsMessenger_Attack_089
+  - first:
+      213: 7879712903721920574
+    second: WindowsMessenger_Attack_090
+  - first:
+      213: 7927236525699819653
+    second: WindowsMessenger_Attack_091
+  - first:
+      213: 6503004423690325406
+    second: WindowsMessenger_Attack_092
+  - first:
+      213: 5760224024945950086
+    second: WindowsMessenger_Attack_093
+  - first:
+      213: 5321097877793104035
+    second: WindowsMessenger_Attack_094
+  - first:
+      213: 3692967363801745283
+    second: WindowsMessenger_Attack_095
+  - first:
+      213: 7477236016909109283
+    second: WindowsMessenger_Attack_096
+  - first:
+      213: 142662413503351638
+    second: WindowsMessenger_Attack_097
+  - first:
+      213: 3131256381289366624
+    second: WindowsMessenger_Attack_098
+  - first:
+      213: 7392396930057178229
+    second: WindowsMessenger_Attack_099
+  - first:
+      213: 9134955548693607429
+    second: WindowsMessenger_Attack_100
+  - first:
+      213: 6672904697291324053
+    second: WindowsMessenger_Attack_101
+  - first:
+      213: 8099926636589091531
+    second: WindowsMessenger_Attack_102
+  - first:
+      213: 3145522568749527825
+    second: WindowsMessenger_Attack_103
+  - first:
+      213: 1333011925949847713
+    second: WindowsMessenger_Attack_187
+  - first:
+      213: 7336618612556234238
+    second: WindowsMessenger_Attack_188
+  - first:
+      213: 882044088177678855
+    second: WindowsMessenger_Attack_189
+  - first:
+      213: 3834536327991222761
+    second: WindowsMessenger_Attack_190
+  - first:
+      213: 2629692398944177257
+    second: WindowsMessenger_Attack_191
+  - first:
+      213: 4806143013477837679
+    second: WindowsMessenger_Attack_192
+  - first:
+      213: 1680430605700314289
+    second: WindowsMessenger_Attack_193
+  - first:
+      213: 8864999944703212680
+    second: WindowsMessenger_Attack_194
+  - first:
+      213: 7254804648838811716
+    second: WindowsMessenger_Attack_195
+  - first:
+      213: 3385876603121206883
+    second: WindowsMessenger_Attack_196
+  - first:
+      213: 7447943968920346570
+    second: WindowsMessenger_Attack_197
+  - first:
+      213: 4419121281899397730
+    second: WindowsMessenger_Attack_198
+  - first:
+      213: 9091598816439607193
+    second: WindowsMessenger_Attack_199
+  - first:
+      213: 5543400366417274561
+    second: WindowsMessenger_Attack_200
+  - first:
+      213: 4272726088954065213
+    second: WindowsMessenger_Attack_201
+  - first:
+      213: 889993335772862903
+    second: WindowsMessenger_Attack_202
+  - first:
+      213: 7541043798922846528
+    second: WindowsMessenger_Attack_203
+  - first:
+      213: 7477203132577740740
+    second: WindowsMessenger_Attack_204
+  - first:
+      213: 1950265207810549474
+    second: WindowsMessenger_Attack_205
+  - first:
+      213: 726002259048180694
+    second: WindowsMessenger_Attack_206
+  - first:
+      213: 6665033986867505465
+    second: WindowsMessenger_Attack_207
+  - first:
+      213: 681399061211814931
+    second: WindowsMessenger_Attack_209
+  - first:
+      213: 8034058133373673534
+    second: WindowsMessenger_Attack_210
+  - first:
+      213: 414890725226602379
+    second: WindowsMessenger_Attack_211
+  - first:
+      213: 2409979341160723456
+    second: WindowsMessenger_Attack_212
+  - first:
+      213: 747249364217281128
+    second: WindowsMessenger_Attack_213
+  - first:
+      213: 4546522801798542621
+    second: WindowsMessenger_Attack_214
+  - first:
+      213: 2862491319762833576
+    second: WindowsMessenger_Attack_215
+  - first:
+      213: 230166901427852012
+    second: WindowsMessenger_Attack_216
+  - first:
+      213: 3443028417454771559
+    second: WindowsMessenger_Attack_217
+  - first:
+      213: 762517499788557326
+    second: WindowsMessenger_Attack_218
+  - first:
+      213: 649456756572271239
+    second: WindowsMessenger_Attack_219
+  - first:
+      213: 548947680534939661
+    second: WindowsMessenger_Attack_220
+  - first:
+      213: 673300038564586968
+    second: WindowsMessenger_Attack_221
+  - first:
+      213: 6811103331294144088
+    second: WindowsMessenger_Attack_222
+  - first:
+      213: 6838971539641504804
+    second: WindowsMessenger_Attack_223
+  - first:
+      213: 8592663757333527206
+    second: WindowsMessenger_Attack_224
+  - first:
+      213: 4857444364167402948
+    second: WindowsMessenger_Attack_225
+  - first:
+      213: 6196439352549737176
+    second: WindowsMessenger_Attack_226
+  - first:
+      213: 4901636607313864083
+    second: WindowsMessenger_Attack_227
+  - first:
+      213: 1303909492089912360
+    second: WindowsMessenger_Attack_228
+  - first:
+      213: 2551362930103177725
+    second: WindowsMessenger_Attack_229
+  - first:
+      213: 2501031283731265366
+    second: WindowsMessenger_Attack_230
+  - first:
+      213: 1172279010933207708
+    second: WindowsMessenger_Attack_231
+  - first:
+      213: 5646568203903617313
+    second: WindowsMessenger_Attack_232
+  - first:
+      213: 6642838988789528425
+    second: WindowsMessenger_Attack_233
+  - first:
+      213: 8659922757527861793
+    second: WindowsMessenger_Attack_234
+  - first:
+      213: 1170621385801256344
+    second: WindowsMessenger_Attack_235
+  - first:
+      213: 5360388400923181660
+    second: WindowsMessenger_Attack_236
+  - first:
+      213: 6173242352157600354
+    second: WindowsMessenger_Attack_237
+  - first:
+      213: 7870186419863892328
+    second: WindowsMessenger_Attack_238
+  - first:
+      213: 7015394343738153038
+    second: WindowsMessenger_Attack_239
+  - first:
+      213: 3185759612959734986
+    second: WindowsMessenger_Attack_240
+  - first:
+      213: 5737433624502322199
+    second: WindowsMessenger_Attack_241
+  - first:
+      213: 4459700874195492749
+    second: WindowsMessenger_Attack_242
+  - first:
+      213: 9007541874404651532
+    second: WindowsMessenger_Attack_243
+  - first:
+      213: 452726101721067155
+    second: WindowsMessenger_Attack_244
+  - first:
+      213: 42830908722191638
+    second: WindowsMessenger_Attack_245
+  - first:
+      213: 6396200147745606075
+    second: WindowsMessenger_Attack_246
+  - first:
+      213: 6395084545843624603
+    second: WindowsMessenger_Attack_247
+  - first:
+      213: 8752331422803970161
+    second: WindowsMessenger_Attack_248
+  - first:
+      213: 7958436493384127864
+    second: WindowsMessenger_Attack_249
+  - first:
+      213: 513017146045230720
+    second: WindowsMessenger_Attack_250
+  - first:
+      213: 1052160009879454740
+    second: WindowsMessenger_Attack_251
+  - first:
+      213: 2991450200485853636
+    second: WindowsMessenger_Attack_252
+  - first:
+      213: 3439983463029523361
+    second: WindowsMessenger_Attack_253
+  - first:
+      213: 8583130963048525787
+    second: WindowsMessenger_Attack_254
+  - first:
+      213: 7585444295528029495
+    second: WindowsMessenger_Attack_255
+  - first:
+      213: 8405718859869175767
+    second: WindowsMessenger_Attack_256
+  - first:
+      213: 6618591624473488951
+    second: WindowsMessenger_Attack_257
+  - first:
+      213: 3067090514321698332
+    second: WindowsMessenger_Attack_258
+  - first:
+      213: 4988928840500891615
+    second: WindowsMessenger_Attack_259
+  - first:
+      213: 2895891027450282586
+    second: WindowsMessenger_Attack_260
+  - first:
+      213: 7991947128476604825
+    second: WindowsMessenger_Attack_261
+  - first:
+      213: 6619997023361842556
+    second: WindowsMessenger_Attack_262
+  - first:
+      213: 3988359221755845995
+    second: WindowsMessenger_Attack_263
+  - first:
+      213: 7553607187405325551
+    second: WindowsMessenger_Attack_264
+  - first:
+      213: 2610225743984628628
+    second: WindowsMessenger_Attack_265
+  - first:
+      213: 7001686275491770033
+    second: WindowsMessenger_Attack_266
+  - first:
+      213: 3726610175524363930
+    second: WindowsMessenger_Attack_267
+  - first:
+      213: 5841512864165158796
+    second: WindowsMessenger_Attack_268
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 64
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_000
+      rect:
+        serializedVersion: 2
+        x: 762
+        y: 66
+        width: 82
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a6527cb63d291130000000000000000
+      internalID: 3537908695389329060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_006
+      rect:
+        serializedVersion: 2
+        x: 844
+        y: 66
+        width: 82
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a714f2539ec6cc10000000000000000
+      internalID: 2073571810597935014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_007
+      rect:
+        serializedVersion: 2
+        x: 926
+        y: 66
+        width: 82
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96fc70d4bc8d38420000000000000000
+      internalID: 2631184974996819817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_008
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 66
+        width: 82
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a8a4e90e4e02f310000000000000000
+      internalID: 1437226959420827813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_009
+      rect:
+        serializedVersion: 2
+        x: 1090
+        y: 66
+        width: 82
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80abf48d3cabdde10000000000000000
+      internalID: 2224139141301385736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_010
+      rect:
+        serializedVersion: 2
+        x: 1066
+        y: 2
+        width: 82
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95e541f3672304170000000000000000
+      internalID: 8160578008241167961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_011
+      rect:
+        serializedVersion: 2
+        x: 1148
+        y: 2
+        width: 82
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 701a784bf799ca630000000000000000
+      internalID: 3939692547811025159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_012
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 66
+        width: 82
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd66c975ba3ea3420000000000000000
+      internalID: 2610649259063404252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_013
+      rect:
+        serializedVersion: 2
+        x: 1230
+        y: 2
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60112d6e704d47230000000000000000
+      internalID: 3635763929597219078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_014
+      rect:
+        serializedVersion: 2
+        x: 1310
+        y: 2
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5497758c75032b110000000000000000
+      internalID: 1275134798080735557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_015
+      rect:
+        serializedVersion: 2
+        x: 1390
+        y: 2
+        width: 78
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05a86b9e74b3f5670000000000000000
+      internalID: 8529601399312779856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_016
+      rect:
+        serializedVersion: 2
+        x: 1604
+        y: 596
+        width: 76
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4fbb2de7cc13a620000000000000000
+      internalID: 2784100639648235343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_017
+      rect:
+        serializedVersion: 2
+        x: 1606
+        y: 198
+        width: 70
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27b69d36fbbfa1f50000000000000000
+      internalID: 6853066582430149490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_018
+      rect:
+        serializedVersion: 2
+        x: 1480
+        y: 1404
+        width: 66
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c95f661a2c090860000000000000000
+      internalID: 7496536429639457222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_043
+      rect:
+        serializedVersion: 2
+        x: 1412
+        y: 1334
+        width: 268
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a3088c5c528e3a70000000000000000
+      internalID: 8808621254384288681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_044
+      rect:
+        serializedVersion: 2
+        x: 1136
+        y: 1334
+        width: 276
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d0eac607cacfa630000000000000000
+      internalID: 3940591155133735123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_045
+      rect:
+        serializedVersion: 2
+        x: 856
+        y: 1334
+        width: 280
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec33ec777e9f80440000000000000000
+      internalID: 4902442966935548878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_046
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 1334
+        width: 284
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 796b3a6d71d0d2010000000000000000
+      internalID: 1165602274595288727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_047
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1334
+        width: 288
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6999a54a366b99550000000000000000
+      internalID: 6168161703736023446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_048
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 1404
+        width: 292
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3062878e38ca93f20000000000000000
+      internalID: 3402940675996001795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_049
+      rect:
+        serializedVersion: 2
+        x: 1188
+        y: 1404
+        width: 292
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: becc6a2ab667ca030000000000000000
+      internalID: 3507308414477192427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_050
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 1404
+        width: 298
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba7aa4db612aeba10000000000000000
+      internalID: 1927155909109917611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_051
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1404
+        width: 304
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9497b0b67e8e1b40000000000000000
+      internalID: 5412920442568021146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_053
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1264
+        width: 274
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff965387206006840000000000000000
+      internalID: 5215174976171502079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_054
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 1264
+        width: 274
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3de2e5e2a22429540000000000000000
+      internalID: 5013142084150767315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_055
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 1264
+        width: 274
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9afd29100a9c5a70000000000000000
+      internalID: 8817091495697709725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_056
+      rect:
+        serializedVersion: 2
+        x: 822
+        y: 1264
+        width: 274
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2548a134107ca5b20000000000000000
+      internalID: 3124028099769566290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_057
+      rect:
+        serializedVersion: 2
+        x: 1096
+        y: 1264
+        width: 274
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9838c39dea1ad700000000000000000
+      internalID: 565794310877362334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_058
+      rect:
+        serializedVersion: 2
+        x: 1370
+        y: 1264
+        width: 274
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b000b937b5ee99250000000000000000
+      internalID: 5952050459095793675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_059
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1194
+        width: 274
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31aeb3f76a8bff650000000000000000
+      internalID: 6268932231561734675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_060
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 1194
+        width: 274
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71f1f8d798ec42810000000000000000
+      internalID: 1739742445984227095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_061
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 1194
+        width: 274
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52044c868ea3d9600000000000000000
+      internalID: 476601905435656229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_062
+      rect:
+        serializedVersion: 2
+        x: 822
+        y: 1194
+        width: 274
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e504ecd898035640000000000000000
+      internalID: 5067403458355922401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_063
+      rect:
+        serializedVersion: 2
+        x: 1096
+        y: 1194
+        width: 274
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 714c4ee1d3c3c9550000000000000000
+      internalID: 6168871822799717399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_064
+      rect:
+        serializedVersion: 2
+        x: 1370
+        y: 1194
+        width: 274
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df477041d0200f830000000000000000
+      internalID: 4102781515728385277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_065
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1124
+        width: 274
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36e40d0b62e084670000000000000000
+      internalID: 8523077854136651363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_066
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 1124
+        width: 274
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00a59ac90cd2def20000000000000000
+      internalID: 3453466794548353536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_067
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 1124
+        width: 274
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1477128712ab56630000000000000000
+      internalID: 3919743703608031041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_068
+      rect:
+        serializedVersion: 2
+        x: 822
+        y: 1124
+        width: 274
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8360fe36fcd848700000000000000000
+      internalID: 541713777065657912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_069
+      rect:
+        serializedVersion: 2
+        x: 1096
+        y: 1124
+        width: 272
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7a6e5f49731ad750000000000000000
+      internalID: 6330393637966211706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_073
+      rect:
+        serializedVersion: 2
+        x: 602
+        y: 1404
+        width: 294
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fe0f48a4ffe5fc50000000000000000
+      internalID: 6698523854858292984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_074
+      rect:
+        serializedVersion: 2
+        x: 572
+        y: 1334
+        width: 284
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a30fa50dec727f310000000000000000
+      internalID: 1438662375180529722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_075
+      rect:
+        serializedVersion: 2
+        x: 1368
+        y: 1126
+        width: 276
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a6cf21fb805b9f60000000000000000
+      internalID: 8042110121577268905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_076
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 1056
+        width: 270
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 060762d63ca4bb320000000000000000
+      internalID: 2574733815182684256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_077
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 528
+        width: 264
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 969033fa02329c700000000000000000
+      internalID: 561018251869620585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_078
+      rect:
+        serializedVersion: 2
+        x: 1420
+        y: 1058
+        width: 260
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dda59cec541c61250000000000000000
+      internalID: 5915127666163931869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_079
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 528
+        width: 260
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 878c728504947c310000000000000000
+      internalID: 1425188347791788152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_080
+      rect:
+        serializedVersion: 2
+        x: 790
+        y: 528
+        width: 260
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc49598ba7b5e5400000000000000000
+      internalID: 314789606603461835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_081
+      rect:
+        serializedVersion: 2
+        x: 1050
+        y: 528
+        width: 256
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d131e11c2c576c870000000000000000
+      internalID: 8702772809264141085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_082
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 462
+        width: 252
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1986df54654723820000000000000000
+      internalID: 2896505424242894993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_083
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 462
+        width: 248
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a34e71114b613c50000000000000000
+      internalID: 6643208852558726048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_084
+      rect:
+        serializedVersion: 2
+        x: 996
+        y: 462
+        width: 244
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a69f8c0b0c3f6130000000000000000
+      internalID: 3562131848426395300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_085
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 396
+        width: 242
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2ce70eea18758b00000000000000000
+      internalID: 830201763377703980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_086
+      rect:
+        serializedVersion: 2
+        x: 726
+        y: 330
+        width: 240
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a13322d1a86201b20000000000000000
+      internalID: 3103022517894394650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_087
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 264
+        width: 238
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d16ec559d4992970000000000000000
+      internalID: 8730673013802820050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_088
+      rect:
+        serializedVersion: 2
+        x: 1438
+        y: 264
+        width: 238
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fc4b1c937ec31900000000000000000
+      internalID: 654093366834449657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_089
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 198
+        width: 238
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9770079a34088a120000000000000000
+      internalID: 2425329427432867705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_090
+      rect:
+        serializedVersion: 2
+        x: 966
+        y: 330
+        width: 240
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e38286e232d5a5d60000000000000000
+      internalID: 7879712903721920574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_091
+      rect:
+        serializedVersion: 2
+        x: 1206
+        y: 330
+        width: 240
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 588e6dcae93330e60000000000000000
+      internalID: 7927236525699819653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_092
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 264
+        width: 240
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9d0bd6a1105f3a50000000000000000
+      internalID: 6503004423690325406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_093
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 264
+        width: 240
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68df2915b3d60ff40000000000000000
+      internalID: 5760224024945950086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_094
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 264
+        width: 240
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a061f4d35658d940000000000000000
+      internalID: 5321097877793104035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_095
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 198
+        width: 238
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 387838e404e004330000000000000000
+      internalID: 3692967363801745283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_096
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 198
+        width: 238
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 328cf919a8a74c760000000000000000
+      internalID: 7477236016909109283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_097
+      rect:
+        serializedVersion: 2
+        x: 714
+        y: 198
+        width: 238
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65bcaaf85b6daf100000000000000000
+      internalID: 142662413503351638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_098
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 198
+        width: 238
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0648d63b615747b20000000000000000
+      internalID: 3131256381289366624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_099
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 264
+        width: 240
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57c0fbe57d1179660000000000000000
+      internalID: 7392396930057178229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_100
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 396
+        width: 242
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 504bdd62ca1e5ce70000000000000000
+      internalID: 9134955548693607429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_101
+      rect:
+        serializedVersion: 2
+        x: 728
+        y: 396
+        width: 242
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59ab516b77bea9c50000000000000000
+      internalID: 6672904697291324053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_102
+      rect:
+        serializedVersion: 2
+        x: 970
+        y: 396
+        width: 242
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bca0e985c58b86070000000000000000
+      internalID: 8099926636589091531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_103
+      rect:
+        serializedVersion: 2
+        x: 1212
+        y: 396
+        width: 242
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1133a4f4c1427ab20000000000000000
+      internalID: 3145522568749527825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_187
+      rect:
+        serializedVersion: 2
+        x: 1306
+        y: 528
+        width: 254
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a89997b84fcf7210000000000000000
+      internalID: 1333011925949847713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_188
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 528
+        width: 266
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efdfeedc1c7e0d560000000000000000
+      internalID: 7336618612556234238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_189
+      rect:
+        serializedVersion: 2
+        x: 1326
+        y: 594
+        width: 278
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70a5018cc66ad3c00000000000000000
+      internalID: 882044088177678855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_190
+      rect:
+        serializedVersion: 2
+        x: 1372
+        y: 726
+        width: 294
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e16f3c5972073530000000000000000
+      internalID: 3834536327991222761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_191
+      rect:
+        serializedVersion: 2
+        x: 1012
+        y: 594
+        width: 314
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96ccc9bdd4b8e7420000000000000000
+      internalID: 2629692398944177257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_192
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 594
+        width: 334
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6b62125b99d2b240000000000000000
+      internalID: 4806143013477837679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_193
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 594
+        width: 356
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b4367a8bb6125710000000000000000
+      internalID: 1680430605700314289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_194
+      rect:
+        serializedVersion: 2
+        x: 822
+        y: 660
+        width: 378
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88c74ed1b7ec60b70000000000000000
+      internalID: 8864999944703212680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_195
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 660
+        width: 400
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 440d3e8f36e3ea460000000000000000
+      internalID: 7254804648838811716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_196
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 660
+        width: 422
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3668856d4dc0dfe20000000000000000
+      internalID: 3385876603121206883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_197
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 726
+        width: 444
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acf928e24996c5760000000000000000
+      internalID: 7447943968920346570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_198
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 726
+        width: 464
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2628bf2746fd35d30000000000000000
+      internalID: 4419121281899397730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_199
+      rect:
+        serializedVersion: 2
+        x: 1012
+        y: 792
+        width: 484
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99f9e3644f8db2e70000000000000000
+      internalID: 9091598816439607193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_200
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 792
+        width: 500
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c66218534d1eec40000000000000000
+      internalID: 5543400366417274561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_201
+      rect:
+        serializedVersion: 2
+        x: 1148
+        y: 990
+        width: 512
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d31b6a27db5cb4b30000000000000000
+      internalID: 4272726088954065213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_202
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 924
+        width: 572
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b9d4373934e95c00000000000000000
+      internalID: 889993335772862903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_203
+      rect:
+        serializedVersion: 2
+        x: 846
+        y: 1058
+        width: 574
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0416576816b27a860000000000000000
+      internalID: 7541043798922846528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_204
+      rect:
+        serializedVersion: 2
+        x: 572
+        y: 924
+        width: 572
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c7fbb612ac54c760000000000000000
+      internalID: 7477203132577740740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_205
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 990
+        width: 574
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e6e951afdbb01b10000000000000000
+      internalID: 1950265207810549474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_206
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 990
+        width: 574
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dba2b44537431a00000000000000000
+      internalID: 726002259048180694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_207
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1056
+        width: 576
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 939a4232915fe7c50000000000000000
+      internalID: 6665033986867505465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_209
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 858
+        width: 534
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31c90d106d0d47900000000000000000
+      internalID: 681399061211814931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_210
+      rect:
+        serializedVersion: 2
+        x: 1144
+        y: 924
+        width: 536
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3063985e45be7f60000000000000000
+      internalID: 8034058133373673534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_211
+      rect:
+        serializedVersion: 2
+        x: 542
+        y: 858
+        width: 538
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8f5cb99aecf1c500000000000000000
+      internalID: 414890725226602379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_212
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 858
+        width: 542
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0043ae13177f17120000000000000000
+      internalID: 2409979341160723456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_213
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 792
+        width: 512
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86abec07653ce5a00000000000000000
+      internalID: 747249364217281128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_214
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 726
+        width: 464
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d157a64566e781f30000000000000000
+      internalID: 4546522801798542621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_215
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 660
+        width: 370
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a05a1f60bc99b720000000000000000
+      internalID: 2862491319762833576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_216
+      rect:
+        serializedVersion: 2
+        x: 690
+        y: 594
+        width: 322
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce2d8aec397b13300000000000000000
+      internalID: 230166901427852012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_217
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 462
+        width: 250
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76d87fd8a1818cf20000000000000000
+      internalID: 3443028417454771559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_218
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 462
+        width: 246
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0c7ae540a1059a00000000000000000
+      internalID: 762517499788557326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_219
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 330
+        width: 242
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 782b778aa75530900000000000000000
+      internalID: 649456756572271239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_220
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 330
+        width: 242
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d084f8ac1014e9700000000000000000
+      internalID: 548947680534939661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_221
+      rect:
+        serializedVersion: 2
+        x: 484
+        y: 330
+        width: 242
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d526e951da085900000000000000000
+      internalID: 673300038564586968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_222
+      rect:
+        serializedVersion: 2
+        x: 1240
+        y: 462
+        width: 244
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 856644e9466e58e50000000000000000
+      internalID: 6811103331294144088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_223
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 396
+        width: 244
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42496518168e8ee50000000000000000
+      internalID: 6838971539641504804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_224
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 264
+        width: 240
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6aafc3259264f3770000000000000000
+      internalID: 8592663757333527206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_225
+      rect:
+        serializedVersion: 2
+        x: 1446
+        y: 330
+        width: 232
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c5db62d9eb196340000000000000000
+      internalID: 4857444364167402948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_226
+      rect:
+        serializedVersion: 2
+        x: 1454
+        y: 396
+        width: 222
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d28af0d2cc2ef550000000000000000
+      internalID: 6196439352549737176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_227
+      rect:
+        serializedVersion: 2
+        x: 1190
+        y: 198
+        width: 214
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3956efc368c160440000000000000000
+      internalID: 4901636607313864083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_228
+      rect:
+        serializedVersion: 2
+        x: 1404
+        y: 198
+        width: 202
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82c774f46ca681210000000000000000
+      internalID: 1303909492089912360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_229
+      rect:
+        serializedVersion: 2
+        x: 1484
+        y: 462
+        width: 188
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df156e53113486320000000000000000
+      internalID: 2551362930103177725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_230
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 132
+        width: 182
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 657f0f693b275b220000000000000000
+      internalID: 2501031283731265366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_231
+      rect:
+        serializedVersion: 2
+        x: 366
+        y: 132
+        width: 182
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c92f158ac85c44010000000000000000
+      internalID: 1172279010933207708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_232
+      rect:
+        serializedVersion: 2
+        x: 1496
+        y: 792
+        width: 184
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 129c0b95dd3ac5e40000000000000000
+      internalID: 5646568203903617313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_233
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 132
+        width: 184
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9673ae27dda103c50000000000000000
+      internalID: 6642838988789528425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_234
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 132
+        width: 182
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12af4c0add93e2870000000000000000
+      internalID: 8659922757527861793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_235
+      rect:
+        serializedVersion: 2
+        x: 730
+        y: 132
+        width: 176
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89dc82bb2f1ee3010000000000000000
+      internalID: 1170621385801256344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_236
+      rect:
+        serializedVersion: 2
+        x: 906
+        y: 132
+        width: 170
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c52862f99dce36a40000000000000000
+      internalID: 5360388400923181660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_237
+      rect:
+        serializedVersion: 2
+        x: 1076
+        y: 132
+        width: 160
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26a20c84633cba550000000000000000
+      internalID: 6173242352157600354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_238
+      rect:
+        serializedVersion: 2
+        x: 1236
+        y: 132
+        width: 150
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8613710d9d4883d60000000000000000
+      internalID: 7870186419863892328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_239
+      rect:
+        serializedVersion: 2
+        x: 1386
+        y: 132
+        width: 138
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e481cc98cffab5160000000000000000
+      internalID: 7015394343738153038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_240
+      rect:
+        serializedVersion: 2
+        x: 1546
+        y: 1408
+        width: 128
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acc30463d77163c20000000000000000
+      internalID: 3185759612959734986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_241
+      rect:
+        serializedVersion: 2
+        x: 1524
+        y: 132
+        width: 122
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 714c7d6bb757f9f40000000000000000
+      internalID: 5737433624502322199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_242
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 66
+        width: 122
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8fdbea015a04ed30000000000000000
+      internalID: 4459700874195492749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_243
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 66
+        width: 122
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c02785b5c97310d70000000000000000
+      internalID: 9007541874404651532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_244
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 66
+        width: 122
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39ea1a9adf7684600000000000000000
+      internalID: 452726101721067155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_245
+      rect:
+        serializedVersion: 2
+        x: 1560
+        y: 528
+        width: 120
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61d1bcb0c7a289000000000000000000
+      internalID: 42830908722191638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_246
+      rect:
+        serializedVersion: 2
+        x: 366
+        y: 66
+        width: 116
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb98da6552ed3c850000000000000000
+      internalID: 6396200147745606075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_247
+      rect:
+        serializedVersion: 2
+        x: 1570
+        y: 660
+        width: 110
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9a79970387efb850000000000000000
+      internalID: 6395084545843624603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_248
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 66
+        width: 102
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17848b4ae07867970000000000000000
+      internalID: 8752331422803970161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_249
+      rect:
+        serializedVersion: 2
+        x: 584
+        y: 66
+        width: 94
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8759aab33db027e60000000000000000
+      internalID: 7958436493384127864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_250
+      rect:
+        serializedVersion: 2
+        x: 678
+        y: 66
+        width: 84
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08ee5b1506a9e1700000000000000000
+      internalID: 513017146045230720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_251
+      rect:
+        serializedVersion: 2
+        x: 1254
+        y: 66
+        width: 82
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4148cb354f50a9e00000000000000000
+      internalID: 1052160009879454740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_252
+      rect:
+        serializedVersion: 2
+        x: 1336
+        y: 66
+        width: 82
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c9fa33ab14c38920000000000000000
+      internalID: 2991450200485853636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_253
+      rect:
+        serializedVersion: 2
+        x: 1418
+        y: 66
+        width: 82
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a3c71bdbb64dbf20000000000000000
+      internalID: 3439983463029523361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_254
+      rect:
+        serializedVersion: 2
+        x: 1500
+        y: 66
+        width: 82
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdfe921b2286d1770000000000000000
+      internalID: 8583130963048525787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_255
+      rect:
+        serializedVersion: 2
+        x: 1582
+        y: 66
+        width: 82
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73d167ab569e44960000000000000000
+      internalID: 7585444295528029495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_256
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 82
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dfbd4484cc17a470000000000000000
+      internalID: 8405718859869175767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_257
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 0
+        width: 82
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73e2e120406f9db50000000000000000
+      internalID: 6618591624473488951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_258
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 0
+        width: 82
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1e6d18929e709a20000000000000000
+      internalID: 3067090514321698332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_259
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 0
+        width: 82
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdfc1c3195c3c3540000000000000000
+      internalID: 4988928840500891615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_260
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 0
+        width: 82
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a524a6fdb85403820000000000000000
+      internalID: 2895891027450282586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_261
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 0
+        width: 82
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9991d88f19919ee60000000000000000
+      internalID: 7991947128476604825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_262
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 0
+        width: 82
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7d30afe734fedb50000000000000000
+      internalID: 6619997023361842556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_263
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 0
+        width: 82
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6d1969b49f795730000000000000000
+      internalID: 3988359221755845995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_264
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 0
+        width: 82
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe4c12a57bdc3d860000000000000000
+      internalID: 7553607187405325551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_265
+      rect:
+        serializedVersion: 2
+        x: 738
+        y: 0
+        width: 82
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49398cd0c72693420000000000000000
+      internalID: 2610225743984628628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_266
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 0
+        width: 82
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1be2a6f229cfa2160000000000000000
+      internalID: 7001686275491770033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_267
+      rect:
+        serializedVersion: 2
+        x: 902
+        y: 0
+        width: 82
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9e5c70d53497b330000000000000000
+      internalID: 3726610175524363930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindowsMessenger_Attack_268
+      rect:
+        serializedVersion: 2
+        x: 984
+        y: 0
+        width: 82
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8f50731009311150000000000000000
+      internalID: 5841512864165158796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 3776f92e61e5588799b2a5cf2d9ead22
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      WindowsMessenger_Attack_000: 3537908695389329060
+      WindowsMessenger_Attack_006: 2073571810597935014
+      WindowsMessenger_Attack_007: 2631184974996819817
+      WindowsMessenger_Attack_008: 1437226959420827813
+      WindowsMessenger_Attack_009: 2224139141301385736
+      WindowsMessenger_Attack_010: 8160578008241167961
+      WindowsMessenger_Attack_011: 3939692547811025159
+      WindowsMessenger_Attack_012: 2610649259063404252
+      WindowsMessenger_Attack_013: 3635763929597219078
+      WindowsMessenger_Attack_014: 1275134798080735557
+      WindowsMessenger_Attack_015: 8529601399312779856
+      WindowsMessenger_Attack_016: 2784100639648235343
+      WindowsMessenger_Attack_017: 6853066582430149490
+      WindowsMessenger_Attack_018: 7496536429639457222
+      WindowsMessenger_Attack_043: 8808621254384288681
+      WindowsMessenger_Attack_044: 3940591155133735123
+      WindowsMessenger_Attack_045: 4902442966935548878
+      WindowsMessenger_Attack_046: 1165602274595288727
+      WindowsMessenger_Attack_047: 6168161703736023446
+      WindowsMessenger_Attack_048: 3402940675996001795
+      WindowsMessenger_Attack_049: 3507308414477192427
+      WindowsMessenger_Attack_050: 1927155909109917611
+      WindowsMessenger_Attack_051: 5412920442568021146
+      WindowsMessenger_Attack_053: 5215174976171502079
+      WindowsMessenger_Attack_054: 5013142084150767315
+      WindowsMessenger_Attack_055: 8817091495697709725
+      WindowsMessenger_Attack_056: 3124028099769566290
+      WindowsMessenger_Attack_057: 565794310877362334
+      WindowsMessenger_Attack_058: 5952050459095793675
+      WindowsMessenger_Attack_059: 6268932231561734675
+      WindowsMessenger_Attack_060: 1739742445984227095
+      WindowsMessenger_Attack_061: 476601905435656229
+      WindowsMessenger_Attack_062: 5067403458355922401
+      WindowsMessenger_Attack_063: 6168871822799717399
+      WindowsMessenger_Attack_064: 4102781515728385277
+      WindowsMessenger_Attack_065: 8523077854136651363
+      WindowsMessenger_Attack_066: 3453466794548353536
+      WindowsMessenger_Attack_067: 3919743703608031041
+      WindowsMessenger_Attack_068: 541713777065657912
+      WindowsMessenger_Attack_069: 6330393637966211706
+      WindowsMessenger_Attack_073: 6698523854858292984
+      WindowsMessenger_Attack_074: 1438662375180529722
+      WindowsMessenger_Attack_075: 8042110121577268905
+      WindowsMessenger_Attack_076: 2574733815182684256
+      WindowsMessenger_Attack_077: 561018251869620585
+      WindowsMessenger_Attack_078: 5915127666163931869
+      WindowsMessenger_Attack_079: 1425188347791788152
+      WindowsMessenger_Attack_080: 314789606603461835
+      WindowsMessenger_Attack_081: 8702772809264141085
+      WindowsMessenger_Attack_082: 2896505424242894993
+      WindowsMessenger_Attack_083: 6643208852558726048
+      WindowsMessenger_Attack_084: 3562131848426395300
+      WindowsMessenger_Attack_085: 830201763377703980
+      WindowsMessenger_Attack_086: 3103022517894394650
+      WindowsMessenger_Attack_087: 8730673013802820050
+      WindowsMessenger_Attack_088: 654093366834449657
+      WindowsMessenger_Attack_089: 2425329427432867705
+      WindowsMessenger_Attack_090: 7879712903721920574
+      WindowsMessenger_Attack_091: 7927236525699819653
+      WindowsMessenger_Attack_092: 6503004423690325406
+      WindowsMessenger_Attack_093: 5760224024945950086
+      WindowsMessenger_Attack_094: 5321097877793104035
+      WindowsMessenger_Attack_095: 3692967363801745283
+      WindowsMessenger_Attack_096: 7477236016909109283
+      WindowsMessenger_Attack_097: 142662413503351638
+      WindowsMessenger_Attack_098: 3131256381289366624
+      WindowsMessenger_Attack_099: 7392396930057178229
+      WindowsMessenger_Attack_100: 9134955548693607429
+      WindowsMessenger_Attack_101: 6672904697291324053
+      WindowsMessenger_Attack_102: 8099926636589091531
+      WindowsMessenger_Attack_103: 3145522568749527825
+      WindowsMessenger_Attack_187: 1333011925949847713
+      WindowsMessenger_Attack_188: 7336618612556234238
+      WindowsMessenger_Attack_189: 882044088177678855
+      WindowsMessenger_Attack_190: 3834536327991222761
+      WindowsMessenger_Attack_191: 2629692398944177257
+      WindowsMessenger_Attack_192: 4806143013477837679
+      WindowsMessenger_Attack_193: 1680430605700314289
+      WindowsMessenger_Attack_194: 8864999944703212680
+      WindowsMessenger_Attack_195: 7254804648838811716
+      WindowsMessenger_Attack_196: 3385876603121206883
+      WindowsMessenger_Attack_197: 7447943968920346570
+      WindowsMessenger_Attack_198: 4419121281899397730
+      WindowsMessenger_Attack_199: 9091598816439607193
+      WindowsMessenger_Attack_200: 5543400366417274561
+      WindowsMessenger_Attack_201: 4272726088954065213
+      WindowsMessenger_Attack_202: 889993335772862903
+      WindowsMessenger_Attack_203: 7541043798922846528
+      WindowsMessenger_Attack_204: 7477203132577740740
+      WindowsMessenger_Attack_205: 1950265207810549474
+      WindowsMessenger_Attack_206: 726002259048180694
+      WindowsMessenger_Attack_207: 6665033986867505465
+      WindowsMessenger_Attack_209: 681399061211814931
+      WindowsMessenger_Attack_210: 8034058133373673534
+      WindowsMessenger_Attack_211: 414890725226602379
+      WindowsMessenger_Attack_212: 2409979341160723456
+      WindowsMessenger_Attack_213: 747249364217281128
+      WindowsMessenger_Attack_214: 4546522801798542621
+      WindowsMessenger_Attack_215: 2862491319762833576
+      WindowsMessenger_Attack_216: 230166901427852012
+      WindowsMessenger_Attack_217: 3443028417454771559
+      WindowsMessenger_Attack_218: 762517499788557326
+      WindowsMessenger_Attack_219: 649456756572271239
+      WindowsMessenger_Attack_220: 548947680534939661
+      WindowsMessenger_Attack_221: 673300038564586968
+      WindowsMessenger_Attack_222: 6811103331294144088
+      WindowsMessenger_Attack_223: 6838971539641504804
+      WindowsMessenger_Attack_224: 8592663757333527206
+      WindowsMessenger_Attack_225: 4857444364167402948
+      WindowsMessenger_Attack_226: 6196439352549737176
+      WindowsMessenger_Attack_227: 4901636607313864083
+      WindowsMessenger_Attack_228: 1303909492089912360
+      WindowsMessenger_Attack_229: 2551362930103177725
+      WindowsMessenger_Attack_230: 2501031283731265366
+      WindowsMessenger_Attack_231: 1172279010933207708
+      WindowsMessenger_Attack_232: 5646568203903617313
+      WindowsMessenger_Attack_233: 6642838988789528425
+      WindowsMessenger_Attack_234: 8659922757527861793
+      WindowsMessenger_Attack_235: 1170621385801256344
+      WindowsMessenger_Attack_236: 5360388400923181660
+      WindowsMessenger_Attack_237: 6173242352157600354
+      WindowsMessenger_Attack_238: 7870186419863892328
+      WindowsMessenger_Attack_239: 7015394343738153038
+      WindowsMessenger_Attack_240: 3185759612959734986
+      WindowsMessenger_Attack_241: 5737433624502322199
+      WindowsMessenger_Attack_242: 4459700874195492749
+      WindowsMessenger_Attack_243: 9007541874404651532
+      WindowsMessenger_Attack_244: 452726101721067155
+      WindowsMessenger_Attack_245: 42830908722191638
+      WindowsMessenger_Attack_246: 6396200147745606075
+      WindowsMessenger_Attack_247: 6395084545843624603
+      WindowsMessenger_Attack_248: 8752331422803970161
+      WindowsMessenger_Attack_249: 7958436493384127864
+      WindowsMessenger_Attack_250: 513017146045230720
+      WindowsMessenger_Attack_251: 1052160009879454740
+      WindowsMessenger_Attack_252: 2991450200485853636
+      WindowsMessenger_Attack_253: 3439983463029523361
+      WindowsMessenger_Attack_254: 8583130963048525787
+      WindowsMessenger_Attack_255: 7585444295528029495
+      WindowsMessenger_Attack_256: 8405718859869175767
+      WindowsMessenger_Attack_257: 6618591624473488951
+      WindowsMessenger_Attack_258: 3067090514321698332
+      WindowsMessenger_Attack_259: 4988928840500891615
+      WindowsMessenger_Attack_260: 2895891027450282586
+      WindowsMessenger_Attack_261: 7991947128476604825
+      WindowsMessenger_Attack_262: 6619997023361842556
+      WindowsMessenger_Attack_263: 3988359221755845995
+      WindowsMessenger_Attack_264: 7553607187405325551
+      WindowsMessenger_Attack_265: 2610225743984628628
+      WindowsMessenger_Attack_266: 7001686275491770033
+      WindowsMessenger_Attack_267: 3726610175524363930
+      WindowsMessenger_Attack_268: 5841512864165158796
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
