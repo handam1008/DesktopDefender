@@ -49,14 +49,6 @@ MonoBehaviour:
     nextWaitTime: 0
     count: 2
     countInterval: 0.6
-    percent: 60
-    once: 1
-    isSpawn: 0
-    isBoss: 0
-  - enemy: {fileID: 11400000, guid: c2d1cb39d4fe2a049b15f93926857240, type: 2}
-    nextWaitTime: 0
-    count: 2
-    countInterval: 0.6
     percent: 30
     once: 1
     isSpawn: 0

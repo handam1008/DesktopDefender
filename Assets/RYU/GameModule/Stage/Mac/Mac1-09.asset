@@ -19,7 +19,7 @@ MonoBehaviour:
     countInterval: 1
     percent: 100
     once: 1
-    isSpawn: 0
+    isSpawn: 1
     isBoss: 0
   - enemy: {fileID: 11400000, guid: 7f1b2d0f1b2b0f44bbac265a7cef6898, type: 2}
     nextWaitTime: 6
@@ -29,10 +29,10 @@ MonoBehaviour:
     once: 0
     isSpawn: 0
     isBoss: 0
-  - enemy: {fileID: 11400000, guid: c2d1cb39d4fe2a049b15f93926857240, type: 2}
-    nextWaitTime: 6
+  - enemy: {fileID: 11400000, guid: a3be4cfb2ee2d1d45b411e0c39050806, type: 2}
+    nextWaitTime: 55
     count: 1
-    countInterval: 0.4
+    countInterval: 0
     percent: 100
     once: 0
     isSpawn: 0
@@ -51,13 +51,13 @@ MonoBehaviour:
     countInterval: 1
     percent: 50
     once: 1
-    isSpawn: 0
+    isSpawn: 1
     isBoss: 0
   - enemy: {fileID: 11400000, guid: 495a7bc79bb192e4bb9f23be4b725c8d, type: 2}
-    nextWaitTime: 0
+    nextWaitTime: 15
     count: 1
     countInterval: 1
-    percent: 50
+    percent: 100
     once: 1
     isSpawn: 0
     isBoss: 0
@@ -67,17 +67,9 @@ MonoBehaviour:
     countInterval: 1
     percent: 25
     once: 1
-    isSpawn: 0
+    isSpawn: 1
     isBoss: 0
-  - enemy: {fileID: 11400000, guid: a3be4cfb2ee2d1d45b411e0c39050806, type: 2}
-    nextWaitTime: 0
-    count: 1
-    countInterval: 1
-    percent: 75
-    once: 1
-    isSpawn: 0
-    isBoss: 0
-  getGold: 2800
+  getGold: 3300
   towerHp: 1400
   maxStorage: 1530
   enemyHpRate: 1.5
