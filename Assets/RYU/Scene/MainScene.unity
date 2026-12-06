@@ -30488,7 +30488,7 @@ Transform:
   m_GameObject: {fileID: 593800170}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 33.47, y: -5.25, z: 0}
+  m_LocalPosition: {x: 16.85, y: -5.25, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -68219,6 +68219,59 @@ MonoBehaviour:
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
   m_PixelsPerUnitMultiplier: 1
+--- !u!1 &1290400001
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1290400002}
+  - component: {fileID: 1290400003}
+  m_Layer: 5
+  m_Name: Install Wizard
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1290400002
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1290400001}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1290400003
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1290400001}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 454b9d7c21d44a63960c1d3951006324, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RYU.Script.UI.InstallWizard
+  desktopBgm: {fileID: 296641999}
+  tutorialFlow: {fileID: 1904081891}
+  font: {fileID: 11400000, guid: d06593175ec1b8b4e9c6fef0929c107d, type: 2}
+  titleBar: {fileID: 21300000, guid: 8bf8410281974bc8b965604814617486, type: 3}
+  captionBlue: {fileID: 21300000, guid: 9902286880024df5927bcab72955846e, type: 3}
+  captionClose: {fileID: 21300000, guid: 7ef29ea8820d49de9691fd9fc0f09c67, type: 3}
+  xpLogo: {fileID: 21300000, guid: 68b42ea7fb3c3f54ea92440200caf1e5, type: 3}
+  macIcon: {fileID: 21300000, guid: e13de8a538a01b0998c21f4d44009ed7, type: 3}
+  tuxIcon: {fileID: 398951347, guid: 5c9fcd0ead4293f48a065702e3e897bf, type: 3}
 --- !u!1 &1290655137
 GameObject:
   m_ObjectHideFlags: 0
@@ -123454,57 +123507,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 7344278869187013431}
   m_CullTransparentMesh: 1
---- !u!1 &1290400001
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1290400002}
-  - component: {fileID: 1290400003}
-  m_Layer: 5
-  m_Name: Install Wizard
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &1290400002
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1290400001}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &1290400003
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1290400001}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 454b9d7c21d44a63960c1d3951006324, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::RYU.Script.UI.InstallWizard
-  desktopBgm: {fileID: 296641999}
-  tutorialFlow: {fileID: 1904081891}
-  font: {fileID: 11400000, guid: d06593175ec1b8b4e9c6fef0929c107d, type: 2}
-  titleBar: {fileID: 21300000, guid: 8bf8410281974bc8b965604814617486, type: 3}
-  xpLogo: {fileID: 21300000, guid: 68b42ea7fb3c3f54ea92440200caf1e5, type: 3}
-  macIcon: {fileID: 21300000, guid: e13de8a538a01b0998c21f4d44009ed7, type: 3}
-  tuxIcon: {fileID: 398951347, guid: 5c9fcd0ead4293f48a065702e3e897bf, type: 3}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
