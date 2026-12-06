@@ -27,7 +27,6 @@ public class BudybudyCharacter : AbstractUnit
 
         _lr = GetComponent<LineRenderer>();
         _lr.useWorldSpace = true;
-        SetupRetroLine();
     }
 
     private void FixedUpdate()
@@ -49,37 +48,6 @@ public class BudybudyCharacter : AbstractUnit
         _lr.positionCount = 2;
         _lr.SetPosition(0, transform.position);
         _lr.SetPosition(1, _supportUnit.position);
-    }
-
-    //레트로 점선: 어두운 테두리 + 연두색 몸통, 4칸 선 2칸 빈칸을 픽셀 그대로(Point) 반복
-    private void SetupRetroLine()
-    {
-        const int W = 6, H = 4;
-        Color clear = Color.clear;
-        Color edge = new Color32(0x2B, 0x4A, 0x1A, 0xFF);
-        Color body = new Color32(0xA6, 0xD9, 0x3B, 0xFF);
-        Color light = new Color32(0xD8, 0xF2, 0x7A, 0xFF);
-        Color[] rows = { edge, body, light, edge }; //아래 → 위
-
-        Texture2D tex = new Texture2D(W, H, TextureFormat.RGBA32, false)
-        {
-            filterMode = FilterMode.Point,
-            wrapMode = TextureWrapMode.Repeat
-        };
-        for (int y = 0; y < H; y++)
-            for (int x = 0; x < W; x++)
-                tex.SetPixel(x, y, x < 4 ? rows[y] : clear);
-        tex.Apply();
-
-        //유닛 스프라이트와 같은 셰이더를 써서 같은 조명을 받게 한다
-        _lr.material = new Material(RenderCompo.sharedMaterial) { mainTexture = tex };
-        _lr.textureMode = LineTextureMode.Tile;
-        _lr.textureScale = new Vector2((float)H / W, 1f); //텍셀을 정사각형으로
-        _lr.widthCurve = AnimationCurve.Constant(0f, 1f, 1f);
-        _lr.widthMultiplier = 0.12f; //텍셀 4줄 = 텍셀 0.03
-        _lr.numCapVertices = 0;
-        _lr.numCornerVertices = 0;
-        _lr.startColor = _lr.endColor = Color.white;
     }
 
     private void LinkSupport(AbstractUnit support)
