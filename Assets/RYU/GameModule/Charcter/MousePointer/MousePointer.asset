@@ -13,11 +13,12 @@ MonoBehaviour:
   m_Name: MousePointer
   m_EditorClassIdentifier: Assembly-CSharp::RYU.Script.Charcter.CharacterDataSO
   Name: "\uB9C8\uC6B0\uC2A4 \uD3EC\uC778\uD130"
+  Description: 
   sprite: {fileID: 21300000, guid: 581f5fa271124064a6a80f614655d6cf, type: 3}
   prefab: {fileID: 8041922734601300301, guid: 2370199dd3fe741489d6a74a48bd1194, type: 3}
   animatorController: {fileID: 9100000, guid: 95fff8809aa81c64cb5b76860138da99, type: 2}
   moveSpeed: 4
-  maxHp: 150
+  baseMaxHp: 139
   whatIsDetect:
     serializedVersion: 2
     m_Bits: 128
@@ -26,12 +27,14 @@ MonoBehaviour:
   - 0.5
   attackRange: 0.85
   attackCoolTime: 1
-  attackDmg: 50
+  baseAttackDmg: 46
   attackSound: {fileID: 11400000, guid: f6cb6c7b9d80d544a99d978b0e30f300, type: 2}
   charcterRank: 0
   number: 1
   <WhatIsStrong>k__BackingField: []
-  level: 2
+  startingLevel: 2
+  isTower: 0
+  progressionId: b7e27a0a1feb8694a952fa0e0d74fef1
   spawnStorage: 50
   attackStorage: 0
   <Weight>k__BackingField: 12.5

@@ -13,11 +13,12 @@ MonoBehaviour:
   m_Name: CardSpider
   m_EditorClassIdentifier: Assembly-CSharp::RYU.Script.Charcter.CharacterDataSO
   Name: "\uCE74\uB4DC\uC2A4\uD30C\uC774\uB354"
-  sprite: {fileID: 7451975018354050946, guid: b872bd47629c592bac709af34da5c290, type: 3}
+  Description: 
+  sprite: {fileID: 1852806921, guid: b872bd47629c592bac709af34da5c290, type: 3}
   prefab: {fileID: 6043266772044319355, guid: 77d6cf09a7157c840a382be41165238f, type: 3}
   animatorController: {fileID: 9100000, guid: b317270884d657f987c61306d4302c72, type: 2}
   moveSpeed: 2
-  maxHp: 180
+  baseMaxHp: 180
   whatIsDetect:
     serializedVersion: 2
     m_Bits: 128
@@ -26,11 +27,14 @@ MonoBehaviour:
   - 0.5
   attackRange: 4
   attackCoolTime: 3.5
-  attackDmg: 3
+  baseAttackDmg: 3
+  attackSound: {fileID: 0}
   charcterRank: 2
   number: 0
   <WhatIsStrong>k__BackingField: []
-  level: 1
+  startingLevel: 1
+  isTower: 0
+  progressionId: b82ab53980061c1489216ff66b800505
   spawnStorage: 240
   attackStorage: 0
   <Weight>k__BackingField: 3.75

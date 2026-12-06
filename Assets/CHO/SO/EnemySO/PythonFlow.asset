@@ -13,11 +13,12 @@ MonoBehaviour:
   m_Name: PythonFlow
   m_EditorClassIdentifier: Assembly-CSharp::KSM._00.Scripts.EnemySO
   Name: PythonFlow
+  Description: 
   sprite: {fileID: 21300000, guid: 67d6bfe5bd824dfe8fb2490ee27b7d83, type: 3}
   prefab: {fileID: 7404666589976236777, guid: c274066df1915514b9beb0ee88878dc6, type: 3}
-  animatorController: {fileID: 0}
+  animatorController: {fileID: 9100000, guid: 920bd70cde1028e43a051b3c73e3c102, type: 2}
   moveSpeed: 0.6
-  maxHp: 200
+  baseMaxHp: 200
   whatIsDetect:
     serializedVersion: 2
     m_Bits: 64
@@ -26,6 +27,7 @@ MonoBehaviour:
   - 0.8
   attackRange: 2
   attackCoolTime: 5
-  attackDmg: 250
+  baseAttackDmg: 250
+  attackSound: {fileID: 0}
   vaccinegauge: 20
   charaterType: 0

@@ -13,11 +13,12 @@ MonoBehaviour:
   m_Name: MediaPlayer
   m_EditorClassIdentifier: Assembly-CSharp::RYU.Script.Charcter.CharacterDataSO
   Name: MediaPlayer
+  Description: 
   sprite: {fileID: 21300000, guid: cf82143c241d4b2b9171ee9779d9933e, type: 3}
   prefab: {fileID: 5999863600243364925, guid: 8b2e6fa11b417db438b97ec69587f70a, type: 3}
   animatorController: {fileID: 9100000, guid: 246739698a4eac54d81baafef10f577a, type: 2}
   moveSpeed: 1.4
-  maxHp: 150
+  baseMaxHp: 150
   whatIsDetect:
     serializedVersion: 2
     m_Bits: 128
@@ -26,12 +27,14 @@ MonoBehaviour:
   - 0.5
   attackRange: 4
   attackCoolTime: 12
-  attackDmg: 0
+  baseAttackDmg: 0
   attackSound: {fileID: 11400000, guid: 8619c0f77078d4949a0da6eeac58fb9e, type: 2}
   charcterRank: 3
   number: 2
   <WhatIsStrong>k__BackingField: []
-  level: 1
+  startingLevel: 1
+  isTower: 0
+  progressionId: 574fda8e87a6db441b68cb631c89ecc0
   spawnStorage: 200
   attackStorage: 5
   <Weight>k__BackingField: 2.5

@@ -13,11 +13,12 @@ MonoBehaviour:
   m_Name: Pinball
   m_EditorClassIdentifier: Assembly-CSharp::RYU.Script.Charcter.CharacterDataSO
   Name: "\uD540\uBCFC"
+  Description: 
   sprite: {fileID: 21300000, guid: db43c342697892440ac0909670e2fd92, type: 3}
   prefab: {fileID: 2858165242075683444, guid: 540e041bd9c126541a495cd6eda7c31b, type: 3}
   animatorController: {fileID: 9100000, guid: b01b685e25b153c41a380be2fba8571f, type: 2}
   moveSpeed: 4
-  maxHp: 300
+  baseMaxHp: 300
   whatIsDetect:
     serializedVersion: 2
     m_Bits: 128
@@ -26,12 +27,14 @@ MonoBehaviour:
   - 0.5
   attackRange: 0.4
   attackCoolTime: 1
-  attackDmg: 60
+  baseAttackDmg: 60
   attackSound: {fileID: 0}
   charcterRank: 1
   number: 0
   <WhatIsStrong>k__BackingField: []
-  level: 1
+  startingLevel: 1
+  isTower: 0
+  progressionId: 82219a876c582644cbd269b4930eed0a
   spawnStorage: 60
   attackStorage: 0
   <Weight>k__BackingField: 11

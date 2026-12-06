@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8af9a1dd857946ae890140ccada46dff, type: 3}
+  m_Name: Linux2-10
+  m_EditorClassIdentifier: Assembly-CSharp::RYU.Script.Stage.StageSO
+  stageDates:
+  - enemy: {fileID: 11400000, guid: d556ff146fb7082478e544121004d4bd, type: 2}
+    nextWaitTime: 5
+    count: 2
+    countInterval: 1.2
+    percent: 100
+    once: 0
+    isSpawn: 0
+    isBoss: 0
+  - enemy: {fileID: 11400000, guid: 318493d9d3884fb4c9fa8be96f15d6e2, type: 2}
+    nextWaitTime: 5
+    count: 2
+    countInterval: 1
+    percent: 100
+    once: 0
+    isSpawn: 0
+    isBoss: 0
+  getGold: 6000
+  towerHp: 2500
+  maxStorage: 1530

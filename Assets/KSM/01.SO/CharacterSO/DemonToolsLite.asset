@@ -13,11 +13,12 @@ MonoBehaviour:
   m_Name: DemonToolsLite
   m_EditorClassIdentifier: Assembly-CSharp::RYU.Script.Charcter.CharacterDataSO
   Name: "\uB370\uBB38\uD234\uC988\uB77C\uC774\uD2B8"
+  Description: 
   sprite: {fileID: 4949296988624761004, guid: c7e9654fb830515c8a1f9b66614e6682, type: 3}
   prefab: {fileID: 6043266772044319355, guid: 01cd1a8fffe21014493a4e295438e944, type: 3}
   animatorController: {fileID: 9100000, guid: 16aaca249130560c80b84e4e3b628bfc, type: 2}
   moveSpeed: 3
-  maxHp: 150
+  baseMaxHp: 150
   whatIsDetect:
     serializedVersion: 2
     m_Bits: 128
@@ -25,11 +26,14 @@ MonoBehaviour:
   knockbackList: []
   attackRange: 10
   attackCoolTime: 7
-  attackDmg: 500
+  baseAttackDmg: 500
+  attackSound: {fileID: 0}
   charcterRank: 0
   number: 0
   <WhatIsStrong>k__BackingField: []
-  level: 1
+  startingLevel: 1
+  isTower: 0
+  progressionId: f7389ec13d5e85d45b88b3b8b5367b8c
   spawnStorage: 0
   attackStorage: 0
   <Weight>k__BackingField: 0

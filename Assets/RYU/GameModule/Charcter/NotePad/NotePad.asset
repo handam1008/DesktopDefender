@@ -25,7 +25,7 @@ MonoBehaviour:
   prefab: {fileID: 1591679895049567888, guid: c0259b714b0526e4b87a4c38607ef0a4, type: 3}
   animatorController: {fileID: 9100000, guid: d50f2cf21c8c4a09aeaea54fd97182db, type: 2}
   moveSpeed: 1.8
-  maxHp: 70
+  baseMaxHp: 65
   whatIsDetect:
     serializedVersion: 2
     m_Bits: 128
@@ -34,13 +34,15 @@ MonoBehaviour:
   - 0.5
   attackRange: 3.5
   attackCoolTime: 1.2
-  attackDmg: 5
+  baseAttackDmg: 4
   attackSound: {fileID: 11400000, guid: 8bd5fbe418186fe4c8e63198161efcdf, type: 2}
   charcterRank: 1
   number: 0
   <WhatIsStrong>k__BackingField: []
-  level: 2
-  spawnStorage: 80
+  startingLevel: 2
+  isTower: 0
+  progressionId: ee4d4012daef1d9499d0892c66f0cd76
+  spawnStorage: 120
   attackStorage: 1
   <Weight>k__BackingField: 11
   spawnCoolTime: 6

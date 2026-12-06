@@ -13,11 +13,12 @@ MonoBehaviour:
   m_Name: Calculate
   m_EditorClassIdentifier: Assembly-CSharp::RYU.Script.Charcter.CharcterDataSO
   Name: "\uACC4\uC0B0\uAE30"
+  Description: 
   sprite: {fileID: 21300000, guid: cef9618c99a0fb04fabee3fc4b1d1e46, type: 3}
   prefab: {fileID: 3126542500493541946, guid: cd13dd566de328a42942c5ef050e16c5, type: 3}
   animatorController: {fileID: 9100000, guid: 4568ff7c4e2f3a74aa2966517958cbbc, type: 2}
   moveSpeed: 1.2
-  maxHp: 60
+  baseMaxHp: 60
   whatIsDetect:
     serializedVersion: 2
     m_Bits: 128
@@ -26,14 +27,16 @@ MonoBehaviour:
   - 0.5
   attackRange: 6
   attackCoolTime: 8
-  attackDmg: 180
+  baseAttackDmg: 180
   attackSound: {fileID: 11400000, guid: 94462ecb37135df45af022a7124c3d60, type: 2}
   charcterRank: 0
   number: 0
   <WhatIsStrong>k__BackingField:
   - charaterType: 3
     scale: 22
-  level: 1
+  startingLevel: 1
+  isTower: 0
+  progressionId: 4880228560edeeb479d5f687b0a452b8
   spawnStorage: 240
   attackStorage: 4
   <Weight>k__BackingField: 12.5

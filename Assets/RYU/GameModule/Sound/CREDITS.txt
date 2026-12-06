@@ -7,6 +7,10 @@
   BGM/BGM_Gacha.mp3  "Funked Up" - Joth  https://opengameart.org/sites/default/files/Funked%20Up.mp3
   BGM/Jingle_Victory.ogg  "Win Jingle" - Fupi  https://opengameart.org/sites/default/files/winfretless_0.ogg
 
+[BGM] 메인 화면 (2026-12-05 추가, 사용자 제공 파일)
+  BGM/BGM_Intro_XPRemix.mp3  windows_xp_remix.mp3 - 출처·라이선스 확인 필요
+  BGM/BGM_Desktop_Piano.mp3  ashot_danielyan-mysterious-dreamy-piano-softest-piano-version-112724.mp3 - Pixabay 파일명 형식, 라이선스 확인 필요
+
 [UI 효과음] Pixabay Content License (출처 표기 의무 없음)
   UI/UI_WindowClose.mp3  freesound_community-ui-click-43196.mp3
   UI/UI_WindowPin.mp3  denielcz-immersivecontrol-button-click-sound-463065.mp3

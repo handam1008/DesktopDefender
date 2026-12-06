@@ -46,7 +46,7 @@ namespace RYU.Script.Tower
         private void Awake()
         {
             _health = GetComponent<HealthSystem>();
-            _renderer = GetComponentInChildren<SpriteRenderer>();
+            _renderer = GetComponentInChildren<SpriteRenderer>(true); //보스 스테이지는 Tower.OnEnable이 먼저 모습을 꺼 둔다
             _visual = _renderer.transform;
             _visualPos = _visual.localPosition;
             _health.OnDamaged += OnHit;
