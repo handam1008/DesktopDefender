@@ -27,7 +27,7 @@ MonoBehaviour:
   - 0.8
   - 0.5
   - 0.2
-  attackRange: 2
+  attackRange: 10
   attackCoolTime: 8
   attackDmg: 700
   attackSound: {fileID: 11400000, guid: 6f83e1cf0487b594086e4a8030d02a35, type: 2}
