@@ -13,12 +13,20 @@ MonoBehaviour:
   m_Name: Ichat
   m_EditorClassIdentifier: Assembly-CSharp::KSM._00.Scripts.EnemySO
   Name: "\uC544\uC774\uCC57"
-  Description: 
+  Description: "\uC544\uC774\uCC57\uC740 2002\uB144\uC5D0 \uCD9C\uC2DC\uB41C \uBA54\uC2E0\uC800
+    \uC5B4\uD50C\uB9AC\uCF00\uC774\uC158\uC73C\uB85C, \uC2E4\uC2DC\uAC04 \uCC44\uD305\uACFC
+    \uC74C\uC131 \uBC0F \uC601\uC0C1 \uD1B5\uD654\uC5D0 \uC0AC\uC6A9\uB418\uC5C8\uB2E4.
+    \uCD08\uAE30 \uAC1C\uBC1C\uC790\uB294 \uBD88\uACFC \uC77C\uC8FC\uC77C \uB9CC\uC5D0
+    \uC54C\uB85D\uB2EC\uB85D\uD55C \uB9D0\uD48D\uC120\uC774 \uB2EC\uB9B0 \uCC44\uD305
+    \uD504\uB85C\uADF8\uB7A8\uC744 \uB9CC\uB4E4\uC5B4 \uB0C8\uC9C0\uB9CC, \uC815\uC791
+    \uC815\uC2DD \uCD9C\uC2DC\uAE4C\uC9C0\uB294 \uC57D 1\uB144 \uBC18\uC774 \uB354
+    \uAC78\uB838\uB2E4\uACE0 \uD55C\uB2E4. \uC5ED\uC2DC \uD504\uB85C\uD1A0\uD0C0\uC785\uACFC
+    \uC644\uC131\uD488\uC740 \uBCC4\uAC1C\uC758 \uBB38\uC81C\uC778 \uBAA8\uC591\uC774\uB2E4."
   sprite: {fileID: 21300000, guid: 08ffa14d77a9348335724db29859b813, type: 3}
   prefab: {fileID: 6043266772044319355, guid: a38c8487d4e7089439b9248c8ca49068, type: 3}
   animatorController: {fileID: 9100000, guid: 6ab92bb9152f509afe370e648c6088e1, type: 2}
   moveSpeed: 2.5
-  maxHp: 100
+  baseMaxHp: 100
   whatIsDetect:
     serializedVersion: 2
     m_Bits: 64
@@ -26,7 +34,7 @@ MonoBehaviour:
   knockbackList: []
   attackRange: 1
   attackCoolTime: 1.5
-  attackDmg: 25
+  baseAttackDmg: 25
   attackSound: {fileID: 11400000, guid: 707b3fbd87a10ee47bb32ee4667c5b99, type: 2}
   vaccinegauge: 10
   charaterType: 0

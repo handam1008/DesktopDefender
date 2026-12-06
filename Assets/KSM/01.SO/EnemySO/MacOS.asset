@@ -13,12 +13,21 @@ MonoBehaviour:
   m_Name: MacOS
   m_EditorClassIdentifier: Assembly-CSharp::KSM._00.Scripts.EnemySO
   Name: "\uB9E5OS"
-  Description: 
+  Description: "\uB9E5 \uC6B4\uC601\uCCB4\uC81C\uB294 1984\uB144 \uCC98\uC74C \uB4F1\uC7A5\uD55C
+    \uC560\uD50C\uC758 \uC6B4\uC601\uCCB4\uC81C\uB85C, \uB9E4\uD0A8\uD1A0\uC2DC \uCEF4\uD4E8\uD130\uC758
+    \uC804\uBC18\uC801\uC778 \uC791\uB3D9\uACFC \uD504\uB85C\uADF8\uB7A8 \uC2E4\uD589\uC744
+    \uB2F4\uB2F9\uD55C\uB2E4. \uC624\uB298\uB0A0 \uB9E5 \uC6B4\uC601\uCCB4\uC81C\uC758
+    \uAE30\uBC18\uC740 \uC2A4\uD2F0\uBE0C \uC7A1\uC2A4\uAC00 \uC560\uD50C\uC744 \uB5A0\uB09C
+    \uB4A4 \uC124\uB9BD\uD55C NeXT\uB77C\uB294 \uD68C\uC0AC\uC5D0\uC11C \uB9CC\uB4E4\uC5B4\uC84C\uB2E4.
+    \uACB0\uAD6D \uC560\uD50C\uC740 1997\uB144 \uADF8 \uD68C\uC0AC\uB97C \uC778\uC218\uD558\uBA74\uC11C
+    \uC790\uC2E0\uB4E4\uC774 \uB5A0\uB098\uBCF4\uB0C8\uB358 \uCC3D\uC5C5\uC790\uC640
+    \uCC28\uC138\uB300 \uC6B4\uC601\uCCB4\uC81C\uB97C \uB3D9\uC2DC\uC5D0 \uB370\uB824\uC624\uAC8C
+    \uB418\uC5C8\uB2E4."
   sprite: {fileID: 21300000, guid: 2146ac0f52977c10afdd7a47e150e331, type: 3}
   prefab: {fileID: 6043266772044319355, guid: 193575774d6c8594094e73dddcda744d, type: 3}
   animatorController: {fileID: 9100000, guid: 447bb2b1b6da66a7c7629584a98fe466, type: 2}
   moveSpeed: 1.5
-  maxHp: 20000
+  baseMaxHp: 20000
   whatIsDetect:
     serializedVersion: 2
     m_Bits: 64
@@ -27,9 +36,9 @@ MonoBehaviour:
   - 0.8
   - 0.5
   - 0.2
-  attackRange: 2
+  attackRange: 10
   attackCoolTime: 8
-  attackDmg: 700
+  baseAttackDmg: 700
   attackSound: {fileID: 11400000, guid: 6f83e1cf0487b594086e4a8030d02a35, type: 2}
   vaccinegauge: 60
   charaterType: 0
