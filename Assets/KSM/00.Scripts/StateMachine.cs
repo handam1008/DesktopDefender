@@ -11,14 +11,24 @@ public class StateMachine
         Dict.Add(key, value);
     }
 
-    public void ChangeState(State state)
-    {
-        if(CurrentState != null)
-            CurrentState.Exit();
-        CurrentState = Dict[state];
-        if(CurrentState != null)
-            CurrentState.Enter();
-    }
+  public void ChangeState(State state)
+  {
+      AbstractUnitState nextState;
+  
+      try
+      {
+          nextState = Dict[state];
+      }
+      catch (KeyNotFoundException)
+      {
+          Debug.LogError($"등록되지 않은 상태 {state}로 전환하려 했습니다.");
+          return;
+      }
+  
+      CurrentState?.Exit();
+      CurrentState = nextState;
+      CurrentState.Enter();
+  }
 
     public void Init( State state)
     {
