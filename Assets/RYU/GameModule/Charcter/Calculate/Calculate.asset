@@ -33,7 +33,7 @@ MonoBehaviour:
   - 0.5
   attackRange: 6
   attackCoolTime: 8
-  baseAttackDmg: 180
+  baseAttackDmg: 120
   attackSound: {fileID: 11400000, guid: 94462ecb37135df45af022a7124c3d60, type: 2}
   charcterRank: 0
   number: 0

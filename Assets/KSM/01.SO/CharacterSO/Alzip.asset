@@ -25,24 +25,25 @@ MonoBehaviour:
   sprite: {fileID: -1474815836, guid: 167cf42d0b49525aaf6d57696ca54998, type: 3}
   prefab: {fileID: 6043266772044319355, guid: 6fa57c1fe8f0d4d48b6655a84ac20441, type: 3}
   animatorController: {fileID: 9100000, guid: 32a42298514859a4b79f091149f3d46c, type: 2}
-  moveSpeed: 3
-  baseMaxHp: 150
+  moveSpeed: 1.8
+  baseMaxHp: 110
   whatIsDetect:
     serializedVersion: 2
     m_Bits: 128
   unitType: 1
-  knockbackList: []
-  attackRange: 9
-  attackCoolTime: 5
-  baseAttackDmg: 0
+  knockbackList:
+  - 0.5
+  attackRange: 5
+  attackCoolTime: 3
+  baseAttackDmg: 15
   attackSound: {fileID: 0}
-  charcterRank: 0
+  charcterRank: 1
   number: 0
   <WhatIsStrong>k__BackingField: []
   startingLevel: 1
   isTower: 0
   progressionId: 93619fda98f1d194a83eb80fdf09a4e2
-  spawnStorage: 0
-  attackStorage: 0
-  <Weight>k__BackingField: 0
-  spawnCoolTime: 0
+  spawnStorage: 150
+  attackStorage: 1
+  <Weight>k__BackingField: 11
+  spawnCoolTime: 10

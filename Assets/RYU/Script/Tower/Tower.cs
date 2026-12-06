@@ -38,6 +38,7 @@ namespace RYU.Script.Tower
             {
                 data.isSpawn = false;
                 if (data.isBoss) _bossData = data;
+                if (data.IsTimed) StartCoroutine(TimedSpawn(data));
             }
             SetTowerVisible(_bossData == null);
         }
@@ -83,7 +84,7 @@ namespace RYU.Script.Tower
             HealthSystem hp = _boss != null ? _boss : HpCompo;
             foreach (var data in stage.stageDates)
             {
-                if (data.percent <= 0 || Mathf.Approximately(data.percent, 100f) || data.isSpawn) continue;
+                if (data.IsTimed || data.percent <= 0 || Mathf.Approximately(data.percent, 100f) || data.isSpawn) continue;
                 if (hp.GetPercentage() > data.percent) continue;
 
                 data.isSpawn = true;
@@ -103,7 +104,7 @@ namespace RYU.Script.Tower
 
                 StageData data = stage.stageDates[_count++];
 
-                if (!Mathf.Approximately(data.percent, 100f) || data.isSpawn)
+                if (data.IsTimed || !Mathf.Approximately(data.percent, 100f) || data.isSpawn)
                     continue;
 
                 StartCoroutine(CreateEnemy(data));
@@ -120,6 +121,19 @@ namespace RYU.Script.Tower
             yield return SpawnGroup(data);
             yield return new WaitForSeconds(data.nextWaitTime);
             _canCreate = true;
+        }
+
+        //spawnTime에 처음 소환하고, repeatInterval이 있으면 그 간격으로 계속 소환한다 (spawnTime이 0이면 첫 소환도 간격만큼 기다린다)
+        private IEnumerator TimedSpawn(StageData data)
+        {
+            float wait = data.spawnTime > 0 ? data.spawnTime : Random.Range(data.repeatInterval.x, data.repeatInterval.y);
+            while (true)
+            {
+                yield return new WaitForSeconds(wait);
+                yield return SpawnGroup(data);
+                if (data.repeatInterval.y <= 0) yield break;
+                wait = Random.Range(data.repeatInterval.x, data.repeatInterval.y);
+            }
         }
 
         private IEnumerator SpawnGroup(StageData data)
