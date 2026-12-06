@@ -46,6 +46,13 @@ public class Gacha10Owner : MonoBehaviour
     [Tooltip("HIDDEN 강제 뽑기에 쓰는 캐릭터 목록. 비워두면 불러와진 목록을 찾아 씀")]
     [SerializeField] private CharacterDataSoList characterList;
 
+    [Header("10개 연출 (압축 해제 창 10개 + 파일 10개)")]
+    [Tooltip("비워두면 이름이 \"UnzipPanel_UI\"인 압축 해제 창을 찾아 씀")]
+    [SerializeField] private RectTransform unzipWindow;
+    [Tooltip("비워두면 cutfilevfxvisual 옆에 있는, 그림+버튼이 달린 파일(클릭해서 깨는 파일)을 찾아 씀")]
+    [SerializeField] private RectTransform mainFile;
+    [SerializeField] private Gacha10Spread spread = new();
+
     private Dictionary<Type, IGachaModule> _moduleDict = new();
 
     private IGachaModule _currentModule;
@@ -75,6 +82,8 @@ public class Gacha10Owner : MonoBehaviour
 
     private int _forcedHiddenNumber = -1;   // 테스트로 HIDDEN을 강제할 순번 (1~drawCount), 없으면 -1
     private GameObject _levelUpObject;      // 결과 화면 "레벨업!!"
+    private TMP_Text _levelUpText;
+    private string _levelUpOriginalText;    // 씬에 적힌 원래 레벨업 글자 (무지개색 통통 튀는 한국어)
     private GameObject _newObject;          // 결과 화면 "NEW"
 
     public IReadOnlyList<CharacterDataSO> Results => _results;
@@ -109,9 +118,29 @@ public class Gacha10Owner : MonoBehaviour
         if (fontSource == null) fontSource = FindInactive("Rank_Text")?.GetComponent<TMP_Text>();
 
         _levelUpObject = FindInactive("Level_Up")?.gameObject;
+        _levelUpText = _levelUpObject != null ? _levelUpObject.GetComponent<TMP_Text>() : null;
+        _levelUpOriginalText = Gacha_probability_Manger.GetOriginalText(_levelUpText);
         _newObject = FindInactive("NewText")?.gameObject;
         if (characterList == null) characterList = Resources.FindObjectsOfTypeAll<CharacterDataSoList>().FirstOrDefault();
         if (forceHiddenForTest) _forcedHiddenNumber = UnityEngine.Random.Range(1, drawCount + 1);
+
+        if (unzipWindow == null) unzipWindow = FindInactive("UnzipPanel_UI") as RectTransform;
+        if (mainFile == null) mainFile = FindMainFile();
+        if (unzipWindow == null) Debug.LogWarning("[Gacha10Owner] 압축 해제 창(UnzipPanel_UI)을 찾지 못해 창 10개 연출을 건너뜁니다.", this);
+        if (mainFile == null) Debug.LogWarning("[Gacha10Owner] 깨는 파일을 찾지 못해 파일 10개 연출을 건너뜁니다. 인스펙터의 Main File을 채워주세요.", this);
+        spread ??= new Gacha10Spread();
+    }
+
+    // 깨는 파일 = 깨진 파일 이미지(cutfilevfxvisual)와 같은 부모 아래에서 그림과 버튼이 함께 달린 오브젝트
+    private RectTransform FindMainFile()
+    {
+        if (cutfilevfxvisual == null || cutfilevfxvisual.transform.parent == null) return null;
+        foreach (Transform sibling in cutfilevfxvisual.transform.parent)
+        {
+            if (sibling.GetComponent<Button>() != null && sibling.GetComponent<Image>() != null)
+                return sibling as RectTransform;
+        }
+        return null;
     }
 
     #region 모듈 (GachaOwner와 같은 방식)
@@ -204,15 +233,22 @@ public class Gacha10Owner : MonoBehaviour
 
     async Task ShowFielAsync()
     {
+        //압축해제 창이 내려오기 전(창 속 새가 날기 전)에 나머지 9개 창을 꺼둔 채로 미리 복사
+        spread.PrepareWindows(unzipWindow);
+
         //압축해제 창이 내려온 뒤 압축 해제 진행
         await finshThevfx0010.Task;
         if (Stopped) return;
         PlayModule<GachaFileSelectionMoudule>();
+        //원본 창 뒤로 나머지 창들이 계단처럼 겹쳐 뜨고 각자 압축 해제
+        spread.ShowWindows(unzipWindow, RootCanvas());
 
         await Task.Delay(1500);
         if (Stopped) return;
 
-        //압축 해제 끝 → 파일이 날아와서 깨기 대기
+        //압축 해제 끝 → 창들이 닫히고, 깨는 파일 1개가 앞에 날아오고 나머지 9개는 양옆 뒤로 퍼짐
+        spread.CloseWindows();
+        spread.SpawnFiles(mainFile, RootCanvas()); //파일이 날아가기 전 제자리 기준으로 배치
         ChangeModule<GachaResultDisplayMoudule>();
     }
 
@@ -331,11 +367,13 @@ public class Gacha10Owner : MonoBehaviour
         CharacterDataSO[] owned = characterList.currentCharacter ?? Array.Empty<CharacterDataSO>();
         if (owned.Contains(data))
         {
+            bool upgraded = true;
             if (PowerUpManger.instance != null)
             {
                 PowerUpManger.instance.ChageNumberCharacter(index);
-                PowerUpManger.instance.LevelPowerUp();
+                upgraded = PowerUpManger.instance.TryLevelPowerUp();
             }
+            if (_levelUpText != null) _levelUpText.text = upgraded ? _levelUpOriginalText : "MAX LEVEL";
             if (_levelUpObject != null) _levelUpObject.SetActive(true);
         }
         else if (_newObject != null)
@@ -520,6 +558,8 @@ public class Gacha10Owner : MonoBehaviour
 
             //깨질 때: 강한 흔들림 + 파일 위치에서 빛 + 어두워진 가장자리 풀림
             GachaPresentationFx.Instance.PlayBreak(cutfilevfxvisual.transform);
+            //뒤의 장식 파일 9개는 사라지고 깨지는 파일에만 시선
+            spread.HideFiles();
             return;
         }
 

@@ -17629,7 +17629,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 07be4fd95596f1d4aac6f6e490156a0d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GachaHiddenSequence
-  forceForTest: 1
+  forceForTest: 0
   bird: {fileID: 0}
   progressSegments: {fileID: 0}
   extractionMessage: {fileID: 0}
@@ -17689,6 +17689,7 @@ MonoBehaviour:
   letterShake: 22
   letterShakeGrow: 10
   titleHold: 0.9
+  titleOnlyDim: 0.75
 --- !u!4 &1951426028
 Transform:
   m_ObjectHideFlags: 0
