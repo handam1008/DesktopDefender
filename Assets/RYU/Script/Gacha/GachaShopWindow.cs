@@ -66,7 +66,11 @@ namespace RYU.Script.Gacha
                 PlayerPrefs.SetInt(FirstDrawKey, 1);
                 PlayerPrefs.Save();
             }
-            else if (!_gold.RemoveGold(_drawOncePrice)) return;
+            else if (!_gold.RemoveGold(_drawOncePrice))
+            {
+                Sound.GameSound.Play(lib => lib.error);
+                return;
+            }
 
             SceneManager.LoadScene("GachaScene");
         }
@@ -75,7 +79,11 @@ namespace RYU.Script.Gacha
         public void DrawTen()
         {
             if (_gold == null || GameLoopManager.Instance.IsBattling) return;
-            if (!_gold.RemoveGold(_drawTenPrice)) return;
+            if (!_gold.RemoveGold(_drawTenPrice))
+            {
+                Sound.GameSound.Play(lib => lib.error);
+                return;
+            }
 
             SceneManager.LoadScene("Gacha10Scene");
         }

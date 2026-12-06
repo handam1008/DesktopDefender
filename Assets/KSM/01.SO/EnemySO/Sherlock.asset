@@ -35,9 +35,7 @@ MonoBehaviour:
     m_Bits: 64
   unitType: 0
   knockbackList:
-  - 0.8
   - 0.5
-  - 0.2
   attackRange: 5.5
   attackCoolTime: 6
   baseAttackDmg: 15
