@@ -13,12 +13,18 @@ MonoBehaviour:
   m_Name: Nero
   m_EditorClassIdentifier: Assembly-CSharp::RYU.Script.Charcter.CharacterDataSO
   Name: "\uB124\uB85C"
-  Description: 
+  Description: "\uB124\uB85C\uB294 1997\uB144\uC5D0 \uCD9C\uC2DC\uB41C \uB514\uC2A4\uD06C
+    \uAE30\uB85D \uD504\uB85C\uADF8\uB7A8\uC73C\uB85C, \uC74C\uC545\uC774\uB098 \uC601\uC0C1,
+    \uAC01\uC885 \uD30C\uC77C\uC744 CD\uC640 DVD \uB4F1\uC5D0 \uC800\uC7A5\uD558\uB294
+    \uB370 \uC0AC\uC6A9\uB41C\uB2E4. \uC815\uC2DD \uBA85\uCE6D\uC778 Nero Burning
+    ROM\uC740 \uB85C\uB9C8 \uB300\uD654\uC7AC\uC5D0 \uC5BD\uD78C \uB124\uB85C \uD669\uC81C\uC758
+    \uC124\uD654\uC5D0\uC11C \uB530\uC628 \uB9D0\uC7A5\uB09C\uC774\uB2E4. \uB124\uB85C\uB294
+    \uD558\uB2E4\uD558\uB2E4 cd\uAE4C\uC9C0 \uD0DC\uC6B4\uB2E4...."
   sprite: {fileID: 1032042909314878450, guid: ae2d4a8e419d5cad8cee8eebadd882e2, type: 3}
   prefab: {fileID: 6043266772044319355, guid: 6546e0e4e01bc08439e6f60e2250f9e3, type: 3}
   animatorController: {fileID: 9100000, guid: ea15d89654a5554784179f015b3f9854, type: 2}
   moveSpeed: 3
-  maxHp: 850
+  baseMaxHp: 850
   whatIsDetect:
     serializedVersion: 2
     m_Bits: 128
@@ -26,12 +32,14 @@ MonoBehaviour:
   knockbackList: []
   attackRange: 5
   attackCoolTime: 2
-  attackDmg: 1500
+  baseAttackDmg: 1500
   attackSound: {fileID: 0}
   charcterRank: 0
   number: 0
   <WhatIsStrong>k__BackingField: []
-  level: 1
+  startingLevel: 1
+  isTower: 0
+  progressionId: 3cee7dbc3f0aaf74396c469458e210a8
   spawnStorage: 0
   attackStorage: 0
   <Weight>k__BackingField: 0
