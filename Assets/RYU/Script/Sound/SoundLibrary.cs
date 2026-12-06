@@ -7,6 +7,9 @@ namespace RYU.Script.Sound
     [CreateAssetMenu(fileName = "SoundLibrary", menuName = "RYU/SoundLibrary", order = 0)]
     public class SoundLibrary : ScriptableObject
     {
+        [Tooltip("음량 설정(SoundSettings)을 적용할 믹서")]
+        public UnityEngine.Audio.AudioMixer mixer;
+
         [Header("BGM")]
         public SoundClipSO battleBgm;
         public SoundClipSO bossBgm;
@@ -20,6 +23,8 @@ namespace RYU.Script.Sound
         public SoundClipSO levelUp;
         public SoundClipSO windowClose;
         public SoundClipSO windowPin;
+        //돈이 모자라거나 막힌 버튼을 눌렀을 때 (윈도우 에러음)
+        public SoundClipSO error;
 
         [Header("Battle")]
         public SoundClipSO summon;

@@ -26,4 +26,40 @@ MonoBehaviour:
     - {fileID: 11400000, guid: 2762e0bbe4a0e884ab3738359838a72a, type: 2}
     correctionVal: 10
     stype: 0
+  - name: "\uADFC\uBB34 \uC911 \uB534\uC9D3"
+    characters:
+    - {fileID: 11400000, guid: 82219a876c582644cbd269b4930eed0a, type: 2}
+    - {fileID: 11400000, guid: b82ab53980061c1489216ff66b800505, type: 2}
+    correctionVal: 10
+    stype: 2
+  - name: "\uADF8\uB9BC\uD310 \uC878\uC5C5"
+    characters:
+    - {fileID: 11400000, guid: 2762e0bbe4a0e884ab3738359838a72a, type: 2}
+    - {fileID: 11400000, guid: 3f0258252c104024ea332980a4eab2d0, type: 2}
+    correctionVal: 10
+    stype: 2
+  - name: "\uC800\uC7A5 \uC548 \uD558\uACE0 \uB2EB\uAE30"
+    characters:
+    - {fileID: 11400000, guid: ee4d4012daef1d9499d0892c66f0cd76, type: 2}
+    - {fileID: 11400000, guid: 05eff76fb4c0ee0449607b37bfef54ca, type: 2}
+    correctionVal: 10
+    stype: 0
+  - name: "\uB04C\uC5B4\uB2E4 \uBC84\uB9AC\uAE30"
+    characters:
+    - {fileID: 11400000, guid: b7e27a0a1feb8694a952fa0e0d74fef1, type: 2}
+    - {fileID: 11400000, guid: 05eff76fb4c0ee0449607b37bfef54ca, type: 2}
+    correctionVal: 1
+    stype: 1
+  - name: "\uC74C\uC545 \uCF1C\uACE0 \uCC44\uD305"
+    characters:
+    - {fileID: 11400000, guid: f89e0f14f1334f246a4b06fa64887264, type: 2}
+    - {fileID: 11400000, guid: 574fda8e87a6db441b68cb631c89ecc0, type: 2}
+    correctionVal: 10
+    stype: 0
+  - name: "\uC6F9 \uC11C\uD551"
+    characters:
+    - {fileID: 11400000, guid: 5d045db5e87b3154ba01825547d07c88, type: 2}
+    - {fileID: 11400000, guid: b7e27a0a1feb8694a952fa0e0d74fef1, type: 2}
+    correctionVal: 10
+    stype: 0
   currentDeck: {fileID: 11400000, guid: c1fe10547a837ae4ea7d2847df7117a1, type: 2}

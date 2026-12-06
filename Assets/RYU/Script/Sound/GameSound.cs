@@ -24,6 +24,10 @@ namespace RYU.Script.Sound
         private const float MinInterval = 0.06f;
         private static readonly Dictionary<SoundClipSO, float> LastPlayed = new();
 
+        //도메인 리로드를 끈 플레이 모드에서는 이전 플레이의 시간이 남아 소리가 막히므로 매번 비운다
+        [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
+        private static void ResetLastPlayed() => LastPlayed.Clear();
+
         public static SoundLibrary Lib { get; private set; }
 
         private bool _battling;
@@ -44,6 +48,8 @@ namespace RYU.Script.Sound
 
         private void Start()
         {
+            //믹서 값은 Awake에서 넣으면 적용되지 않을 때가 있어 Start에서 넣는다
+            SoundSettings.Init(library.mixer);
             if (sceneBgm != null) ServiceLocator.Get<IAudioService>()?.PlayBgm(sceneBgm);
         }
 
