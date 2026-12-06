@@ -69,8 +69,8 @@ MonoBehaviour:
     once: 1
     isSpawn: 0
     isBoss: 0
-  getGold: 4000
+  getGold: 5200
   towerHp: 3000
   maxStorage: 2040
-  enemyHpRate: 1.0
+  enemyHpRate: 1
   bossSpawnOffset: 14

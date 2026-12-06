@@ -25,8 +25,8 @@ MonoBehaviour:
   unitType: 1
   knockbackList: []
   attackRange: 5
-  attackCoolTime: 2
-  baseAttackDmg: 1500
+  attackCoolTime: 4
+  baseAttackDmg: 1850
   attackSound: {fileID: 0}
   charcterRank: 3
   number: 0
@@ -34,7 +34,7 @@ MonoBehaviour:
   startingLevel: 1
   isTower: 0
   progressionId: 3cee7dbc3f0aaf74396c469458e210a8
-  spawnStorage: 0
-  attackStorage: 0
-  <Weight>k__BackingField: 0
-  spawnCoolTime: 0
+  spawnStorage: 400
+  attackStorage: 50
+  <Weight>k__BackingField: 1.5
+  spawnCoolTime: 40
