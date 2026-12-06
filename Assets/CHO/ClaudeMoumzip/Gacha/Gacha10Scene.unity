@@ -1964,6 +1964,24 @@ MonoBehaviour:
   hiddenLight: {r: 1, g: 0.84, b: 0.3, a: 1}
   forceHiddenForTest: 1
   characterList: {fileID: 11400000, guid: c1fe10547a837ae4ea7d2847df7117a1, type: 2}
+  unzipWindow: {fileID: 0}
+  mainFile: {fileID: 0}
+  spread:
+    windowCount: 10
+    windowStep: {x: -40, y: 30}
+    windowPopInterval: 0.06
+    windowSegmentTime: {x: 0.02, y: 0.04}
+    fileCount: 10
+    fileFirstGap: 300
+    fileSpacing: 170
+    fileRise: 40
+    centerBackRise: 260
+    nearScale: 0.78
+    scaleStep: 0.1
+    nearBrightness: 0.7
+    brightnessStep: 0.1
+    fileAppearDelay: 0.55
+    fileAppearTime: 0.35
 --- !u!4 &219092435
 Transform:
   m_ObjectHideFlags: 0
@@ -17592,6 +17610,7 @@ MonoBehaviour:
   - "\uD070\uAC70\uB4F1\uC7A5"
   - "\u3147\u3131\u3148\u3149\u3147\u3147?"
   - "\uC62C\uAC8C\uC654\uB2E4"
+  - "\uC6B8.\uC288.\uB808"
   title: 
   titleFontSize: 220
   titleColor: {r: 1, g: 0.84, b: 0.29, a: 1}
