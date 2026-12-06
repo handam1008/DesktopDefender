@@ -1,6 +1,4 @@
-using DevLib.ServiceLocator;
 using RYU.Script.Charcter;
-using RYU.Script.Service.PanelService;
 using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
@@ -12,7 +10,6 @@ namespace RYU.Script.UI
         [SerializeField] private TextMeshProUGUI titleText;
         [SerializeField] private TextMeshProUGUI fileText;
         [SerializeField] private TextMeshProUGUI statusText;
-        [SerializeField] private TextMeshProUGUI detailsText;
         [SerializeField] private Image icon;
         [SerializeField] private Image[] progressSegments;
         private CharacterDataSO _data;
@@ -46,17 +43,8 @@ namespace RYU.Script.UI
                 progressSegments[i].enabled = i < progress * progressSegments.Length;
 
             titleText.text = (int)(progress * 100f) + "% - " + _data.Name + " 다운로드";
-            detailsText.text = "남은 시간: " + Mathf.CeilToInt(remaining) + "초\n다운로드: "
-                + (int)(progress * _data.spawnStorage) + " / " + _data.spawnStorage
-                + " KB\n저장 위치: C:\\Program Files\\" + _data.Name;
         }   
 
         public void Hide() => gameObject.SetActive(false);
-
-        public void OpenSummonMenu()
-        {
-            ServiceLocator.Get<IPanelService>().WindowPanel.SetActive(true);
-            Hide();
-        }
     }
 }

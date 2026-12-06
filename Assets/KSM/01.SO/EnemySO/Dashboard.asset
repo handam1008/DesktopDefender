@@ -13,12 +13,22 @@ MonoBehaviour:
   m_Name: Dashboard
   m_EditorClassIdentifier: Assembly-CSharp::KSM._00.Scripts.EnemySO
   Name: "\uB300\uC2DC\uBCF4\uB4DC"
-  Description: 
+  Description: "\uB300\uC2DC\uBCF4\uB4DC\uB294 2005\uB144\uC5D0 \uCD9C\uC2DC\uB41C
+    \uAE30\uBCF8 \uC5B4\uD50C\uB9AC\uCF00\uC774\uC158\uC73C\uB85C, \uB0A0\uC528\uB098
+    \uACC4\uC0B0\uAE30, \uB2EC\uB825 \uB4F1\uC758 \uC791\uC740 \uC704\uC82F\uC744
+    \uD55C \uD654\uBA74\uC5D0\uC11C \uC0AC\uC6A9\uD560 \uC218 \uC788\uAC8C \uD574\uC900\uB2E4.
+    \uADF8\uB7F0\uB370 \uACF5\uAC1C \uB2F9\uC2DC \uC774\uBBF8 \uBE44\uC2B7\uD55C
+    \uD504\uB85C\uADF8\uB7A8\uC778 \uCF58\uD30C\uBDF8\uB808\uC774\uD130\uAC00 \uC874\uC7AC\uD588\uACE0,
+    \uD574\uB2F9 \uAC1C\uBC1C\uC790\uB4E4\uC740 \uC560\uD50C\uC774 \uC790\uC2E0\uB4E4\uC758
+    \uD504\uB85C\uADF8\uB7A8\uC744 \uBAA8\uBC29\uD588\uB2E4\uACE0 \uC8FC\uC7A5\uD588\uB2E4.
+    \uC15C\uB85D\uC758 \uC0AC\uB840\uB97C \uC0DD\uAC01\uD558\uBA74 \uC560\uD50C \uAC1C\uBC1C\uC790\uB4E4
+    \uC0AC\uC774\uC5D0\uC11C \uAF64 \uC775\uC219\uD55C \uC774\uC57C\uAE30\uC600\uC744\uC9C0\uB3C4
+    \uBAA8\uB978\uB2E4."
   sprite: {fileID: 21300000, guid: d4855b9341bfc505981a2401505b13c5, type: 3}
   prefab: {fileID: 6043266772044319355, guid: f4cb728e4a3c37e4582810bee5f334d9, type: 3}
   animatorController: {fileID: 9100000, guid: abd3d067fe7605e5e038cfcb6e45b8ce, type: 2}
   moveSpeed: 8
-  maxHp: 250
+  baseMaxHp: 250
   whatIsDetect:
     serializedVersion: 2
     m_Bits: 64
@@ -29,7 +39,7 @@ MonoBehaviour:
   - 0.2
   attackRange: 2
   attackCoolTime: 0.8
-  attackDmg: 125
+  baseAttackDmg: 125
   attackSound: {fileID: 11400000, guid: 6e56555a8123ab74d8bb072e3e5236e4, type: 2}
   vaccinegauge: 12
   charaterType: 0

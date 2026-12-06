@@ -13,12 +13,23 @@ MonoBehaviour:
   m_Name: Sherlock
   m_EditorClassIdentifier: Assembly-CSharp::KSM._00.Scripts.EnemySO
   Name: "\uC15C\uB85D"
-  Description: 
+  Description: "\uC15C\uB85D\uC740 1998\uB144\uC5D0 \uCD9C\uC2DC\uB41C \uAC80\uC0C9
+    \uC5B4\uD50C\uB9AC\uCF00\uC774\uC158\uC73C\uB85C, \uCEF4\uD4E8\uD130 \uB0B4\uBD80\uC758
+    \uD30C\uC77C\uACFC \uC778\uD130\uB137\uC758 \uC815\uBCF4\uB97C \uCC3E\uB294 \uB370
+    \uC0AC\uC6A9\uB418\uC5C8\uB2E4. \uC774\uD6C4 \uC560\uD50C\uC774 \uC15C\uB85D\uC5D0
+    \uC678\uBD80 \uAC1C\uBC1C\uC790\uC758 \uC653\uC2A8\uC774\uB77C\uB294 \uD504\uB85C\uADF8\uB7A8\uACFC
+    \uC720\uC0AC\uD55C \uAE30\uB2A5\uC744 \uCD94\uAC00\uD558\uBA74\uC11C \uB17C\uB780\uC774
+    \uC77C\uC5B4\uB0AC\uB294\uB370, \uC774 \uC0AC\uAC74\uC744 \uACC4\uAE30\uB85C
+    \uC560\uD50C\uC774 \uC678\uBD80 \uD504\uB85C\uADF8\uB7A8\uC758 \uAE30\uB2A5\uC744
+    \uAE30\uBCF8 \uAE30\uB2A5\uC73C\uB85C \uD761\uC218\uD558\uB294 \uD589\uC704\uB97C
+    \uC15C\uB85C\uD0B9\uC774\uB77C\uACE0 \uBD80\uB974\uAC8C \uB418\uC5C8\uB2E4. \uBA85\uD0D0\uC815\uC758
+    \uC774\uB984\uC774 \uAC1C\uBC1C\uC790\uB4E4\uC5D0\uAC8C\uB294 \uAF64\uB098 \uBB34\uC11C\uC6B4
+    \uB2E8\uC5B4\uAC00 \uB41C \uC148\uC774\uB2E4."
   sprite: {fileID: -8731601391877339180, guid: 4a5b80b85618ef8438181a5911a38f86, type: 3}
   prefab: {fileID: 6043266772044319355, guid: 98968ad0bb4449d43bf110613c64dfe5, type: 3}
   animatorController: {fileID: 9100000, guid: 86e01f35c3e445d4184141fe2de0cd4a, type: 2}
   moveSpeed: 1.5
-  maxHp: 250
+  baseMaxHp: 250
   whatIsDetect:
     serializedVersion: 2
     m_Bits: 64
@@ -29,7 +40,7 @@ MonoBehaviour:
   - 0.2
   attackRange: 5.5
   attackCoolTime: 6
-  attackDmg: 15
+  baseAttackDmg: 15
   attackSound: {fileID: 11400000, guid: 6119135c5d9227a4fa073150c0e02ebe, type: 2}
   vaccinegauge: 35
   charaterType: 0

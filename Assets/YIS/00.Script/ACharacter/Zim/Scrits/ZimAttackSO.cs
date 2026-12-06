@@ -25,7 +25,7 @@ public class ZimAttackSO : AbstractAttackSO
 
             if(pen.IsConnected)
             {
-                pen.Target.HpCompo.Damage(10, pen.Target);
+                pen.Target.HpCompo.Damage(unit.UnitSo.attackDmg, pen.Target);
             }
         }
     }

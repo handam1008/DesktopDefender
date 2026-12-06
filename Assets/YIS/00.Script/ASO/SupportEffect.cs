@@ -40,12 +40,28 @@ public class SupportEffect : ScriptableObject
     };
 
     [NonSerialized] private bool _applied;
+    //SO 원본을 직접 고치므로 더했다 빼는 방식은 레벨 배율 반올림 오차가 쌓인다(메모장 공격력이 음수가 됨). 적용 전 값을 저장했다가 그대로 되돌린다
+    [NonSerialized] private readonly Dictionary<CharacterDataSO, (int hp, int dmg, float speed)> _original = new();
 
     public void SetApplied(bool applied)
     {
         if (_applied == applied) return;
         _applied = applied;
-        TrySupport(applied ? 1 : -1);
+        if (applied)
+        {
+            _original.Clear();
+            foreach (Effect effect in effects)
+                foreach (CharacterDataSO charcter in effect.characters)
+                    if (charcter != null) _original[charcter] = (charcter.BaseMaxHp, charcter.BaseAttackDmg, charcter.moveSpeed);
+            TrySupport(1);
+            return;
+        }
+        foreach (var pair in _original)
+        {
+            pair.Key.SetBaseStats(pair.Value.hp, pair.Value.dmg);
+            pair.Key.moveSpeed = pair.Value.speed;
+        }
+        _original.Clear();
     }
 
     public void TrySupport(int sign = 1)
