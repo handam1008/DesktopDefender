@@ -1,4 +1,5 @@
 using System.Threading.Tasks;
+using DevLib.SoundSystem.Runtime;
 using DG.Tweening;
 using MoreMountains.Feedbacks;
 using TMPro;
@@ -9,7 +10,7 @@ using UnityEngine.UI;
 //  1. 압축해제 창의 새가 날아가다가 새총 돌에 맞아 떨어짐 (명중 순간 슬로우 모션, 진행바도 거기서 멈춤)
 //  2. 압축 해제 실패 → "압축 경고" 창이 화면을 뒤덮을 만큼 뜸
 //  3. 화면 0.5초 암전
-//  4. 빛이 터지면서 큰 글자 등장 (titles 목록 중 랜덤, 한 글자 나올 때마다 화면 흔들림)
+//  4. 빛이 터지면서 큰 글자 등장 (titles 목록 중 랜덤, 한 글자 나올 때마다 화면 흔들림 + 쿵 소리)
 //  5. 흰 화면으로 덮고 끝 → GachaOwner가 흰 화면 뒤에서 결과 화면으로 넘긴다
 //
 // 씬에 배치하지 않아도 자동으로 만들어진다.
@@ -104,6 +105,8 @@ public class GachaHiddenSequence : MonoBehaviour
     [SerializeField] private float letterShake = 22f;
     [SerializeField] private float letterShakeGrow = 10f;   // 뒤 글자일수록 더 세게
     [SerializeField] private float titleHold = 0.9f;
+    [Tooltip("한 글자 나올 때마다 나는 소리. 비워두면 Resources의 GachaHiddenLetterThud(쿵)를 씀")]
+    [SerializeField] private SoundClipSO letterSound;
     [Tooltip("10회 뽑기에서 글자만 띄울 때 뒤를 어둡게 하는 정도")]
     [SerializeField, Range(0f, 1f)] private float titleOnlyDim = 0.75f;
 
@@ -114,6 +117,17 @@ public class GachaHiddenSequence : MonoBehaviour
     private RectTransform _titleLayer;
 
     public bool ForceForTest => forceForTest;
+
+    // 이 컴포넌트는 씬에 없으면 코드로 만들어져 인스펙터 값이 비어 있으므로, 비었을 때는 Resources에서 기본 쿵 소리를 불러옴
+    private const string DefaultLetterSound = "GachaHiddenLetterThud";
+    private SoundClipSO LetterSound
+    {
+        get
+        {
+            if (letterSound == null) letterSound = Resources.Load<SoundClipSO>(DefaultLetterSound);
+            return letterSound;
+        }
+    }
 
     // 플레이를 끄는 순간 DOTween이 연출을 멈추면 기다리던 코드가 이어서 실행되는데,
     // 그때는 이미 편집 모드라 씬 오브젝트를 건드리면 씬이 바뀌어 버린다. 그래서 플레이 중이 아니면 바로 멈춘다.
@@ -459,9 +473,10 @@ public class GachaHiddenSequence : MonoBehaviour
             letter.localScale = Vector3.one * 2.4f;
             letter.DOScale(1f, 0.25f).SetEase(Ease.OutBack).SetLink(letter.gameObject);
 
-            // 한 글자마다 화면 흔들림, 뒤로 갈수록 세게
+            // 한 글자마다 화면 흔들림(뒤로 갈수록 세게)과 쿵 소리
             fx.ShakeScreen(letterShake + shown * letterShakeGrow, 0.28f);
             fx.PlayLightBurst(letter.position, burstColor, 0.45f);
+            RYU.Script.Sound.GameSound.Play(LetterSound);
             shown++;
 
             await Delay(letterInterval);
