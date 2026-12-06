@@ -30,6 +30,8 @@ public class Gacha10Owner : MonoBehaviour
     [SerializeField] private float revealLockTime = 1f;
     [Tooltip("비워두면 결과 화면에서 이름이 \"Return to Main\"인 버튼을 찾아 씀")]
     [SerializeField] private GameObject returnButton;
+    [Tooltip("돌아가기 버튼과 같이 보이고 숨는 다시 뽑기 버튼")]
+    [SerializeField] private GameObject repullButton;
     [Tooltip("비워두면 \"Rank_Text\"의 한글 폰트를 빌려 씀")]
     [SerializeField] private TMP_Text fontSource;
     [SerializeField] private string nextHint = "화면을 클릭하면 다음 유닛  ({0} / {1})";
@@ -427,6 +429,7 @@ public class Gacha10Owner : MonoBehaviour
     private void SetReturnButton(bool visible)
     {
         if (returnButton != null) returnButton.SetActive(visible);
+        if (repullButton != null) repullButton.SetActive(visible);
     }
 
     #endregion

@@ -12,6 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b1ab1c4365af8904280bb8a078f6fc43, type: 3}
   m_Name: SoundLibrary
   m_EditorClassIdentifier: Assembly-CSharp::RYU.Script.Sound.SoundLibrary
+  mixer: {fileID: 24100000, guid: 5f607a05173cfc4419f8b2595b77b5ff, type: 2}
   battleBgm: {fileID: 11400000, guid: a1da6ff645f34c842b8c32908a401ae7, type: 2}
   bossBgm: {fileID: 11400000, guid: 5f20d9b431d11234ba8bb45eb205205f, type: 2}
   victory: {fileID: 11400000, guid: e76d026478031a740a004bfe29c54afa, type: 2}
@@ -22,6 +23,7 @@ MonoBehaviour:
   levelUp: {fileID: 11400000, guid: 919e86f5b7dcad046b19dfc21fc93de1, type: 2}
   windowClose: {fileID: 11400000, guid: f445293ec832d09489efafd729aa38c4, type: 2}
   windowPin: {fileID: 11400000, guid: cd97d17ddcadf264a9eff59dc1478e01, type: 2}
+  error: {fileID: 11400000, guid: cd15882afe51f844dbbe2bc28a1348ec, type: 2}
   summon: {fileID: 11400000, guid: 7f2e0d1dfd988c343b9f38e2a1b6dd51, type: 2}
   allyHit: {fileID: 11400000, guid: 3fdbfbc513f080149a13e65cf16bed0f, type: 2}
   enemyHit: {fileID: 11400000, guid: c6432ff1eb04eda49b21ebb75ea6f9a5, type: 2}

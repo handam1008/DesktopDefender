@@ -39,7 +39,7 @@ MonoBehaviour:
   charcterRank: 1
   number: 0
   <WhatIsStrong>k__BackingField: []
-  startingLevel: 2
+  startingLevel: 1
   isTower: 0
   progressionId: 05eff76fb4c0ee0449607b37bfef54ca
   spawnStorage: 80
