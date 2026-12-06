@@ -18,7 +18,7 @@ MonoBehaviour:
   prefab: {fileID: 6043266772044319355, guid: b538b9cca91198943a65259edc6cca08, type: 3}
   animatorController: {fileID: 9100000, guid: d2b999de3d115e3f983c8e768bbe0432, type: 2}
   moveSpeed: 0.7
-  maxHp: 700
+  maxHp: 850
   whatIsDetect:
     serializedVersion: 2
     m_Bits: 64
