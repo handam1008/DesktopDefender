@@ -24,6 +24,9 @@ public abstract class AbstractUnit : MonoBehaviour
 
     public event Action<Transform> OnAttackStarted;
 
+    //이 유닛이 주는 피해 배율 (Tower가 스테이지 배율로 설정, 기본 1)
+    public float DamageRate { get; set; } = 1f;
+
     [Header("슬로우관련")]
     
     public float SpeedRate { get; private set; } = 1f;
