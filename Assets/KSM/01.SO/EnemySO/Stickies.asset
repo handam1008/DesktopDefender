@@ -13,12 +13,19 @@ MonoBehaviour:
   m_Name: Stickies
   m_EditorClassIdentifier: Assembly-CSharp::KSM._00.Scripts.EnemySO
   Name: "\uC2A4\uD2F0\uCEE4"
-  Description: 
+  Description: "\uC2A4\uD2F0\uCEE4 \uBA54\uBAA8\uB294 1994\uB144\uC5D0 \uB4F1\uC7A5\uD55C
+    \uAE30\uBCF8 \uC5B4\uD50C\uB9AC\uCF00\uC774\uC158\uC73C\uB85C, \uCEF4\uD4E8\uD130
+    \uD654\uBA74\uC5D0 \uD3EC\uC2A4\uD2B8\uC787\uCC98\uB7FC \uBA54\uBAA8\uB97C \uBD99\uC5EC\uB193\uC744
+    \uC218 \uC788\uB294 \uD504\uB85C\uADF8\uB7A8\uC774\uB2E4. \uC6D0\uB798 \uC560\uD50C
+    \uC9C1\uC6D0\uC774 \uAC1C\uC778\uC801\uC73C\uB85C \uAC1C\uBC1C\uD558\uB358 \uD504\uB85C\uADF8\uB7A8\uC774\uC5C8\uB294\uB370,
+    \uC560\uD50C \uACBD\uC601\uC9C4\uC740 \uAC1C\uBC1C\uC790\uAC00 \uC790\uC0AC \uC9C1\uC6D0\uC774\uB77C\uB294
+    \uC774\uC720\uB85C \uD504\uB85C\uADF8\uB7A8\uC744 \uB0A0\uBA39\uD558\uB824 \uD588\uB2E4
+    \uD55C\uB2E4."
   sprite: {fileID: 21300000, guid: b51fe1ca7c4c0397d721ffd87770cc4d, type: 3}
   prefab: {fileID: 6043266772044319355, guid: c6ca7ea72b321594baa0e90bfe508a00, type: 3}
   animatorController: {fileID: 9100000, guid: 9eb57660b816596d5a8194f3887b41ad, type: 2}
   moveSpeed: 2
-  maxHp: 120
+  baseMaxHp: 120
   whatIsDetect:
     serializedVersion: 2
     m_Bits: 64
@@ -26,7 +33,7 @@ MonoBehaviour:
   knockbackList: []
   attackRange: 2
   attackCoolTime: 1.5
-  attackDmg: 70
+  baseAttackDmg: 70
   attackSound: {fileID: 11400000, guid: 1ba9c7b57df659c47b2e94752e51f1bc, type: 2}
   vaccinegauge: 15
   charaterType: 0

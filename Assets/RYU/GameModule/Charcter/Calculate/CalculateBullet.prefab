@@ -270,5 +270,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RYU.Script.Charcter.Calculate.CalculateBullet
   count: 4
-  scaleUpTimer: 1.5
+  scaleUpTimer: 0.7
+  shootDelay: 0.45
+  punch: 0.35
+  dingSound: {fileID: 11400000, guid: 94462ecb37135df45af022a7124c3d60, type: 2}
   speed: 20

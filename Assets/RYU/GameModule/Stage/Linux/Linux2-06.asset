@@ -13,8 +13,24 @@ MonoBehaviour:
   m_Name: Linux2-06
   m_EditorClassIdentifier: Assembly-CSharp::RYU.Script.Stage.StageSO
   stageDates:
+  - enemy: {fileID: 11400000, guid: e0d81966eb9e40d4c91c3292ae1f78b7, type: 2}
+    nextWaitTime: 6
+    count: 1
+    countInterval: 1.2
+    percent: 100
+    once: 0
+    isSpawn: 0
+    isBoss: 0
   - enemy: {fileID: 11400000, guid: 13337ee0a23212540b8f5f4bdb101159, type: 2}
     nextWaitTime: 5
+    count: 2
+    countInterval: 1.2
+    percent: 100
+    once: 0
+    isSpawn: 0
+    isBoss: 0
+  - enemy: {fileID: 11400000, guid: d556ff146fb7082478e544121004d4bd, type: 2}
+    nextWaitTime: 6
     count: 1
     countInterval: 1.2
     percent: 100
@@ -22,29 +38,38 @@ MonoBehaviour:
     isSpawn: 0
     isBoss: 0
   - enemy: {fileID: 11400000, guid: 8244200b26d920343b80cd29a8e6ec3a, type: 2}
-    nextWaitTime: 5
+    nextWaitTime: 8
     count: 1
     countInterval: 1.2
     percent: 100
     once: 0
+    isSpawn: 0
+    isBoss: 0
+  - enemy: {fileID: 11400000, guid: 59f4d8a7c243f7645a62e6d3ad227037, type: 2}
+    nextWaitTime: 0
+    count: 3
+    countInterval: 0.8
+    percent: 70
+    once: 1
     isSpawn: 0
     isBoss: 0
   - enemy: {fileID: 11400000, guid: e0d81966eb9e40d4c91c3292ae1f78b7, type: 2}
-    nextWaitTime: 5
-    count: 1
-    countInterval: 1.2
-    percent: 100
-    once: 0
-    isSpawn: 0
-    isBoss: 0
-  - enemy: {fileID: 11400000, guid: 8244200b26d920343b80cd29a8e6ec3a, type: 2}
     nextWaitTime: 0
     count: 3
+    countInterval: 0.6
+    percent: 40
+    once: 1
+    isSpawn: 0
+    isBoss: 0
+  - enemy: {fileID: 11400000, guid: 8b2611ee50edbf84fb257d2858035f35, type: 2}
+    nextWaitTime: 0
+    count: 1
     countInterval: 1.2
-    percent: 99
-    once: 0
+    percent: 20
+    once: 1
     isSpawn: 0
     isBoss: 0
   getGold: 5200
   towerHp: 2100
   maxStorage: 1530
+  enemyHpRate: 1.3

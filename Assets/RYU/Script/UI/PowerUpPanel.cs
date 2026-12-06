@@ -34,7 +34,12 @@ namespace RYU.Script.UI
 
         private void PowerUp()
         {
-            if (_data == null || _data.level >= PowerUPCalc.MaxLevel || !ServiceLocator.Get<IGoldService>().RemoveGold(Cost)) return;
+            if (_data == null || _data.level >= PowerUPCalc.MaxLevel) return;
+            if (!ServiceLocator.Get<IGoldService>().RemoveGold(Cost))
+            {
+                Sound.GameSound.Play(lib => lib.error);
+                return;
+            }
             PowerUPCalc.PowerUp(_data);
             Sound.GameSound.Play(lib => lib.levelUp);
             Refresh();

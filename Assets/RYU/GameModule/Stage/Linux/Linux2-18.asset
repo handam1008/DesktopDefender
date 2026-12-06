@@ -14,16 +14,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RYU.Script.Stage.StageSO
   stageDates:
   - enemy: {fileID: 11400000, guid: 7e54ae749872c4e489bbac42be66930e, type: 2}
-    nextWaitTime: 15
+    nextWaitTime: 10
     count: 3
-    countInterval: 1.2
-    percent: 100
-    once: 1
-    isSpawn: 0
-    isBoss: 0
-  - enemy: {fileID: 11400000, guid: 7e54ae749872c4e489bbac42be66930e, type: 2}
-    nextWaitTime: 15
-    count: 2
     countInterval: 1.2
     percent: 100
     once: 1
@@ -45,6 +37,39 @@ MonoBehaviour:
     once: 0
     isSpawn: 0
     isBoss: 0
+  - enemy: {fileID: 11400000, guid: d556ff146fb7082478e544121004d4bd, type: 2}
+    nextWaitTime: 6
+    count: 1
+    countInterval: 1.2
+    percent: 100
+    once: 0
+    isSpawn: 0
+    isBoss: 0
+  - enemy: {fileID: 11400000, guid: 59f4d8a7c243f7645a62e6d3ad227037, type: 2}
+    nextWaitTime: 6
+    count: 3
+    countInterval: 0.8
+    percent: 100
+    once: 0
+    isSpawn: 0
+    isBoss: 0
+  - enemy: {fileID: 11400000, guid: 7e54ae749872c4e489bbac42be66930e, type: 2}
+    nextWaitTime: 0
+    count: 2
+    countInterval: 1.2
+    percent: 60
+    once: 1
+    isSpawn: 0
+    isBoss: 0
+  - enemy: {fileID: 11400000, guid: a5301e0605b8c2543ad7799078386666, type: 2}
+    nextWaitTime: 0
+    count: 1
+    countInterval: 1.2
+    percent: 30
+    once: 1
+    isSpawn: 0
+    isBoss: 0
   getGold: 7600
   towerHp: 3300
   maxStorage: 1530
+  enemyHpRate: 1.0

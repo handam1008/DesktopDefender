@@ -46,6 +46,9 @@ public class HealthSystem : MonoBehaviour ,IDamageAble
     {
         if (Dead) return;
 
+        //스테이지 배율을 받은 적은 공격력도 그만큼 세진다 (자기 자신을 공격자로 넘기는 경우는 제외)
+        if (unit != null && unit != _unit) dmg = Mathf.RoundToInt(dmg * unit.DamageRate);
+
         if (CanTakedamage?.Invoke(dmg) == false) return;
 
         Health -= TypeDamageManager.instance.TypeChecking(_unit,unit,dmg);

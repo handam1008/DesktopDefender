@@ -25,6 +25,6 @@ MonoBehaviour:
   knockbackList: []
   attackRange: 5
   attackCoolTime: 0.5
-  attackDmg: 10
+  attackDmg: 13
   vaccinegauge: 1
   charaterType: 0

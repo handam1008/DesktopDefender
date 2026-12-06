@@ -24,6 +24,9 @@ public abstract class AbstractUnit : MonoBehaviour
 
     public event Action<Transform> OnAttackStarted;
 
+    //이 유닛이 주는 피해 배율 (Tower가 스테이지 배율로 설정, 기본 1)
+    public float DamageRate { get; set; } = 1f;
+
     [Header("슬로우관련")]
     
     public float SpeedRate { get; private set; } = 1f;
@@ -70,7 +73,11 @@ public abstract class AbstractUnit : MonoBehaviour
         };
         HpCompo.OnKnockbacked +=  () =>
         {
+            //발사 전에 넉백으로 끊긴 공격은 쿨타임을 쓰지 않는다 (안 그러면 공격도 못 하고 쿨타임만 계속 돈다)
+            bool canceled = StateMachine.CurrentState is AttackState attack && !attack.Fired;
+            float lastAttack = lastAttackTime;
             StateMachine.ChangeState(State.Hit);
+            if (canceled) lastAttackTime = lastAttack;
         };
 
         //타워 피격음은 따로 정한다 (적 타워: TowerBreakEffect, 우리 타워: 아직 없음)

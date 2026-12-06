@@ -8,7 +8,7 @@ public class BlanderAttackSO : AbstractAttackSO
     public override void Attacking(AbstractUnit unit)
     {
         PierceShpere px = Instantiate(Shapre, unit.transform.position, Quaternion.identity);
-        px.Init(unit.UnitSo.attackDmg);
+        px.Init(unit.UnitSo.attackDmg, unit.UnitSo.whatIsDetect);
         px.GetReadyToFire += _ => px.Shoot();
     }
 }
