@@ -81,6 +81,7 @@ public class Gacha_probability_Manger : MonoBehaviour
                     IsNew = true;
                     ApplyRankMaterial(CharacterDataSO.charcterRank);
                     CharacterData.currentCharacter = CharacterData.currentCharacter.Append(CharacterDataSO).Distinct().ToArray();
+                    newText.gameObject.SetActive(true);
                     return fristCharacter;
                 }
                 CharacterDataSO = CharacterData.charcterDatas[pair.Key];
