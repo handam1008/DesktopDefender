@@ -130,6 +130,8 @@ namespace RYU.Script.Tower
                 bool bossAlive = _boss != null && !_boss.Dead;
                 Vector3 spawnPos = bossAlive ? _boss.transform.position : transform.position;
                 GameObject enemy = Instantiate(data.enemy.prefab, spawnPos, Quaternion.identity);
+                if (enemy.TryGetComponent(out AbstractUnit unit))
+                    unit.HpCompo.Init(Mathf.RoundToInt(unit.UnitSo.maxHp * stage.enemyHpRate), unit.UnitSo);
                 Debug.Log(enemy.name + "소환!");
             }
         }

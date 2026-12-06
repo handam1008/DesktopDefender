@@ -64,3 +64,4 @@ MonoBehaviour:
   getGold: 6800
   towerHp: 2900
   maxStorage: 1530
+  enemyHpRate: 1.0

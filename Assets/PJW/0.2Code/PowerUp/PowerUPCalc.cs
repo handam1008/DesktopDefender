@@ -6,7 +6,7 @@ public static class PowerUPCalc
     public const int MaxLevel = 20;
     public const int TowerHpPerLevel = 100;
 
-    public static float Multiplier(int level) => 1f + .08f * (Mathf.Clamp(level, 1, MaxLevel) - 1);
+    public static float Multiplier(int level) => 1f + .15f * (Mathf.Clamp(level, 1, MaxLevel) - 1);
 
     public static int GetHealth(CharacterDataSO data, int level) => data.IsTower
         ? data.BaseMaxHp + (Mathf.Clamp(level, 1, MaxLevel) - 1) * TowerHpPerLevel
