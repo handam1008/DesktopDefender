@@ -53,10 +53,10 @@ MonoBehaviour:
     once: 1
     isSpawn: 0
     isBoss: 0
-  - enemy: {fileID: 11400000, guid: a3be4cfb2ee2d1d45b411e0c39050806, type: 2}
+  - enemy: {fileID: 11400000, guid: c2d1cb39d4fe2a049b15f93926857240, type: 2}
     nextWaitTime: 0
-    count: 1
-    countInterval: 1
+    count: 2
+    countInterval: 0.6
     percent: 30
     once: 1
     isSpawn: 0
@@ -65,3 +65,4 @@ MonoBehaviour:
   towerHp: 1100
   maxStorage: 1530
   enemyHpRate: 1.4
+  bossSpawnOffset: 0

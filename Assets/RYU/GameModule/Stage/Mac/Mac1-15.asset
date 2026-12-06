@@ -14,61 +14,105 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RYU.Script.Stage.StageSO
   stageDates:
   - enemy: {fileID: 11400000, guid: 4083a834f69fb8445977392e9ff5a3c6, type: 2}
-    nextWaitTime: 8
+    nextWaitTime: 9
     count: 2
     countInterval: 0.4
     percent: 100
     once: 0
     isSpawn: 0
     isBoss: 0
+    spawnTime: 0
+    repeatInterval: {x: 0, y: 0}
   - enemy: {fileID: 11400000, guid: e4a626d9d21dd804684b7c1090058bd0, type: 2}
     nextWaitTime: 12
     count: 1
     countInterval: 1
     percent: 100
     once: 1
-    isSpawn: 1
+    isSpawn: 0
     isBoss: 1
+    spawnTime: 0
+    repeatInterval: {x: 0, y: 0}
   - enemy: {fileID: 11400000, guid: c2d1cb39d4fe2a049b15f93926857240, type: 2}
-    nextWaitTime: 10
+    nextWaitTime: 9
     count: 2
     countInterval: 0.4
     percent: 100
     once: 0
     isSpawn: 0
     isBoss: 0
+    spawnTime: 0
+    repeatInterval: {x: 0, y: 0}
   - enemy: {fileID: 11400000, guid: 7f1b2d0f1b2b0f44bbac265a7cef6898, type: 2}
-    nextWaitTime: 8
+    nextWaitTime: 9
     count: 2
     countInterval: 0.4
     percent: 100
     once: 0
     isSpawn: 0
     isBoss: 0
+    spawnTime: 0
+    repeatInterval: {x: 0, y: 0}
   - enemy: {fileID: 11400000, guid: 3982a5317e2bcb641b8af443a22cc6a6, type: 2}
-    nextWaitTime: 0
+    nextWaitTime: 8
     count: 1
     countInterval: 1
-    percent: 70
+    percent: 100
     once: 1
     isSpawn: 0
     isBoss: 0
+    spawnTime: 0
+    repeatInterval: {x: 0, y: 0}
   - enemy: {fileID: 11400000, guid: f007cfd4470005541840c5ee1f4db973, type: 2}
-    nextWaitTime: 0
+    nextWaitTime: 8
     count: 2
     countInterval: 1
-    percent: 50
+    percent: 100
     once: 1
     isSpawn: 0
     isBoss: 0
+    spawnTime: 0
+    repeatInterval: {x: 0, y: 0}
   - enemy: {fileID: 11400000, guid: 0f5411dfd3919f548b460307c7758692, type: 2}
     nextWaitTime: 0
     count: 1
     countInterval: 1
-    percent: 30
+    percent: 100
+    once: 0
+    isSpawn: 0
+    isBoss: 0
+    spawnTime: 0
+    repeatInterval: {x: 25, y: 35}
+  - enemy: {fileID: 11400000, guid: a3be4cfb2ee2d1d45b411e0c39050806, type: 2}
+    nextWaitTime: 0
+    count: 1
+    countInterval: 1
+    percent: 100
     once: 1
     isSpawn: 0
     isBoss: 0
+    spawnTime: 110
+    repeatInterval: {x: 0, y: 0}
+  - enemy: {fileID: 11400000, guid: 0e4a540d44d9f4749b47b70547891b0f, type: 2}
+    nextWaitTime: 0
+    count: 1
+    countInterval: 1
+    percent: 100
+    once: 1
+    isSpawn: 0
+    isBoss: 0
+    spawnTime: 70
+    repeatInterval: {x: 0, y: 0}
+  - enemy: {fileID: 11400000, guid: dd9ee80ddd622334585711a78c7f9b64, type: 2}
+    nextWaitTime: 0
+    count: 1
+    countInterval: 1
+    percent: 100
+    once: 0
+    isSpawn: 0
+    isBoss: 0
+    spawnTime: 0
+    repeatInterval: {x: 25, y: 35}
   getGold: 4000
   towerHp: 20000
   maxStorage: 2040

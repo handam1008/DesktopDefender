@@ -77,7 +77,16 @@ MonoBehaviour:
     once: 1
     isSpawn: 0
     isBoss: 0
+  - enemy: {fileID: 11400000, guid: a3be4cfb2ee2d1d45b411e0c39050806, type: 2}
+    nextWaitTime: 0
+    count: 1
+    countInterval: 1
+    percent: 75
+    once: 1
+    isSpawn: 0
+    isBoss: 0
   getGold: 3800
   towerHp: 2400
   maxStorage: 1530
   enemyHpRate: 1.75
+  bossSpawnOffset: 0
