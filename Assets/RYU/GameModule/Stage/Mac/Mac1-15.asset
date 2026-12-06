@@ -21,6 +21,8 @@ MonoBehaviour:
     once: 0
     isSpawn: 0
     isBoss: 0
+    spawnTime: 0
+    repeatInterval: {x: 0, y: 0}
   - enemy: {fileID: 11400000, guid: e4a626d9d21dd804684b7c1090058bd0, type: 2}
     nextWaitTime: 12
     count: 1
@@ -29,6 +31,8 @@ MonoBehaviour:
     once: 1
     isSpawn: 0
     isBoss: 1
+    spawnTime: 0
+    repeatInterval: {x: 0, y: 0}
   - enemy: {fileID: 11400000, guid: c2d1cb39d4fe2a049b15f93926857240, type: 2}
     nextWaitTime: 10
     count: 2
@@ -37,6 +41,8 @@ MonoBehaviour:
     once: 0
     isSpawn: 0
     isBoss: 0
+    spawnTime: 0
+    repeatInterval: {x: 0, y: 0}
   - enemy: {fileID: 11400000, guid: 7f1b2d0f1b2b0f44bbac265a7cef6898, type: 2}
     nextWaitTime: 8
     count: 2
@@ -45,6 +51,8 @@ MonoBehaviour:
     once: 0
     isSpawn: 0
     isBoss: 0
+    spawnTime: 0
+    repeatInterval: {x: 0, y: 0}
   - enemy: {fileID: 11400000, guid: 3982a5317e2bcb641b8af443a22cc6a6, type: 2}
     nextWaitTime: 0
     count: 1
@@ -53,14 +61,18 @@ MonoBehaviour:
     once: 1
     isSpawn: 0
     isBoss: 0
+    spawnTime: 0
+    repeatInterval: {x: 0, y: 0}
   - enemy: {fileID: 11400000, guid: f007cfd4470005541840c5ee1f4db973, type: 2}
-    nextWaitTime: 0
-    count: 2
+    nextWaitTime: 10
+    count: 1
     countInterval: 1
-    percent: 50
-    once: 1
+    percent: 100
+    once: 0
     isSpawn: 0
     isBoss: 0
+    spawnTime: 0
+    repeatInterval: {x: 0, y: 0}
   - enemy: {fileID: 11400000, guid: 0f5411dfd3919f548b460307c7758692, type: 2}
     nextWaitTime: 0
     count: 1
@@ -69,6 +81,8 @@ MonoBehaviour:
     once: 1
     isSpawn: 0
     isBoss: 0
+    spawnTime: 0
+    repeatInterval: {x: 0, y: 0}
   getGold: 5200
   towerHp: 3000
   maxStorage: 2040
