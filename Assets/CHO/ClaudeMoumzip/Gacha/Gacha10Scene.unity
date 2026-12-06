@@ -18558,6 +18558,7 @@ GameObject:
   - component: {fileID: 2017695108}
   - component: {fileID: 2017695107}
   - component: {fileID: 2017695106}
+  - component: {fileID: 2017695109}
   m_Layer: 5
   m_Name: Close Button
   m_TagString: Untagged
@@ -19709,6 +19710,123 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RYU.Script.Service.GoldService.GoldService
   <Gold>k__BackingField: 0
+--- !u!1001 &887090843
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 5360607251411078989, guid: 69aa990f332a46c41a20a90cdd646279, type: 3}
+      propertyPath: m_Name
+      value: AudioService
+      objectReference: {fileID: 0}
+    - target: {fileID: 9018968959016926407, guid: 69aa990f332a46c41a20a90cdd646279, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9018968959016926407, guid: 69aa990f332a46c41a20a90cdd646279, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9018968959016926407, guid: 69aa990f332a46c41a20a90cdd646279, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9018968959016926407, guid: 69aa990f332a46c41a20a90cdd646279, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 9018968959016926407, guid: 69aa990f332a46c41a20a90cdd646279, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9018968959016926407, guid: 69aa990f332a46c41a20a90cdd646279, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9018968959016926407, guid: 69aa990f332a46c41a20a90cdd646279, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9018968959016926407, guid: 69aa990f332a46c41a20a90cdd646279, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9018968959016926407, guid: 69aa990f332a46c41a20a90cdd646279, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9018968959016926407, guid: 69aa990f332a46c41a20a90cdd646279, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 69aa990f332a46c41a20a90cdd646279, type: 3}
+--- !u!1 &995430192
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 995430194}
+  - component: {fileID: 995430193}
+  m_Layer: 0
+  m_Name: Game Sound
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &995430193
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 995430192}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0053f7023b944554d8897c2e0b7e7cbb, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RYU.Script.Sound.GameSound
+  library: {fileID: 11400000, guid: 25212a760010bad4d934d3e0423f3365, type: 2}
+  desktopBgm: {fileID: 0}
+  sceneBgm: {fileID: 11400000, guid: ee043c36106c75c43a17b3d05c68966a, type: 2}
+  resumeDelay: 4
+--- !u!4 &995430194
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 995430192}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2017695109
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2017695104}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d365f4c1df902284382eec46ff853145, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RYU.Script.Sound.CloseSound
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
@@ -19721,6 +19839,8 @@ SceneRoots:
   - {fileID: 394151120}
   - {fileID: 1012168897}
   - {fileID: 1150021576}
+  - {fileID: 887090843}
+  - {fileID: 995430194}
   - {fileID: 1951426028}
   - {fileID: 296126292}
   - {fileID: 900000011}
