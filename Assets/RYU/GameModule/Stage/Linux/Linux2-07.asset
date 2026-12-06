@@ -15,26 +15,50 @@ MonoBehaviour:
   stageDates:
   - enemy: {fileID: 11400000, guid: 318493d9d3884fb4c9fa8be96f15d6e2, type: 2}
     nextWaitTime: 5
-    count: 1
+    count: 2
     countInterval: 1.2
     percent: 100
     once: 0
     isSpawn: 0
     isBoss: 0
   - enemy: {fileID: 11400000, guid: 8244200b26d920343b80cd29a8e6ec3a, type: 2}
-    nextWaitTime: 1.2
+    nextWaitTime: 8
     count: 1
     countInterval: 1.2
     percent: 100
     once: 0
     isSpawn: 0
     isBoss: 0
-  - enemy: {fileID: 11400000, guid: 318493d9d3884fb4c9fa8be96f15d6e2, type: 2}
+  - enemy: {fileID: 11400000, guid: 13337ee0a23212540b8f5f4bdb101159, type: 2}
     nextWaitTime: 5
+    count: 2
+    countInterval: 1.2
+    percent: 100
+    once: 0
+    isSpawn: 0
+    isBoss: 0
+  - enemy: {fileID: 11400000, guid: d556ff146fb7082478e544121004d4bd, type: 2}
+    nextWaitTime: 6
     count: 1
     countInterval: 1.2
     percent: 100
     once: 0
+    isSpawn: 0
+    isBoss: 0
+  - enemy: {fileID: 11400000, guid: 750278e402421114cb9638f5e6806f93, type: 2}
+    nextWaitTime: 0
+    count: 1
+    countInterval: 1.2
+    percent: 60
+    once: 1
+    isSpawn: 0
+    isBoss: 0
+  - enemy: {fileID: 11400000, guid: e0d81966eb9e40d4c91c3292ae1f78b7, type: 2}
+    nextWaitTime: 0
+    count: 2
+    countInterval: 0.6
+    percent: 30
+    once: 1
     isSpawn: 0
     isBoss: 0
   getGold: 5400

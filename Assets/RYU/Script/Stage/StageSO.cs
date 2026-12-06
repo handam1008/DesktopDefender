@@ -26,6 +26,8 @@ namespace RYU.Script.Stage
         public int getGold;
         public int towerHp = 1000;
         public int maxStorage = 1440;
+        //보스가 타워보다 이만큼 뒤(오른쪽)에서 나와 걸어온다
+        public float bossSpawnOffset;
 
      
     }

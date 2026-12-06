@@ -30,6 +30,6 @@ MonoBehaviour:
   attackRange: 4.5
   attackCoolTime: 4
   attackDmg: 85
-  attackSound: {fileID: 11400000, guid: 2e8e77ec0cb22c84cb913ed4934348bf, type: 2}
+  attackSound: {fileID: 11400000, guid: 0b9cc20e4bf0106448c897dfb2fedc04, type: 2}
   vaccinegauge: 20
   charaterType: 0

@@ -37,8 +37,18 @@ namespace RYU.Script.UI
         private void Update()
         {
             if (_canSpawn && _createBtn != null && _spawn != null)
-                _createBtn.interactable = GameLoopManager.Instance.IsBattling && _spawn.CanSpawn(_data);
+            {
+                bool ready = GameLoopManager.Instance.IsBattling && _spawn.CanSpawn(_data);
+                _createBtn.interactable = ready;
+                //버튼 배경색만으로는 쿨타임이 잘 안 보이므로 아이콘·글자도 어둡게 한다
+                image.color = ready ? Color.white : CooldownIcon;
+                nameText.alpha = ready ? 1f : CooldownTextAlpha;
+                if (storageText != null) storageText.alpha = ready ? 1f : CooldownTextAlpha;
+            }
         }
+
+        private static readonly Color CooldownIcon = new Color(0.3f, 0.3f, 0.3f, 1f);
+        private const float CooldownTextAlpha = 0.35f;
 
 
         public void SetCharcterSlot(CharacterDataSO data, bool canSpawn)
@@ -55,14 +65,24 @@ namespace RYU.Script.UI
                     storageText.SetText("생산 저장공간 " + data.spawnStorage);
             }
 
-            if (image.TryGetComponent<Animator>(out var animator) || TryGetComponent(out animator))
+            //애니메이터는 처음 묶일 때의 그림(프리팹의 폴더)을 기억해 두었다가 매 프레임 되돌린다.
+            //컨트롤러를 비워 묶음을 풀고 그림을 넣은 뒤 새 컨트롤러를 붙여야 이 그림이 기본값이 된다 (그림판)
+            Animator animator = null;
+            bool hasAnimator = image.TryGetComponent(out animator) || TryGetComponent(out animator);
+            if (hasAnimator)
+            {
+                animator.runtimeAnimatorController = null;
+                animator.Rebind();
+            }
+
+            image.sprite = data.sprite;
+
+            if (hasAnimator)
             {
                 animator.runtimeAnimatorController = data.animatorController;
                 foreach (var parameter in animator.parameters)
                     if (parameter.name == "Wait") animator.SetBool("Wait", true);
             }
-
-            image.sprite = data.sprite;
         }
 
         public void OnPointerEnter(PointerEventData eventData)

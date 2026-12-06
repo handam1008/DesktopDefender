@@ -14,11 +14,51 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RYU.Script.Stage.StageSO
   stageDates:
   - enemy: {fileID: 11400000, guid: a5301e0605b8c2543ad7799078386666, type: 2}
-    nextWaitTime: 1.5
+    nextWaitTime: 8
     count: 1
     countInterval: 1.2
     percent: 100
     once: 0
+    isSpawn: 0
+    isBoss: 0
+  - enemy: {fileID: 11400000, guid: 13337ee0a23212540b8f5f4bdb101159, type: 2}
+    nextWaitTime: 5
+    count: 2
+    countInterval: 1.2
+    percent: 100
+    once: 0
+    isSpawn: 0
+    isBoss: 0
+  - enemy: {fileID: 11400000, guid: 952cbf8d01aaa0f46b197541d4f17d1b, type: 2}
+    nextWaitTime: 6
+    count: 2
+    countInterval: 1.2
+    percent: 100
+    once: 0
+    isSpawn: 0
+    isBoss: 0
+  - enemy: {fileID: 11400000, guid: d556ff146fb7082478e544121004d4bd, type: 2}
+    nextWaitTime: 6
+    count: 1
+    countInterval: 1.2
+    percent: 100
+    once: 0
+    isSpawn: 0
+    isBoss: 0
+  - enemy: {fileID: 11400000, guid: a5301e0605b8c2543ad7799078386666, type: 2}
+    nextWaitTime: 0
+    count: 2
+    countInterval: 1.5
+    percent: 60
+    once: 1
+    isSpawn: 0
+    isBoss: 0
+  - enemy: {fileID: 11400000, guid: 8b2611ee50edbf84fb257d2858035f35, type: 2}
+    nextWaitTime: 0
+    count: 2
+    countInterval: 1.5
+    percent: 30
+    once: 1
     isSpawn: 0
     isBoss: 0
   getGold: 7200

@@ -138,7 +138,8 @@ namespace RYU.Script.Tower
         private void SpawnBoss()
         {
             _bossData.isSpawn = true;
-            GameObject boss = Instantiate(_bossData.enemy.prefab, transform.position, Quaternion.identity);
+            Vector3 spawnPos = transform.position + Vector3.right * stage.bossSpawnOffset;
+            GameObject boss = Instantiate(_bossData.enemy.prefab, spawnPos, Quaternion.identity);
             _boss = boss.GetComponent<HealthSystem>();
             _boss.Init(stage.towerHp, _bossData.enemy);
             _boss.OnDamaged += HandleDamage;

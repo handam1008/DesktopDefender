@@ -70,7 +70,11 @@ public abstract class AbstractUnit : MonoBehaviour
         };
         HpCompo.OnKnockbacked +=  () =>
         {
+            //발사 전에 넉백으로 끊긴 공격은 쿨타임을 쓰지 않는다 (안 그러면 공격도 못 하고 쿨타임만 계속 돈다)
+            bool canceled = StateMachine.CurrentState is AttackState attack && !attack.Fired;
+            float lastAttack = lastAttackTime;
             StateMachine.ChangeState(State.Hit);
+            if (canceled) lastAttackTime = lastAttack;
         };
 
         //타워 피격음은 따로 정한다 (적 타워: TowerBreakEffect, 우리 타워: 아직 없음)

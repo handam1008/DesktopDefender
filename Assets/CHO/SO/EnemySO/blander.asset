@@ -27,7 +27,7 @@ MonoBehaviour:
   - 0.8
   attackRange: 1.5
   attackCoolTime: 3
-  baseAttackDmg: 20
+  baseAttackDmg: 26
   attackSound: {fileID: 0}
   vaccinegauge: 20
   charaterType: 0
