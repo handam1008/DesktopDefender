@@ -13,12 +13,21 @@ MonoBehaviour:
   m_Name: Chess
   m_EditorClassIdentifier: Assembly-CSharp::KSM._00.Scripts.EnemySO
   Name: "\uCCB4\uC2A4 "
-  Description: 
+  Description: "\uCCB4\uC2A4\uB294 1989\uB144 NeXTSTEP\uC5D0\uC11C \uCC98\uC74C \uB4F1\uC7A5\uD558\uACE0
+    2000\uB144 Mac OS X \uACF5\uAC1C \uBCA0\uD0C0\uC5D0 \uD3EC\uD568\uB41C \uAE30\uBCF8
+    \uAC8C\uC784\uC73C\uB85C, \uCEF4\uD4E8\uD130\uB97C \uC0C1\uB300\uB85C \uCCB4\uC2A4\uB97C
+    \uC990\uAE38 \uC218 \uC788\uB2E4. \uCD08\uAE30 \uBC84\uC804\uC740 \uC560\uD50C\uC774
+    \uCCB4\uC2A4 \uC778\uACF5\uC9C0\uB2A5\uC744 \uCC98\uC74C\uBD80\uD130 \uAC1C\uBC1C\uD55C
+    \uAC83\uC774 \uC544\uB2C8\uB77C \uAE30\uC874\uC758 \uC624\uD508 \uC18C\uC2A4
+    \uD504\uB85C\uADF8\uB7A8\uC778 GNU Chess\uC5D0 \uADF8\uB798\uD53D\uC744 \uC785\uD78C
+    \uAC83\uC774\uC5C8\uB2E4. \uAC89\uBAA8\uC2B5\uC740 \uC560\uD50C\uC774\uC9C0\uB9CC
+    \uC54C\uB9F9\uC774\uB294 \uC720\uB2C9\uC2A4 \uC2DC\uC808\uC758 \uCCB4\uC2A4\uC600\uB358
+    \uC148\uC774\uB2E4."
   sprite: {fileID: 7010042699042652842, guid: 167aec2937c55b519a343bc4f9fda551, type: 3}
   prefab: {fileID: 6043266772044319355, guid: 5a19939a6a4d8ef4f9f4105a2161137e, type: 3}
   animatorController: {fileID: 9100000, guid: eb70ae69f0585482aeaeddb3a23de12b, type: 2}
   moveSpeed: 3
-  maxHp: 2000
+  baseMaxHp: 2000
   whatIsDetect:
     serializedVersion: 2
     m_Bits: 64
@@ -29,7 +38,7 @@ MonoBehaviour:
   - 0.2
   attackRange: 4
   attackCoolTime: 2.5
-  attackDmg: 300
+  baseAttackDmg: 300
   attackSound: {fileID: 0}
   vaccinegauge: 30
   charaterType: 0

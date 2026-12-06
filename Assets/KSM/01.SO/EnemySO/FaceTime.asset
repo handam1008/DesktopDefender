@@ -13,12 +13,21 @@ MonoBehaviour:
   m_Name: FaceTime
   m_EditorClassIdentifier: Assembly-CSharp::KSM._00.Scripts.EnemySO
   Name: "\uD398\uC774\uC2A4\uD0C0\uC784"
-  Description: 
+  Description: "\uD398\uC774\uC2A4\uD0C0\uC784\uC740 2010\uB144\uC5D0 \uCD9C\uC2DC\uB41C
+    \uC601\uC0C1 \uD1B5\uD654 \uC5B4\uD50C\uB9AC\uCF00\uC774\uC158\uC73C\uB85C, \uC778\uD130\uB137\uC744
+    \uD1B5\uD574 \uB2E4\uB978 \uC0AC\uC6A9\uC790\uC640 \uC5BC\uAD74\uC744 \uBCF4\uBA70
+    \uB300\uD654\uD560 \uC218 \uC788\uAC8C \uD574\uC900\uB2E4. \uADF8\uB7F0\uB370
+    \uD398\uC774\uC2A4\uD0C0\uC784\uC774\uB77C\uB294 \uC774\uB984\uC740 \uC6D0\uB798
+    \uB2E4\uB978 \uD1B5\uC2E0 \uBCF4\uC548 \uD68C\uC0AC\uAC00 \uC0AC\uC6A9\uD558\uB358
+    \uC0C1\uD45C\uC600\uB2E4. \uC560\uD50C\uC740 \uACB0\uAD6D \uADF8 \uC774\uB984\uC744
+    \uC0AC\uB4E4\uC600\uACE0, \uAE30\uC874 \uD68C\uC0AC\uB294 \uC774\uB984\uC744
+    \uBCC0\uACBD\uD558\uAC8C \uB418\uC5C8\uB2E4\uACE0 \uD55C\uB2E4. \uB3C8\uC774\uBA74
+    \uB2E4 \uB418\uB294 \uBAA8\uC591\uC774\uB2E4."
   sprite: {fileID: 21300000, guid: f878fb5563e83fae5fa8d44b8617719c, type: 3}
   prefab: {fileID: 6043266772044319355, guid: dbddbcfdc37eb9c43a0afddd3e9b2b64, type: 3}
   animatorController: {fileID: 9100000, guid: a17921a181ac9ecf625ea47e34e3e796, type: 2}
   moveSpeed: 2
-  maxHp: 400
+  baseMaxHp: 400
   whatIsDetect:
     serializedVersion: 2
     m_Bits: 64
@@ -29,7 +38,7 @@ MonoBehaviour:
   - 0.2
   attackRange: 4.5
   attackCoolTime: 4
-  attackDmg: 85
+  baseAttackDmg: 85
   attackSound: {fileID: 11400000, guid: 2e8e77ec0cb22c84cb913ed4934348bf, type: 2}
   vaccinegauge: 20
   charaterType: 0

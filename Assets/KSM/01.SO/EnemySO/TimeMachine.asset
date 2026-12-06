@@ -13,12 +13,20 @@ MonoBehaviour:
   m_Name: TimeMachine
   m_EditorClassIdentifier: Assembly-CSharp::KSM._00.Scripts.EnemySO
   Name: "\uD0C0\uC784\uBA38\uC2E0"
-  Description: 
+  Description: "\uD0C0\uC784\uBA38\uC2E0\uC740 2007\uB144\uC5D0 \uCD9C\uC2DC\uB41C
+    \uC790\uB3D9 \uBC31\uC5C5 \uC5B4\uD50C\uB9AC\uCF00\uC774\uC158\uC73C\uB85C, \uCEF4\uD4E8\uD130\uC758
+    \uD30C\uC77C\uC744 \uACFC\uAC70 \uC0C1\uD0DC\uB85C \uB418\uB3CC\uB9B4 \uC218
+    \uC788\uAC8C \uD574\uC900\uB2E4. \uAC1C\uBC1C \uB2F9\uC2DC \uC560\uD50C\uC758
+    \uC870\uC0AC\uC5D0 \uB530\uB974\uBA74 \uC790\uB3D9\uC73C\uB85C \uB370\uC774\uD130\uB97C
+    \uBC31\uC5C5\uD558\uB294 \uC0AC\uC6A9\uC790\uB294 \uACE0\uC791 4%\uC5D0 \uBD88\uACFC\uD588\uB2E4\uACE0
+    \uD55C\uB2E4. \uACB0\uAD6D \uC0AC\uB78C\uB4E4\uC774 \uBC31\uC5C5\uD558\uAE30
+    \uADC0\uCC2E\uC544\uD558\uB2C8 \uCEF4\uD4E8\uD130\uAC00 \uC54C\uC544\uC11C \uD574\uC8FC\uB3C4\uB85D
+    \uB9CC\uB4E0 \uAC83\uC774\uB2E4."
   sprite: {fileID: 21300000, guid: 50fb5d7e73f62b5c7449cca29cfe3b54, type: 3}
   prefab: {fileID: 6043266772044319355, guid: a9a53dcea47b6e44a80429e63716b1ea, type: 3}
   animatorController: {fileID: 9100000, guid: c2ac30c55737a83b615601a36c9a0180, type: 2}
   moveSpeed: 2
-  maxHp: 1500
+  baseMaxHp: 1500
   whatIsDetect:
     serializedVersion: 2
     m_Bits: 64
@@ -29,7 +37,7 @@ MonoBehaviour:
   - 0.2
   attackRange: 1.2
   attackCoolTime: 2.5
-  attackDmg: 200
+  baseAttackDmg: 200
   attackSound: {fileID: 11400000, guid: 65fa2ef993c63024f9499fc8cea091d5, type: 2}
   vaccinegauge: 30
   charaterType: 0
