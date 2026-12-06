@@ -100,6 +100,19 @@ public class TutorialManger : MonoBehaviour
         }
     }
 
+    //바탕화면 강아지 아이콘: 완료 여부와 상관없이 기본 튜토리얼을 다시 보여준다
+    public async void ReplayBasicTutorial()
+    {
+        try
+        {
+            await runner.RunAsync(basicTutorial);
+        }
+        catch(Exception e)
+        {
+            Debug.LogException(e);
+        }
+    }
+
     public void SKip()
     {
         if (!view.isTextCompleted) 
