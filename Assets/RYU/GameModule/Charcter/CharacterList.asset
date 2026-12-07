@@ -28,7 +28,6 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 3cee7dbc3f0aaf74396c469458e210a8, type: 2}
   currentCharacter:
   - {fileID: 11400000, guid: 05eff76fb4c0ee0449607b37bfef54ca, type: 2}
-  - {fileID: 11400000, guid: 3cee7dbc3f0aaf74396c469458e210a8, type: 2}
   InDeckDatas:
   - {fileID: 11400000, guid: 05eff76fb4c0ee0449607b37bfef54ca, type: 2}
   tower: {fileID: 11400000, guid: 34693f3a31e368445b2b727b9bfb71a1, type: 2}
